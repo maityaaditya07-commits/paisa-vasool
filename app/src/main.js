@@ -245,5 +245,5 @@ document.fonts.load("800 60px Anek", "₹1").finally(async () => {
   window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data);
   T.connect().then((ok) => { if (ok && p) { $("#status").textContent = "Claude is connected and will read briefs and answer questions."; paint(); } });
   if (window.IntersectionObserver) tale = story(world, E, calm, () => p && lay());
-  window.app = { E, T, world, stage: world.stage, tale, say, change, now: api.now };
+  window.app = { E, T, world, get stage() { return world.stage; }, tale, say, change, now: api.now };
 });

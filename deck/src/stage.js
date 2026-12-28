@@ -1,7 +1,7 @@
 // The live stage: 1,000 coins in real light. three.js does the drawing, the choreography is ours.
 import {
-  ACESFilmicToneMapping, CanvasTexture, Color, DirectionalLight, DoubleSide, InstancedMesh, LatheGeometry, Matrix4, Mesh, MeshBasicMaterial,
-  MeshStandardMaterial, NeutralToneMapping, PCFSoftShadowMap, PerspectiveCamera, PlaneGeometry, PMREMGenerator, Quaternion, Raycaster,
+  ACESFilmicToneMapping, CanvasTexture, Color, DataTexture, DirectionalLight, DoubleSide, InstancedMesh, LatheGeometry, Matrix4, Mesh, MeshBasicMaterial,
+  MeshStandardMaterial, NeutralToneMapping, PCFSoftShadowMap, PerspectiveCamera, PlaneGeometry, PMREMGenerator, Quaternion, Raycaster, RedFormat,
   Scene, ShaderMaterial, ShadowMaterial, SRGBColorSpace, Vector2, Vector3, WebGLRenderer, Plane, Euler,
 } from "three";
 import { FOV, eye, lerpCam } from "./camera.js";
@@ -60,7 +60,7 @@ function studio(renderer) {
 
 const FIELD_VERT = "varying vec2 v; void main(){ v = uv; gl_Position = vec4(position.xy, 1.0, 1.0); }";
 const FIELD_FRAG = `
-varying vec2 v; uniform vec3 a, b; uniform float ka, kb, go, aspect, time; uniform vec2 from;
+varying vec2 v; uniform vec3 a, b; uniform float ka, kb, go, aspect, time, dots; uniform vec2 from, cells, grid; uniform vec3 da, db; uniform sampler2D tone;
 float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
   return mix(mix(h(i), h(i+vec2(1,0)), f.x), mix(h(i+vec2(0,1)), h(i+vec2(1,1)), f.x), f.y); }
@@ -81,6 +81,10 @@ void main(){
   float e = go * 1.25 - 0.08, m = smoothstep(e + 0.004, e - 0.004, d);
   vec3 c = mix(field(a, ka, p), field(b, kb, p), m);
   c *= 1.0 - 0.35 * smoothstep(0.09, 0.0, abs(d - e - 0.045)) * step(0.001, go) * step(go, 0.999) * (1.0 - m);
+  if (dots > 0.5) {                               // the website: a field of printed dots, sized by app/src/tone.js
+    vec2 q = vec2(v.x, 1.0 - v.y) * cells, id = floor(q); float s = texture2D(tone, (id + 0.5) / grid).r * 0.47, w = 0.75 * fwidth(q.x);
+    c = mix(c, mix(da, db, m), smoothstep(s + w, s - w, length(fract(q) - 0.5)) * step(0.02, s));
+  }
   gl_FragColor = vec4(c, 1.0);
 }`;
 const KIND = { red: 0, paper: 1, night: 0, gold: 2 };
@@ -108,7 +112,7 @@ export class Stage {
     this.scene.add(page);
 
     this.field = new ShaderMaterial({ vertexShader: FIELD_VERT, fragmentShader: FIELD_FRAG, depthTest: false, depthWrite: false, toneMapped: false,
-      uniforms: { a: { value: new Color() }, b: { value: new Color() }, ka: { value: 0 }, kb: { value: 0 }, go: { value: 0 }, aspect: { value: 1.78 }, time: { value: 0 }, from: { value: new Vector2(0.5, 0.5) } } });
+      uniforms: { a: { value: new Color() }, b: { value: new Color() }, ka: { value: 0 }, kb: { value: 0 }, go: { value: 0 }, aspect: { value: 1.78 }, time: { value: 0 }, from: { value: new Vector2(0.5, 0.5) }, dots: { value: 0 }, da: { value: new Color() }, db: { value: new Color() }, cells: { value: new Vector2(1, 1) }, grid: { value: new Vector2(1, 1) }, tone: { value: null } } });
     const back = new Mesh(new PlaneGeometry(2, 2), this.field);
     back.frustumCulled = false; back.renderOrder = -10;
     this.scene.add(back);
@@ -158,11 +162,20 @@ export class Stage {
     const u = this.field.uniforms;
     if (this.fieldName === name) return;
     const col = new Color(FIELDS[name]).convertLinearToSRGB();
-    if (instant || !this.fieldName) { u.a.value.copy(col); u.b.value.copy(col); u.ka.value = u.kb.value = KIND[name] ?? 3; u.go.value = 0; this.fieldT = null; }
-    else { if (this.fieldT != null) { u.a.value.copy(u.b.value); u.ka.value = u.kb.value; } u.b.value.copy(col); u.kb.value = KIND[name] ?? 3; u.from.value.set(x, 1 - y); u.go.value = 0; this.fieldT = this.clock; this.fieldD = dur; }
+    if (instant || !this.fieldName) { u.a.value.copy(col); u.b.value.copy(col); u.ka.value = u.kb.value = KIND[name] ?? 3; u.go.value = 0; this.fieldT = null; if (this.inks) { this.ink(u.da.value, name); this.ink(u.db.value, name); } }
+    else { if (this.fieldT != null) { u.a.value.copy(u.b.value); u.ka.value = u.kb.value; u.da.value.copy(u.db.value); } u.b.value.copy(col); if (this.inks) this.ink(u.db.value, name); u.kb.value = KIND[name] ?? 3; u.from.value.set(x, 1 - y); u.go.value = 0; this.fieldT = this.clock; this.fieldD = dur; }
     this.fieldName = name;
     this.shadeTo = !(name in KIND) ? 0.3 : name === "paper" || name === "gold" ? 0.3 : 0.52;
     this.dirty = true;
+  }
+
+  /** Print a field of dots on the ground. tone: sizes from app/src/tone.js, inks: a colour for each ground. */
+  setTone(tone, inks) { this.tone = tone; this.inks = inks; const u = this.field.uniforms; this.ink(u.da.value, this.fieldName); this.ink(u.db.value, this.fieldName); }
+  ink(to, name) { to.set(this.inks[name] || FIELDS[name]).convertLinearToSRGB(); }
+  print(u) {
+    const q = this.tone; if (!q.cols) return; let x = u.tone.value;
+    if (!x || x.image.width !== q.cols || x.image.height !== q.rows) { x?.dispose(); x = u.tone.value = new DataTexture(q.v, q.cols, q.rows, RedFormat); u.grid.value.set(q.cols, q.rows); }
+    x.image.data = q.v; x.needsUpdate = true; u.cells.value.set(this.w / q.cell, this.h / q.cell); u.dots.value = 1;
   }
 
   setCamera(cam, { dur = 1.6, shift = { x: 0, y: 0 } } = {}) {
@@ -202,6 +215,12 @@ export class Stage {
       this.busyUntil = Math.max(this.busyUntil, this.t0[i] + this.dur[i]);
     }
     this.target = f; this.slot = to; this.dirty = true;
+  }
+
+  /** Put the coins where a formation has them, at once. slot[j] names the coin for place j. */
+  place(f, slot) {
+    const n = this.now, E = new Euler(), Q = new Quaternion();
+    for (let j = 0; j < N; j++) { const i = slot[j]; n.p.set(f.p.subarray(3 * j, 3 * j + 3), 3 * i); n.s[i] = f.s[j]; n.c.set(TINT[f.c[j]], 3 * i); Q.setFromEuler(E.set(f.r[3 * j], f.r[3 * j + 1], f.r[3 * j + 2])); n.q.set([Q.x, Q.y, Q.z, Q.w], 4 * i); }
   }
 
   /** Pair coins pile by pile, so money that stays with a creator does not move. */
@@ -273,7 +292,7 @@ export class Stage {
     this.pointer.stir *= Math.exp(-dt * 2.6);
     const reach = 2.1, push = this.pointer.on && !this.still ? this.pointer.stir : 0;
     for (let i = 0; i < N; i++) {
-      const u = clamp((t - this.t0[i]) / this.dur[i]), e = ease(u), arc = Math.sin(Math.PI * e), i3 = 3 * i, i4 = 4 * i;
+      const u = clamp(((this.hold ?? t) - this.t0[i]) / this.dur[i]), e = ease(u), arc = Math.sin(Math.PI * e), i3 = 3 * i, i4 = 4 * i;
       let x = a.p[i3] + (b.p[i3] - a.p[i3]) * e + this.side[2 * i] * arc * 3, y = a.p[i3 + 1] + (b.p[i3 + 1] - a.p[i3 + 1]) * e + this.side[2 * i + 1] * arc * 3;
       let z = a.p[i3 + 2] + (b.p[i3 + 2] - a.p[i3 + 2]) * e + arc * this.lift[i];
       Q.set(a.q[i4], a.q[i4 + 1], a.q[i4 + 2], a.q[i4 + 3]); G.set(b.q[i4], b.q[i4 + 1], b.q[i4 + 2], b.q[i4 + 3]); Q.slerp(G, e);
@@ -298,7 +317,8 @@ export class Stage {
     this.coins.instanceMatrix.needsUpdate = true; this.coins.instanceColor.needsUpdate = true;
     const U = this.field.uniforms;
     U.time.value = t;
-    if (this.fieldT != null) { const k = clamp((t - this.fieldT) / this.fieldD); U.go.value = 1 - (1 - k) ** 2.4; if (k >= 1) { U.a.value.copy(U.b.value); U.ka.value = U.kb.value; U.go.value = 0; this.fieldT = null; } }
+    if (this.fieldT != null) { const k = clamp((t - this.fieldT) / this.fieldD); U.go.value = 1 - (1 - k) ** 2.4; if (k >= 1) { U.a.value.copy(U.b.value); U.ka.value = U.kb.value; U.da.value.copy(U.db.value); U.go.value = 0; this.fieldT = null; } }
+    if (this.tone) this.print(U);
     this.shade.opacity += ((this.shadeTo ?? 0.5) - this.shade.opacity) * (1 - Math.exp(-dt * 4));
     if (!this.still) this.scene.environmentRotation.set(Math.sin(t * 0.23) * 0.35, Math.cos(t * 0.17) * 0.35, t * 0.05);
     this.renderer.render(this.scene, this.camera);

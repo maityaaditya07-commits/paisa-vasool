@@ -1,5 +1,7 @@
 // One table and 1,000 coins, fixed behind every page. The coins are never swapped: they fly from one page to the next.
 import { Stage } from "../../deck/src/stage.js";
+import { FlatStage } from "./flat.js";
+import { DOTS, Tone } from "./tone.js";
 import { GROUNDS } from "../../shared/palette.js";
 import * as F from "../../deck/src/formations.js";
 import { deskPiles } from "../../deck/src/slides.js";
@@ -11,13 +13,27 @@ const make = (cls, text) => { const e = document.createElement("div"); e.classNa
 export class World {
   constructor(host, layer, calm) {
     this.calm = calm; this.layer = layer; this.tags = []; this.job = 0; this.covered = false; this.flat = false;
-    try { this.stage = new Stage(host, { still: calm, widen: false }); this.stage.setField?.("pink", { instant: true }); } catch { this.flat = true; this.stage = { w: innerWidth, h: globalThis.innerHeight || 800, listeners: new Set(), vel: new Float32Array(3 * F.N), slot: [], setCamera() {}, go() {}, start() {}, project: () => [-999, -999], matchPiles: () => null }; }
+    const o = { still: calm, widen: false }, none = { w: innerWidth, h: globalThis.innerHeight || 800, listeners: new Set(), vel: new Float32Array(3 * F.N), slot: [], setCamera() {}, go() {}, start() {}, project: () => [-999, -999], matchPiles: () => null };
+    const flat = () => { try { host.replaceChildren?.(); return new FlatStage(host, o); } catch { this.flat = true; return none; } };
+    try { if (/[?&]2d\b/.test(globalThis.location?.search || "")) throw 0; this.stage = new Stage(host, o); } catch { this.stage = flat(); }          // no 3D here: the same coins in 2D. Add ?2d to the address to see it
+    this.tone = new Tone(calm); this.stage.setField?.("pink", { instant: true }); this.stage.setTone?.(this.tone, DOTS);
+    globalThis.addEventListener?.("pointermove", (e) => e.pointerType !== "touch" && this.tone.touch(e.clientX, e.clientY), { passive: true }); let sy = 0; globalThis.addEventListener?.("scroll", () => { this.tone.push = Math.min(3.5, this.tone.push + Math.abs(scrollY - sy) / 260); sy = scrollY; }, { passive: true });
+    // a computer short of memory can take the 3D away later: carry on from the same place
+    this.swap = () => {
+      const a = this.stage; if (!a.renderer) return; const b = flat(); try { a.renderer.dispose(); } catch { /* already gone */ } if (!b.tick) { this.stage = b; return; }
+      b.cam = b.camA = b.camB = { ...a.cam }; b.shift = b.shiftA = b.shiftB = { ...a.shift }; b.setField(a.fieldName, { instant: true }); b.setTone(this.tone, DOTS); b.last = performance.now() / 1000; this.stage = b; b.listeners.add(() => this.tags.length && this.place()); if (a.target) { b.go(a.target, { instant: true, map: b.slot }); }
+    };
+    const three = this.stage.renderer; if (three) { three.domElement.addEventListener("webglcontextlost", (e) => { e.preventDefault(); this.swap(); }); if (three.debug) three.debug.onShaderError = () => setTimeout(() => this.swap(), 0); }
     this.stage.listeners.add(() => this.tags.length && this.place());
   }
   /** Draw only while some of the table can be seen. */
   start() {
-    const s = this.stage; if (!s.tick) return s.start(); s.last = performance.now() / 1000;
-    const loop = (ms) => { requestAnimationFrame(loop); if (this.covered) { s.last = ms / 1000; return; } this.before?.(ms / 1000); s.tick(ms); }; requestAnimationFrame(loop);
+    if (!this.stage.tick) return this.stage.start(); this.stage.last = performance.now() / 1000;
+    const loop = (ms) => { requestAnimationFrame(loop); const s = this.stage; if (!s.tick) return; if (this.covered) { s.last = ms / 1000; return; } this.before?.(ms / 1000); this.tone.update(ms / 1000, s.w, s.h); try { s.tick(ms); } catch (e) { if (!s.renderer) throw e; this.swap(); return; } if (s.renderer && drawn > 150 && drawn < 600 && document.visibilityState === "visible" && (s.fps || 60) < 22 && s.dpr <= 1) { this.swap(); return; } if (s.renderer) drawn++; if (s.renderer && drawn % 90 === 0 && drawn <= 270 && this.blank(s.renderer.domElement)) this.swap(); }; let drawn = 0; requestAnimationFrame(loop);
+  }
+  /** Some browsers say 3D works and then draw nothing. A picture of one colour, with 1,000 coins on the table, gives that away. */
+  blank(canvas) {
+    try { const c = document.createElement("canvas"), g = c.getContext("2d", { willReadFrequently: true }); c.width = 64; c.height = 36; g.drawImage(canvas, 0, 0, 64, 36); const d = g.getImageData(0, 0, 64, 36).data; let odd = 0; for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - d[0]) + Math.abs(d[i + 1] - d[1]) + Math.abs(d[i + 2] - d[2]) > 40) odd++; return odd < 6; } catch { return false; }
   }
   field(name, at) { this.stage.setField?.(name, { ...at, instant: this.calm }); }
   /** Point the camera so that a piece of the table fills `box`, a part of the window given as fractions. */
@@ -34,10 +50,20 @@ export class World {
     for (const [q, z] of [["x", "sx"], ["y", "sy"]]) { const to = a[z] + (b[z] - a[z]) * k; sh[q] = s.shift[q] + (to - s.shift[q]) * e; }
     s.camA = s.camB = m; s.shiftA = s.shiftB = sh;
   }
-  go(f, o = {}) { this.sound?.(o.loud ?? 0.6); this.stage.go(f, { order: "near", dur: 1.15, stagger: 0.55, lift: 3, ...o, instant: this.calm || o.instant }); }
+  /** Tie the coins to the scroll: k from 0 to 1 carries them from shape i to shape i + 1, forwards or back. */
+  tie(way, i, k) {
+    const s = this.stage; if (!s.place) return;
+    if (way.stage !== s) { way.stage = s; way.on = -1; way.slots = [Array.from(s.slot)]; }
+    for (let j = way.slots.length; j <= i + 1; j++) { const at = new Float32Array(3 * F.N), a = way.shapes[j - 1], q = way.slots[j - 1]; for (let m = 0; m < F.N; m++) at.set(a.p.subarray(3 * m, 3 * m + 3), 3 * q[m]); way.slots[j] = s.match.call({ now: { p: at } }, way.shapes[j]); }
+    if (way.on !== i) { way.on = i; s.place(way.shapes[i], way.slots[i]); s.busyUntil = 0; s.go(way.shapes[i + 1], { order: "random", dur: 1.1, stagger: 0.8, lift: 4.5, ...way.go?.[i + 1], map: way.slots[i + 1] }); way.t = s.clock; way.span = s.busyUntil - s.clock; }
+    s.hold = way.t + k * way.span;
+  }
+  free() { this.stage.hold = null; }
+  go(f, o = {}) { this.free(); this.sound?.(o.loud ?? 0.6); this.stage.go(f, { order: "near", dur: 1.15, stagger: 0.55, lift: 3, ...o, instant: this.calm || o.instant }); }
   /** Coins jump where something happened. */
   kick(id, up = 2.6) { const s = this.stage; if (this.calm || !s.target) return; for (let j = 0; j < F.N; j++) if (id == null || s.target.own?.[j] === id) s.vel[3 * s.slot[j] + 2] += up * (id == null ? 0.4 + Math.random() : 1); }
   splash(px, py) {
+    this.tone.wave(px, py);
     const s = this.stage; if (this.calm || !s.now) return; let hit = 0;
     for (let i = 0; i < F.N; i++) { const [a, b] = s.project(s.now.p[3 * i], s.now.p[3 * i + 1], s.now.p[3 * i + 2]), d = Math.hypot(a - px, b - py), k = Math.max(0, 1 - d / 170); if (k) { hit++; s.vel[3 * i] += ((a - px) / (d || 1)) * k * 7; s.vel[3 * i + 1] -= ((b - py) / (d || 1)) * k * 7; s.vel[3 * i + 2] += k * 13; } }
     if (hit) this.sound?.(Math.min(1, hit / 90));
