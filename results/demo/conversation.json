@@ -1,0 +1,1371 @@
+{
+ "used": {
+  "calls": 8,
+  "in": 42383.2,
+  "out": 1245.6000000000001
+ },
+ "dollars_text_only": 0.1944448,
+ "log": [
+  {
+   "manager": "We are launching a budget gaming headset for students. We want awareness at launch, through gaming and technology review creators. Avoid violent or adult content. Our budget is ₹10,00,000.",
+   "asks": [
+    {
+     "prompt": "Read this campaign brief for a tool that picks YouTube creators. Return JSON only:\n{\"product\": short name, \"goal\": a few words, \"audience\": a few words or \"Not stated\", \"categories\": 1 to 4 from CATEGORIES, \"topics\": 10 to 40 from TOPICS that suitable creators would post about, \"avoid\": any of [\"violent or adult content\",\"medical claims\",\"extreme dieting\"] the brief rules out, \"avoidTopics\": other topics from TOPICS that the brief itself asks to stay away from, usually none, \"cannot_check\": up to 4 short phrases for anything the brief rules out that neither of those two lists can express, usually none, \"budget\": rupees as a number, or null if the brief gives none, \"limits\": {\"minCreators\": n, \"maxMega\": n, \"maxPosts\": n, \"maxSharePercent\": most of the budget for one creator, \"maxRupeesEach\": most rupees for one creator} with only the limits the brief states}\nUse names exactly as listed. maxMega is the most creators with a million or more followers. The three avoid labels are checked separately, post by post, so do not turn them into topics. Do not guess a number the brief does not give.\nCATEGORIES: Autos & Vehicles, Comedy, Education, Entertainment, Film & Animation, Gaming, Howto & Style, People & Blogs, Pets & Animals, Science & Technology, Sports, Travel & Events\nTOPICS: walkthrough, movie, comedy, playthrough, fortnite, android, diy, food, mobile, xbox, song, nintendo, playstation, league, minecraft, ps4, mod, twitch, car, dog, animation, toys, cat, roleplay, dragon, mods, simulator, movies, haul, animal, royale, film, design, training, vlogger, pet, basketball, recipe, makeup, hair, racing, beauty, travel, dance, pokemon, songs, nba, roblox, beginners, vlogs, ios, drama, livestream, lifestyle, trading, sports, recipes, strategy, technology, football, pop, bollywood, cartoon, business, deck, cards, no cursing, comic, bite, fitness, legends, championship, health, dlc, survival, nintendo switch, tech, comics, fashion, tutorials, education, camera, paint, modded, asmr, history, cooking, wwe, weight, fantasy, fighting, craft, shopping, parody, college, care, iphone, disney, pubg mobile, bike, eating, google, healthy, trade, cars, windows, telugu, auto, science, farming, farm, truck, episodes, multiplayer, humor, galaxy, workout, nba 2k19, zombies, dragon ball, rpg, glitch, retro, motivation, sport, call of duty, animals, boxing, coach, ford, tips and tricks, candy, soccer, troll, trolling, gta, cod, sega, cartoons, wedding, eat, simulation, engine, mma, reactions, gym, doctor, weapons, diaries, festival, hollywood, vlogging, documentary, chicken, premier, speech, decor, diet, cinema, assassin, fnaf, painting, phone, squirrel, slime, mountain, tournament, arc, fish, homemade, kitchen, pvp, earth, crafts, motorcycle, rainbow, joke, driving, books, television, ipad, relationship, photo, apk, avengers, dollar, trailers, boyfriend, photography, astrology, ops 4, girlfriend, ride, beginner, indie, tasty, defense, performance, album, weight loss, apple, console, mission, teacher, walkthrough part 1, teaser, bodybuilding, philippines, rumors, samsung, holiday, memes, comic book, animated, arcade, fighter, ps4live, fps, artist, marriage, jailbreak, cook, crime, ink, plants, netflix, toddler, madden, weapon, cookie, foods, sniper, kills, investing, treasure, combat, theater, hangoutsonair, student, dogs, phantom, smash, mario, ps4share, toys for kids, rescue, champions, montage, reddit, nfl, films, romance, street food, steam, oil, leak, glitches, doll, kiss, vegan, evolution, duel, rap, clothing, curry, vlogmas, wrestling, batman, makeup tutorial, computer, dub, kit, turbo, graphics, shooter, tools, conference, dino, hip hop, toddlers, codes, arena, harley, editing, redemption 2, figures, doodle, experiment, blog, esports, sleep, bicycle, surf, skins, ost, production, mukbang, trophy, blast, wood, relationships, virtual reality, course, internet, blackout, teaching, milk, youth, nerf, hall, relaxing, tower, vacation, hyderabad, medical, clear, martial, cutscenes, raid, stay\nBRIEF: \"\"\"We are launching a budget gaming headset for students. We want awareness at launch, through gaming and technology review creators. Avoid violent or adult content. Our budget is ₹10,00,000.\"\"\"",
+     "reply": "{\"product\":\"Budget gaming headset\",\"goal\":\"Awareness at launch\",\"audience\":\"Students\",\"categories\":[\"Gaming\",\"Science & Technology\"],\"topics\":[\"technology\",\"tech\",\"playthrough\",\"walkthrough\",\"mobile\",\"android\",\"xbox\",\"playstation\",\"ps4\",\"nintendo switch\",\"fortnite\",\"minecraft\",\"pubg mobile\",\"roblox\",\"multiplayer\",\"esports\",\"livestream\",\"twitch\",\"tournament\",\"tips and tricks\",\"computer\",\"console\",\"phone\",\"iphone\",\"samsung\",\"student\",\"college\",\"graphics\",\"gta\",\"call of duty\"],\"avoid\":[\"violent or adult content\"],\"avoidTopics\":[],\"cannot_check\":[],\"budget\":1000000,\"limits\":{}}"
+    }
+   ],
+   "calls": [],
+   "read": {
+    "product": "Budget gaming headset",
+    "goal": "Awareness at launch",
+    "audience": "Students",
+    "categories": [
+     "Gaming",
+     "Science & Technology"
+    ],
+    "topics": [
+     "walkthrough",
+     "playthrough",
+     "fortnite",
+     "mobile",
+     "xbox",
+     "nintendo",
+     "playstation",
+     "minecraft",
+     "ps4",
+     "mod",
+     "twitch",
+     "roleplay",
+     "mods",
+     "simulator",
+     "royale",
+     "racing",
+     "pokemon",
+     "nba",
+     "roblox",
+     "livestream",
+     "strategy",
+     "legends",
+     "dlc",
+     "survival",
+     "nintendo switch",
+     "modded",
+     "pubg mobile",
+     "multiplayer",
+     "nba 2k19",
+     "zombies",
+     "dragon ball",
+     "rpg",
+     "glitch",
+     "retro",
+     "call of duty",
+     "gta",
+     "cod",
+     "sega",
+     "weapons",
+     "assassin",
+     "fnaf",
+     "tournament",
+     "pvp",
+     "ops 4",
+     "indie",
+     "console",
+     "walkthrough part 1",
+     "arcade",
+     "fps",
+     "ps4live",
+     "madden",
+     "sniper",
+     "combat",
+     "mario",
+     "ps4share",
+     "steam",
+     "glitches",
+     "shooter",
+     "graphics",
+     "tech",
+     "phone",
+     "iphone",
+     "android",
+     "ios",
+     "samsung",
+     "apple",
+     "google",
+     "computer",
+     "windows",
+     "camera",
+     "ipad",
+     "technology",
+     "trolling",
+     "memes",
+     "montage",
+     "sniper",
+     "league",
+     "booster",
+     "cutscenes"
+    ],
+    "avoidTopics": [],
+    "avoid": [
+     "violent or adult content"
+    ],
+    "cannotCheck": [],
+    "budget": 1000000,
+    "limits": {},
+    "kept": [],
+    "ignored": [],
+    "by": "claude",
+    "tested": true
+   },
+   "plan": {
+    "product": "Budget gaming headset",
+    "budget": 1000000,
+    "spend": 996000,
+    "creators": 8,
+    "posts": 20,
+    "expected_views": 17614000,
+    "if_everyone_lands_low": 2119750,
+    "if_everyone_lands_high": 41493000,
+    "caution_percent": 25,
+    "limits": {
+     "min_creators": 4,
+     "max_with_a_million_followers": 2,
+     "max_posts_each": 3,
+     "max_share_percent": 35
+    },
+    "left_out_by_you": [],
+    "topic_check": "off",
+    "creators_who_fit": 326,
+    "held_for_you": [],
+    "campaign_rules_this_plan_goes_past": [],
+    "auditor_doubts": [],
+    "plan": [
+     {
+      "creator": "ST-1499",
+      "posts": 1,
+      "amount": 300000,
+      "expected_views": 12700000,
+      "low": 668000,
+      "high": 29500000
+     },
+     {
+      "creator": "ST-0084",
+      "posts": 2,
+      "amount": 240000,
+      "expected_views": 1380000,
+      "low": 763000,
+      "high": 2450000
+     },
+     {
+      "creator": "GA-0604",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 934000,
+      "low": 46900,
+      "high": 2220000
+     },
+     {
+      "creator": "GA-0858",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 754000,
+      "low": 309000,
+      "high": 1320000
+     },
+     {
+      "creator": "GA-2226",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 620000,
+      "low": 128000,
+      "high": 1110000
+     },
+     {
+      "creator": "GA-1202",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 663000,
+      "low": 193000,
+      "high": 982000
+     },
+     {
+      "creator": "GA-1831",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 453000,
+      "low": 5310,
+      "high": 3680000
+     },
+     {
+      "creator": "GA-1913",
+      "posts": 2,
+      "amount": 24000,
+      "expected_views": 110000,
+      "low": 6540,
+      "high": 231000
+     }
+    ]
+   }
+  },
+  {
+   "manager": "Why is ST-0084 in the plan?",
+   "asks": [
+    {
+     "prompt": "You help a brand manager with a spending plan for creators. They are not technical.\nRules: use only figures from FACTS or a tool result, copied or rounded. Never calculate a new figure, and never guess one. If you do not have a figure, look it up or say you do not have it. To change anything, call change_plan, then say what changed and what it does to the expected views. If the manager only asks what would happen, call try_change instead, and offer to make the change. The numbers are predictions from past posts, not promises. The plan is a recommendation: only the manager can approve it, and you cannot pay anyone. You cannot change the brief's topics, categories or things to avoid: ask the manager to edit the brief at the top and press Make a plan. Creators are known by codes, and we do not know their audiences.\nWrite rupees the Indian way (₹7,92,000 or ₹7.92 lakh, never ₹792,000) and views as this page does (17.6 million, 526k, never lakh or crore). If a result has notes, a campaign rule the plan goes past, or auditor_doubts of 40 percent or more that you have not mentioned yet, tell the manager. Answer in one to three short sentences, plain words, no lists, no headings.\nFACTS: {\"product\":\"Budget gaming headset\",\"budget\":1000000,\"spend\":996000,\"creators\":8,\"posts\":20,\"expected_views\":17614000,\"if_everyone_lands_low\":2119750,\"if_everyone_lands_high\":41493000,\"caution_percent\":25,\"limits\":{\"min_creators\":4,\"max_with_a_million_followers\":2,\"max_posts_each\":3,\"max_share_percent\":35},\"left_out_by_you\":[],\"topic_check\":\"off\",\"creators_who_fit\":326,\"held_for_you\":[],\"campaign_rules_this_plan_goes_past\":[],\"auditor_doubts\":[],\"plan\":[{\"creator\":\"ST-1499\",\"posts\":1,\"amount\":300000,\"expected_views\":12700000,\"low\":668000,\"high\":29500000},{\"creator\":\"ST-0084\",\"posts\":2,\"amount\":240000,\"expected_views\":1380000,\"low\":763000,\"high\":2450000},{\"creator\":\"GA-0604\",\"posts\":3,\"amount\":120000,\"expected_views\":934000,\"low\":46900,\"high\":2220000},{\"creator\":\"GA-0858\",\"posts\":3,\"amount\":120000,\"expected_views\":754000,\"low\":309000,\"high\":1320000},{\"creator\":\"GA-2226\",\"posts\":3,\"amount\":120000,\"expected_views\":620000,\"low\":128000,\"high\":1110000},{\"creator\":\"GA-1202\",\"posts\":3,\"amount\":36000,\"expected_views\":663000,\"low\":193000,\"high\":982000},{\"creator\":\"GA-1831\",\"posts\":3,\"amount\":36000,\"expected_views\":453000,\"low\":5310,\"high\":3680000},{\"creator\":\"GA-1913\",\"posts\":2,\"amount\":24000,\"expected_views\":110000,\"low\":6540,\"high\":231000}]}\n\nMANAGER: Why is ST-0084 in the plan?",
+     "reply": "ST-0084 ranks 5 of the 326 creators who fit for value: for ₹2,40,000 we expect about 1.38 million views from 2 posts, and even the low estimate is 763k. They post mostly in your brief's categories, and the Auditor sees nothing unusual in their record. One caution: none of their recent posts mention your brief's topics (they are about history, evolution and earth), so tell me if you would like to see the plan without them."
+    }
+   ],
+   "calls": [
+    {
+     "tool": "look_up_creator",
+     "input": {
+      "creator": "ST-0084"
+     },
+     "result": {
+      "creator": "ST-0084",
+      "category": "Science & Technology",
+      "followers": 960000,
+      "price_per_post": 120000,
+      "in_plan_posts": 2,
+      "amount": 240000,
+      "usual_views_per_post": 526000,
+      "for_posts": 2,
+      "expected_views": 1380000,
+      "low_views": 763000,
+      "high_views": 2450000,
+      "value_rank": "5 of 326",
+      "audit_risk_percent": 1,
+      "audit_notes": [],
+      "recent_topics": [
+       "history",
+       "evolution",
+       "earth"
+      ],
+      "posts_matching_brief_topics_percent": 0,
+      "posts_in_brief_categories_percent": 79,
+      "reasons": [
+       "Ranks 5 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+       "We expect about 1.3 times their usual 526k views a post.",
+       "Recent posts are about history, evolution, earth. We expect “history” to grow faster than most topics.",
+       "None of their recent posts mention the brief’s topics.",
+       "The Auditor sees nothing unusual in their record."
+      ]
+     }
+    }
+   ],
+   "answer": "ST-0084 ranks 5 of the 326 creators who fit for value: for ₹2,40,000 we expect about 1.38 million views from 2 posts, and even the low estimate is 763k. They post mostly in your brief's categories, and the Auditor sees nothing unusual in their record. One caution: none of their recent posts mention your brief's topics (they are about history, evolution and earth), so tell me if you would like to see the plan without them.",
+   "by": "claude",
+   "legal": true,
+   "plan": {
+    "product": "Budget gaming headset",
+    "budget": 1000000,
+    "spend": 996000,
+    "creators": 8,
+    "posts": 20,
+    "expected_views": 17614000,
+    "if_everyone_lands_low": 2119750,
+    "if_everyone_lands_high": 41493000,
+    "caution_percent": 25,
+    "limits": {
+     "min_creators": 4,
+     "max_with_a_million_followers": 2,
+     "max_posts_each": 3,
+     "max_share_percent": 35
+    },
+    "left_out_by_you": [],
+    "topic_check": "off",
+    "creators_who_fit": 326,
+    "held_for_you": [],
+    "campaign_rules_this_plan_goes_past": [],
+    "auditor_doubts": [],
+    "plan": [
+     {
+      "creator": "ST-1499",
+      "posts": 1,
+      "amount": 300000,
+      "expected_views": 12700000,
+      "low": 668000,
+      "high": 29500000
+     },
+     {
+      "creator": "ST-0084",
+      "posts": 2,
+      "amount": 240000,
+      "expected_views": 1380000,
+      "low": 763000,
+      "high": 2450000
+     },
+     {
+      "creator": "GA-0604",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 934000,
+      "low": 46900,
+      "high": 2220000
+     },
+     {
+      "creator": "GA-0858",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 754000,
+      "low": 309000,
+      "high": 1320000
+     },
+     {
+      "creator": "GA-2226",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 620000,
+      "low": 128000,
+      "high": 1110000
+     },
+     {
+      "creator": "GA-1202",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 663000,
+      "low": 193000,
+      "high": 982000
+     },
+     {
+      "creator": "GA-1831",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 453000,
+      "low": 5310,
+      "high": 3680000
+     },
+     {
+      "creator": "GA-1913",
+      "posts": 2,
+      "amount": 24000,
+      "expected_views": 110000,
+      "low": 6540,
+      "high": 231000
+     }
+    ]
+   }
+  },
+  {
+   "manager": "Only creators who post about my topics, please",
+   "asks": [
+    {
+     "prompt": "You help a brand manager with a spending plan for creators. They are not technical.\nRules: use only figures from FACTS or a tool result, copied or rounded. Never calculate a new figure, and never guess one. If you do not have a figure, look it up or say you do not have it. To change anything, call change_plan, then say what changed and what it does to the expected views. If the manager only asks what would happen, call try_change instead, and offer to make the change. The numbers are predictions from past posts, not promises. The plan is a recommendation: only the manager can approve it, and you cannot pay anyone. You cannot change the brief's topics, categories or things to avoid: ask the manager to edit the brief at the top and press Make a plan. Creators are known by codes, and we do not know their audiences.\nWrite rupees the Indian way (₹7,92,000 or ₹7.92 lakh, never ₹792,000) and views as this page does (17.6 million, 526k, never lakh or crore). If a result has notes, a campaign rule the plan goes past, or auditor_doubts of 40 percent or more that you have not mentioned yet, tell the manager. Answer in one to three short sentences, plain words, no lists, no headings.\nFACTS: {\"product\":\"Budget gaming headset\",\"budget\":1000000,\"spend\":996000,\"creators\":8,\"posts\":20,\"expected_views\":17614000,\"if_everyone_lands_low\":2119750,\"if_everyone_lands_high\":41493000,\"caution_percent\":25,\"limits\":{\"min_creators\":4,\"max_with_a_million_followers\":2,\"max_posts_each\":3,\"max_share_percent\":35},\"left_out_by_you\":[],\"topic_check\":\"off\",\"creators_who_fit\":326,\"held_for_you\":[],\"campaign_rules_this_plan_goes_past\":[],\"auditor_doubts\":[],\"plan\":[{\"creator\":\"ST-1499\",\"posts\":1,\"amount\":300000,\"expected_views\":12700000,\"low\":668000,\"high\":29500000},{\"creator\":\"ST-0084\",\"posts\":2,\"amount\":240000,\"expected_views\":1380000,\"low\":763000,\"high\":2450000},{\"creator\":\"GA-0604\",\"posts\":3,\"amount\":120000,\"expected_views\":934000,\"low\":46900,\"high\":2220000},{\"creator\":\"GA-0858\",\"posts\":3,\"amount\":120000,\"expected_views\":754000,\"low\":309000,\"high\":1320000},{\"creator\":\"GA-2226\",\"posts\":3,\"amount\":120000,\"expected_views\":620000,\"low\":128000,\"high\":1110000},{\"creator\":\"GA-1202\",\"posts\":3,\"amount\":36000,\"expected_views\":663000,\"low\":193000,\"high\":982000},{\"creator\":\"GA-1831\",\"posts\":3,\"amount\":36000,\"expected_views\":453000,\"low\":5310,\"high\":3680000},{\"creator\":\"GA-1913\",\"posts\":2,\"amount\":24000,\"expected_views\":110000,\"low\":6540,\"high\":231000}]}\nMANAGER: Why is ST-0084 in the plan?\nASSISTANT: ST-0084 ranks 5 of the 326 creators who fit for value: for ₹2,40,000 we expect about 1.38 million views from 2 posts, and even the low estimate is 763k. They post mostly in your brief's categories, and the Auditor sees nothing unusual in their record. One caution: none of their recent posts mention your brief's topics (they are about history, evolution and earth), so tell me if you would like to see the plan without them.\nMANAGER: Only creators who post about my topics, please",
+     "reply": "Done: the plan now only uses creators where at least half of their recent posts mention your brief's topics, so GA-2318 has replaced ST-0084 with 2 posts for ₹2,40,000. Expected views go from 17.6 million to 17.3 million, and the total spend stays at ₹9,96,000. The other seven creators already passed the check and are unchanged."
+    },
+    {
+     "prompt": "You help a brand manager with a spending plan for creators. They are not technical.\nRules: use only figures from FACTS or a tool result, copied or rounded. Never calculate a new figure, and never guess one. If you do not have a figure, look it up or say you do not have it. To change anything, call change_plan, then say what changed and what it does to the expected views. If the manager only asks what would happen, call try_change instead, and offer to make the change. The numbers are predictions from past posts, not promises. The plan is a recommendation: only the manager can approve it, and you cannot pay anyone. You cannot change the brief's topics, categories or things to avoid: ask the manager to edit the brief at the top and press Make a plan. Creators are known by codes, and we do not know their audiences.\nWrite rupees the Indian way (₹7,92,000 or ₹7.92 lakh, never ₹792,000) and views as this page does (17.6 million, 526k, never lakh or crore). If a result has notes, a campaign rule the plan goes past, or auditor_doubts of 40 percent or more that you have not mentioned yet, tell the manager. Answer in one to three short sentences, plain words, no lists, no headings.\nFACTS: {\"product\":\"Budget gaming headset\",\"budget\":1000000,\"spend\":996000,\"creators\":8,\"posts\":20,\"expected_views\":17614000,\"if_everyone_lands_low\":2119750,\"if_everyone_lands_high\":41493000,\"caution_percent\":25,\"limits\":{\"min_creators\":4,\"max_with_a_million_followers\":2,\"max_posts_each\":3,\"max_share_percent\":35},\"left_out_by_you\":[],\"topic_check\":\"off\",\"creators_who_fit\":326,\"held_for_you\":[],\"campaign_rules_this_plan_goes_past\":[],\"auditor_doubts\":[],\"plan\":[{\"creator\":\"ST-1499\",\"posts\":1,\"amount\":300000,\"expected_views\":12700000,\"low\":668000,\"high\":29500000},{\"creator\":\"ST-0084\",\"posts\":2,\"amount\":240000,\"expected_views\":1380000,\"low\":763000,\"high\":2450000},{\"creator\":\"GA-0604\",\"posts\":3,\"amount\":120000,\"expected_views\":934000,\"low\":46900,\"high\":2220000},{\"creator\":\"GA-0858\",\"posts\":3,\"amount\":120000,\"expected_views\":754000,\"low\":309000,\"high\":1320000},{\"creator\":\"GA-2226\",\"posts\":3,\"amount\":120000,\"expected_views\":620000,\"low\":128000,\"high\":1110000},{\"creator\":\"GA-1202\",\"posts\":3,\"amount\":36000,\"expected_views\":663000,\"low\":193000,\"high\":982000},{\"creator\":\"GA-1831\",\"posts\":3,\"amount\":36000,\"expected_views\":453000,\"low\":5310,\"high\":3680000},{\"creator\":\"GA-1913\",\"posts\":2,\"amount\":24000,\"expected_views\":110000,\"low\":6540,\"high\":231000}]}\nMANAGER: Why is ST-0084 in the plan?\nASSISTANT: ST-0084 ranks 5 of the 326 creators who fit for value: for ₹2,40,000 we expect about 1.38 million views from 2 posts, and even the low estimate is 763k. They post mostly in your brief's categories, and the Auditor sees nothing unusual in their record. One caution: none of their recent posts mention your brief's topics (they are about history, evolution and earth), so tell me if you would like to see the plan without them.\nMANAGER: Only creators who post about my topics, please\nYour last answer was: \"Done: the plan now only uses creators where at least half of their recent posts mention your brief's topics, so GA-2318 has replaced ST-0084 with 2 posts for ₹2,40,000. Expected views go from 17.6 million to 17.3 million, and the total spend stays at ₹9,96,000. The other seven creators already passed the check and are unchanged.\". These parts have no source or are not true of the plan: 7. The plan is now: {\"product\":\"Budget gaming headset\",\"budget\":1000000,\"spend\":996000,\"creators\":8,\"posts\":20,\"expected_views\":17314000,\"if_everyone_lands_low\":1897750,\"if_everyone_lands_high\":40903000,\"caution_percent\":25,\"limits\":{\"min_creators\":4,\"max_with_a_million_followers\":2,\"max_posts_each\":3,\"max_share_percent\":35},\"left_out_by_you\":[],\"topic_check\":\"on\",\"creators_who_fit\":243,\"held_for_you\":[],\"campaign_rules_this_plan_goes_past\":[],\"auditor_doubts\":[],\"plan\":[{\"creator\":\"ST-1499\",\"posts\":1,\"amount\":300000,\"expected_views\":12700000,\"low\":668000,\"high\":29500000},{\"creator\":\"GA-2318\",\"posts\":2,\"amount\":240000,\"expected_views\":1080000,\"low\":541000,\"high\":1860000},{\"creator\":\"GA-0604\",\"posts\":3,\"amount\":120000,\"expected_views\":934000,\"low\":46900,\"high\":2220000},{\"creator\":\"GA-0858\",\"posts\":3,\"amount\":120000,\"expected_views\":754000,\"low\":309000,\"high\":1320000},{\"creator\":\"GA-2226\",\"posts\":3,\"amount\":120000,\"expected_views\":620000,\"low\":128000,\"high\":1110000},{\"creator\":\"GA-1202\",\"posts\":3,\"amount\":36000,\"expected_views\":663000,\"low\":193000,\"high\":982000},{\"creator\":\"GA-1831\",\"posts\":3,\"amount\":36000,\"expected_views\":453000,\"low\":5310,\"high\":3680000},{\"creator\":\"GA-1913\",\"posts\":2,\"amount\":24000,\"expected_views\":110000,\"low\":6540,\"high\":231000}]}. Answer again using only figures you were given, or none.",
+     "reply": "Done: the plan now only uses creators where at least half of their recent posts mention your brief's topics, so GA-2318 has replaced ST-0084 with 2 posts for ₹2,40,000. Expected views go from 17.6 million to 17.3 million, and the total spend stays at ₹9,96,000. Everyone else in the plan stays the same."
+    }
+   ],
+   "calls": [
+    {
+     "tool": "change_plan",
+     "input": {
+      "must_match_topics": true
+     },
+     "result": {
+      "legal": true,
+      "product": "Budget gaming headset",
+      "budget": 1000000,
+      "spend": 996000,
+      "creators": 8,
+      "posts": 20,
+      "expected_views": 17314000,
+      "if_everyone_lands_low": 1897750,
+      "if_everyone_lands_high": 40903000,
+      "caution_percent": 25,
+      "limits": {
+       "min_creators": 4,
+       "max_with_a_million_followers": 2,
+       "max_posts_each": 3,
+       "max_share_percent": 35
+      },
+      "left_out_by_you": [],
+      "topic_check": "on",
+      "creators_who_fit": 243,
+      "held_for_you": [],
+      "campaign_rules_this_plan_goes_past": [],
+      "auditor_doubts": [],
+      "plan": [
+       {
+        "creator": "ST-1499",
+        "posts": 1,
+        "amount": 300000,
+        "expected_views": 12700000,
+        "low": 668000,
+        "high": 29500000
+       },
+       {
+        "creator": "GA-2318",
+        "posts": 2,
+        "amount": 240000,
+        "expected_views": 1080000,
+        "low": 541000,
+        "high": 1860000
+       },
+       {
+        "creator": "GA-0604",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 934000,
+        "low": 46900,
+        "high": 2220000
+       },
+       {
+        "creator": "GA-0858",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 754000,
+        "low": 309000,
+        "high": 1320000
+       },
+       {
+        "creator": "GA-2226",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 620000,
+        "low": 128000,
+        "high": 1110000
+       },
+       {
+        "creator": "GA-1202",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 663000,
+        "low": 193000,
+        "high": 982000
+       },
+       {
+        "creator": "GA-1831",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 453000,
+        "low": 5310,
+        "high": 3680000
+       },
+       {
+        "creator": "GA-1913",
+        "posts": 2,
+        "amount": 24000,
+        "expected_views": 110000,
+        "low": 6540,
+        "high": 231000
+       }
+      ]
+     }
+    }
+   ],
+   "answer": "Done: the plan now only uses creators where at least half of their recent posts mention your brief's topics, so GA-2318 has replaced ST-0084 with 2 posts for ₹2,40,000. Expected views go from 17.6 million to 17.3 million, and the total spend stays at ₹9,96,000. Everyone else in the plan stays the same.",
+   "by": "claude",
+   "legal": true,
+   "plan": {
+    "product": "Budget gaming headset",
+    "budget": 1000000,
+    "spend": 996000,
+    "creators": 8,
+    "posts": 20,
+    "expected_views": 17314000,
+    "if_everyone_lands_low": 1897750,
+    "if_everyone_lands_high": 40903000,
+    "caution_percent": 25,
+    "limits": {
+     "min_creators": 4,
+     "max_with_a_million_followers": 2,
+     "max_posts_each": 3,
+     "max_share_percent": 35
+    },
+    "left_out_by_you": [],
+    "topic_check": "on",
+    "creators_who_fit": 243,
+    "held_for_you": [],
+    "campaign_rules_this_plan_goes_past": [],
+    "auditor_doubts": [],
+    "plan": [
+     {
+      "creator": "ST-1499",
+      "posts": 1,
+      "amount": 300000,
+      "expected_views": 12700000,
+      "low": 668000,
+      "high": 29500000
+     },
+     {
+      "creator": "GA-2318",
+      "posts": 2,
+      "amount": 240000,
+      "expected_views": 1080000,
+      "low": 541000,
+      "high": 1860000
+     },
+     {
+      "creator": "GA-0604",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 934000,
+      "low": 46900,
+      "high": 2220000
+     },
+     {
+      "creator": "GA-0858",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 754000,
+      "low": 309000,
+      "high": 1320000
+     },
+     {
+      "creator": "GA-2226",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 620000,
+      "low": 128000,
+      "high": 1110000
+     },
+     {
+      "creator": "GA-1202",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 663000,
+      "low": 193000,
+      "high": 982000
+     },
+     {
+      "creator": "GA-1831",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 453000,
+      "low": 5310,
+      "high": 3680000
+     },
+     {
+      "creator": "GA-1913",
+      "posts": 2,
+      "amount": 24000,
+      "expected_views": 110000,
+      "low": 6540,
+      "high": 231000
+     }
+    ]
+   }
+  },
+  {
+   "manager": "What if we leave out ST-1499?",
+   "asks": [
+    {
+     "prompt": "You help a brand manager with a spending plan for creators. They are not technical.\nRules: use only figures from FACTS or a tool result, copied or rounded. Never calculate a new figure, and never guess one. If you do not have a figure, look it up or say you do not have it. To change anything, call change_plan, then say what changed and what it does to the expected views. If the manager only asks what would happen, call try_change instead, and offer to make the change. The numbers are predictions from past posts, not promises. The plan is a recommendation: only the manager can approve it, and you cannot pay anyone. You cannot change the brief's topics, categories or things to avoid: ask the manager to edit the brief at the top and press Make a plan. Creators are known by codes, and we do not know their audiences.\nWrite rupees the Indian way (₹7,92,000 or ₹7.92 lakh, never ₹792,000) and views as this page does (17.6 million, 526k, never lakh or crore). If a result has notes, a campaign rule the plan goes past, or auditor_doubts of 40 percent or more that you have not mentioned yet, tell the manager. Answer in one to three short sentences, plain words, no lists, no headings.\nFACTS: {\"product\":\"Budget gaming headset\",\"budget\":1000000,\"spend\":996000,\"creators\":8,\"posts\":20,\"expected_views\":17314000,\"if_everyone_lands_low\":1897750,\"if_everyone_lands_high\":40903000,\"caution_percent\":25,\"limits\":{\"min_creators\":4,\"max_with_a_million_followers\":2,\"max_posts_each\":3,\"max_share_percent\":35},\"left_out_by_you\":[],\"topic_check\":\"on\",\"creators_who_fit\":243,\"held_for_you\":[],\"campaign_rules_this_plan_goes_past\":[],\"auditor_doubts\":[],\"plan\":[{\"creator\":\"ST-1499\",\"posts\":1,\"amount\":300000,\"expected_views\":12700000,\"low\":668000,\"high\":29500000},{\"creator\":\"GA-2318\",\"posts\":2,\"amount\":240000,\"expected_views\":1080000,\"low\":541000,\"high\":1860000},{\"creator\":\"GA-0604\",\"posts\":3,\"amount\":120000,\"expected_views\":934000,\"low\":46900,\"high\":2220000},{\"creator\":\"GA-0858\",\"posts\":3,\"amount\":120000,\"expected_views\":754000,\"low\":309000,\"high\":1320000},{\"creator\":\"GA-2226\",\"posts\":3,\"amount\":120000,\"expected_views\":620000,\"low\":128000,\"high\":1110000},{\"creator\":\"GA-1202\",\"posts\":3,\"amount\":36000,\"expected_views\":663000,\"low\":193000,\"high\":982000},{\"creator\":\"GA-1831\",\"posts\":3,\"amount\":36000,\"expected_views\":453000,\"low\":5310,\"high\":3680000},{\"creator\":\"GA-1913\",\"posts\":2,\"amount\":24000,\"expected_views\":110000,\"low\":6540,\"high\":231000}]}\nMANAGER: Why is ST-0084 in the plan?\nASSISTANT: ST-0084 ranks 5 of the 326 creators who fit for value: for ₹2,40,000 we expect about 1.38 million views from 2 posts, and even the low estimate is 763k. They post mostly in your brief's categories, and the Auditor sees nothing unusual in their record. One caution: none of their recent posts mention your brief's topics (they are about history, evolution and earth), so tell me if you would like to see the plan without them.\nMANAGER: Only creators who post about my topics, please\nASSISTANT: Done: the plan now only uses creators where at least half of their recent posts mention your brief's topics, so GA-2318 has replaced ST-0084 with 2 posts for ₹2,40,000. Expected views go from 17.6 million to 17.3 million, and the total spend stays at ₹9,96,000. Everyone else in the plan stays the same.\nMANAGER: What if we leave out ST-1499?",
+     "reply": "Expected views would fall from 17.3 million to 5.7 million, with GA-1506 taking the place of ST-1499 for the same ₹3,00,000. If everyone lands at their low estimate, the two plans are much closer: 1.77 million views without ST-1499, against 1.9 million now. I have not changed anything yet; would you like me to leave ST-1499 out?"
+    }
+   ],
+   "calls": [
+    {
+     "tool": "try_change",
+     "input": {
+      "leave_out": [
+       "ST-1499"
+      ]
+     },
+     "result": {
+      "only_a_trial": true,
+      "legal": true,
+      "product": "Budget gaming headset",
+      "budget": 1000000,
+      "spend": 996000,
+      "creators": 8,
+      "posts": 20,
+      "expected_views": 5694000,
+      "if_everyone_lands_low": 1767750,
+      "if_everyone_lands_high": 13083000,
+      "caution_percent": 25,
+      "limits": {
+       "min_creators": 4,
+       "max_with_a_million_followers": 2,
+       "max_posts_each": 3,
+       "max_share_percent": 35
+      },
+      "left_out_by_you": [
+       "ST-1499"
+      ],
+      "topic_check": "on",
+      "creators_who_fit": 243,
+      "held_for_you": [],
+      "campaign_rules_this_plan_goes_past": [],
+      "auditor_doubts": [],
+      "plan": [
+       {
+        "creator": "GA-1506",
+        "posts": 1,
+        "amount": 300000,
+        "expected_views": 1080000,
+        "low": 538000,
+        "high": 1680000
+       },
+       {
+        "creator": "GA-2318",
+        "posts": 2,
+        "amount": 240000,
+        "expected_views": 1080000,
+        "low": 541000,
+        "high": 1860000
+       },
+       {
+        "creator": "GA-0604",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 934000,
+        "low": 46900,
+        "high": 2220000
+       },
+       {
+        "creator": "GA-0858",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 754000,
+        "low": 309000,
+        "high": 1320000
+       },
+       {
+        "creator": "GA-2226",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 620000,
+        "low": 128000,
+        "high": 1110000
+       },
+       {
+        "creator": "GA-1202",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 663000,
+        "low": 193000,
+        "high": 982000
+       },
+       {
+        "creator": "GA-1831",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 453000,
+        "low": 5310,
+        "high": 3680000
+       },
+       {
+        "creator": "GA-1913",
+        "posts": 2,
+        "amount": 24000,
+        "expected_views": 110000,
+        "low": 6540,
+        "high": 231000
+       }
+      ]
+     }
+    }
+   ],
+   "answer": "Expected views would fall from 17.3 million to 5.7 million, with GA-1506 taking the place of ST-1499 for the same ₹3,00,000. If everyone lands at their low estimate, the two plans are much closer: 1.77 million views without ST-1499, against 1.9 million now. I have not changed anything yet; would you like me to leave ST-1499 out?",
+   "by": "claude",
+   "legal": true,
+   "plan": {
+    "product": "Budget gaming headset",
+    "budget": 1000000,
+    "spend": 996000,
+    "creators": 8,
+    "posts": 20,
+    "expected_views": 17314000,
+    "if_everyone_lands_low": 1897750,
+    "if_everyone_lands_high": 40903000,
+    "caution_percent": 25,
+    "limits": {
+     "min_creators": 4,
+     "max_with_a_million_followers": 2,
+     "max_posts_each": 3,
+     "max_share_percent": 35
+    },
+    "left_out_by_you": [],
+    "topic_check": "on",
+    "creators_who_fit": 243,
+    "held_for_you": [],
+    "campaign_rules_this_plan_goes_past": [],
+    "auditor_doubts": [],
+    "plan": [
+     {
+      "creator": "ST-1499",
+      "posts": 1,
+      "amount": 300000,
+      "expected_views": 12700000,
+      "low": 668000,
+      "high": 29500000
+     },
+     {
+      "creator": "GA-2318",
+      "posts": 2,
+      "amount": 240000,
+      "expected_views": 1080000,
+      "low": 541000,
+      "high": 1860000
+     },
+     {
+      "creator": "GA-0604",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 934000,
+      "low": 46900,
+      "high": 2220000
+     },
+     {
+      "creator": "GA-0858",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 754000,
+      "low": 309000,
+      "high": 1320000
+     },
+     {
+      "creator": "GA-2226",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 620000,
+      "low": 128000,
+      "high": 1110000
+     },
+     {
+      "creator": "GA-1202",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 663000,
+      "low": 193000,
+      "high": 982000
+     },
+     {
+      "creator": "GA-1831",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 453000,
+      "low": 5310,
+      "high": 3680000
+     },
+     {
+      "creator": "GA-1913",
+      "posts": 2,
+      "amount": 24000,
+      "expected_views": 110000,
+      "low": 6540,
+      "high": 231000
+     }
+    ]
+   }
+  },
+  {
+   "manager": "Yes, do it",
+   "asks": [
+    {
+     "prompt": "You help a brand manager with a spending plan for creators. They are not technical.\nRules: use only figures from FACTS or a tool result, copied or rounded. Never calculate a new figure, and never guess one. If you do not have a figure, look it up or say you do not have it. To change anything, call change_plan, then say what changed and what it does to the expected views. If the manager only asks what would happen, call try_change instead, and offer to make the change. The numbers are predictions from past posts, not promises. The plan is a recommendation: only the manager can approve it, and you cannot pay anyone. You cannot change the brief's topics, categories or things to avoid: ask the manager to edit the brief at the top and press Make a plan. Creators are known by codes, and we do not know their audiences.\nWrite rupees the Indian way (₹7,92,000 or ₹7.92 lakh, never ₹792,000) and views as this page does (17.6 million, 526k, never lakh or crore). If a result has notes, a campaign rule the plan goes past, or auditor_doubts of 40 percent or more that you have not mentioned yet, tell the manager. Answer in one to three short sentences, plain words, no lists, no headings.\nFACTS: {\"product\":\"Budget gaming headset\",\"budget\":1000000,\"spend\":996000,\"creators\":8,\"posts\":20,\"expected_views\":17314000,\"if_everyone_lands_low\":1897750,\"if_everyone_lands_high\":40903000,\"caution_percent\":25,\"limits\":{\"min_creators\":4,\"max_with_a_million_followers\":2,\"max_posts_each\":3,\"max_share_percent\":35},\"left_out_by_you\":[],\"topic_check\":\"on\",\"creators_who_fit\":243,\"held_for_you\":[],\"campaign_rules_this_plan_goes_past\":[],\"auditor_doubts\":[],\"plan\":[{\"creator\":\"ST-1499\",\"posts\":1,\"amount\":300000,\"expected_views\":12700000,\"low\":668000,\"high\":29500000},{\"creator\":\"GA-2318\",\"posts\":2,\"amount\":240000,\"expected_views\":1080000,\"low\":541000,\"high\":1860000},{\"creator\":\"GA-0604\",\"posts\":3,\"amount\":120000,\"expected_views\":934000,\"low\":46900,\"high\":2220000},{\"creator\":\"GA-0858\",\"posts\":3,\"amount\":120000,\"expected_views\":754000,\"low\":309000,\"high\":1320000},{\"creator\":\"GA-2226\",\"posts\":3,\"amount\":120000,\"expected_views\":620000,\"low\":128000,\"high\":1110000},{\"creator\":\"GA-1202\",\"posts\":3,\"amount\":36000,\"expected_views\":663000,\"low\":193000,\"high\":982000},{\"creator\":\"GA-1831\",\"posts\":3,\"amount\":36000,\"expected_views\":453000,\"low\":5310,\"high\":3680000},{\"creator\":\"GA-1913\",\"posts\":2,\"amount\":24000,\"expected_views\":110000,\"low\":6540,\"high\":231000}]}\nMANAGER: Why is ST-0084 in the plan?\nASSISTANT: ST-0084 ranks 5 of the 326 creators who fit for value: for ₹2,40,000 we expect about 1.38 million views from 2 posts, and even the low estimate is 763k. They post mostly in your brief's categories, and the Auditor sees nothing unusual in their record. One caution: none of their recent posts mention your brief's topics (they are about history, evolution and earth), so tell me if you would like to see the plan without them.\nMANAGER: Only creators who post about my topics, please\nASSISTANT: Done: the plan now only uses creators where at least half of their recent posts mention your brief's topics, so GA-2318 has replaced ST-0084 with 2 posts for ₹2,40,000. Expected views go from 17.6 million to 17.3 million, and the total spend stays at ₹9,96,000. Everyone else in the plan stays the same.\nMANAGER: What if we leave out ST-1499?\nASSISTANT: Expected views would fall from 17.3 million to 5.7 million, with GA-1506 taking the place of ST-1499 for the same ₹3,00,000. If everyone lands at their low estimate, the two plans are much closer: 1.77 million views without ST-1499, against 1.9 million now. I have not changed anything yet; would you like me to leave ST-1499 out?\nMANAGER: Yes, do it",
+     "reply": "Done: ST-1499 is out, and GA-1506 takes their place with 1 post for ₹3,00,000. Expected views drop from 17.3 million to 5.7 million, while the total spend stays at ₹9,96,000. If you change your mind, just ask me to bring ST-1499 back."
+    }
+   ],
+   "calls": [
+    {
+     "tool": "change_plan",
+     "input": {
+      "leave_out": [
+       "ST-1499"
+      ]
+     },
+     "result": {
+      "legal": true,
+      "product": "Budget gaming headset",
+      "budget": 1000000,
+      "spend": 996000,
+      "creators": 8,
+      "posts": 20,
+      "expected_views": 5694000,
+      "if_everyone_lands_low": 1767750,
+      "if_everyone_lands_high": 13083000,
+      "caution_percent": 25,
+      "limits": {
+       "min_creators": 4,
+       "max_with_a_million_followers": 2,
+       "max_posts_each": 3,
+       "max_share_percent": 35
+      },
+      "left_out_by_you": [
+       "ST-1499"
+      ],
+      "topic_check": "on",
+      "creators_who_fit": 243,
+      "held_for_you": [],
+      "campaign_rules_this_plan_goes_past": [],
+      "auditor_doubts": [],
+      "plan": [
+       {
+        "creator": "GA-1506",
+        "posts": 1,
+        "amount": 300000,
+        "expected_views": 1080000,
+        "low": 538000,
+        "high": 1680000
+       },
+       {
+        "creator": "GA-2318",
+        "posts": 2,
+        "amount": 240000,
+        "expected_views": 1080000,
+        "low": 541000,
+        "high": 1860000
+       },
+       {
+        "creator": "GA-0604",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 934000,
+        "low": 46900,
+        "high": 2220000
+       },
+       {
+        "creator": "GA-0858",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 754000,
+        "low": 309000,
+        "high": 1320000
+       },
+       {
+        "creator": "GA-2226",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 620000,
+        "low": 128000,
+        "high": 1110000
+       },
+       {
+        "creator": "GA-1202",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 663000,
+        "low": 193000,
+        "high": 982000
+       },
+       {
+        "creator": "GA-1831",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 453000,
+        "low": 5310,
+        "high": 3680000
+       },
+       {
+        "creator": "GA-1913",
+        "posts": 2,
+        "amount": 24000,
+        "expected_views": 110000,
+        "low": 6540,
+        "high": 231000
+       }
+      ]
+     }
+    }
+   ],
+   "answer": "Done: ST-1499 is out, and GA-1506 takes their place with 1 post for ₹3,00,000. Expected views drop from 17.3 million to 5.7 million, while the total spend stays at ₹9,96,000. If you change your mind, just ask me to bring ST-1499 back.",
+   "by": "claude",
+   "legal": true,
+   "plan": {
+    "product": "Budget gaming headset",
+    "budget": 1000000,
+    "spend": 996000,
+    "creators": 8,
+    "posts": 20,
+    "expected_views": 5694000,
+    "if_everyone_lands_low": 1767750,
+    "if_everyone_lands_high": 13083000,
+    "caution_percent": 25,
+    "limits": {
+     "min_creators": 4,
+     "max_with_a_million_followers": 2,
+     "max_posts_each": 3,
+     "max_share_percent": 35
+    },
+    "left_out_by_you": [
+     "ST-1499"
+    ],
+    "topic_check": "on",
+    "creators_who_fit": 243,
+    "held_for_you": [],
+    "campaign_rules_this_plan_goes_past": [],
+    "auditor_doubts": [],
+    "plan": [
+     {
+      "creator": "GA-1506",
+      "posts": 1,
+      "amount": 300000,
+      "expected_views": 1080000,
+      "low": 538000,
+      "high": 1680000
+     },
+     {
+      "creator": "GA-2318",
+      "posts": 2,
+      "amount": 240000,
+      "expected_views": 1080000,
+      "low": 541000,
+      "high": 1860000
+     },
+     {
+      "creator": "GA-0604",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 934000,
+      "low": 46900,
+      "high": 2220000
+     },
+     {
+      "creator": "GA-0858",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 754000,
+      "low": 309000,
+      "high": 1320000
+     },
+     {
+      "creator": "GA-2226",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 620000,
+      "low": 128000,
+      "high": 1110000
+     },
+     {
+      "creator": "GA-1202",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 663000,
+      "low": 193000,
+      "high": 982000
+     },
+     {
+      "creator": "GA-1831",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 453000,
+      "low": 5310,
+      "high": 3680000
+     },
+     {
+      "creator": "GA-1913",
+      "posts": 2,
+      "amount": 24000,
+      "expected_views": 110000,
+      "low": 6540,
+      "high": 231000
+     }
+    ]
+   }
+  },
+  {
+   "manager": "Cut the budget to ₹6,00,000",
+   "asks": [
+    {
+     "prompt": "You help a brand manager with a spending plan for creators. They are not technical.\nRules: use only figures from FACTS or a tool result, copied or rounded. Never calculate a new figure, and never guess one. If you do not have a figure, look it up or say you do not have it. To change anything, call change_plan, then say what changed and what it does to the expected views. If the manager only asks what would happen, call try_change instead, and offer to make the change. The numbers are predictions from past posts, not promises. The plan is a recommendation: only the manager can approve it, and you cannot pay anyone. You cannot change the brief's topics, categories or things to avoid: ask the manager to edit the brief at the top and press Make a plan. Creators are known by codes, and we do not know their audiences.\nWrite rupees the Indian way (₹7,92,000 or ₹7.92 lakh, never ₹792,000) and views as this page does (17.6 million, 526k, never lakh or crore). If a result has notes, a campaign rule the plan goes past, or auditor_doubts of 40 percent or more that you have not mentioned yet, tell the manager. Answer in one to three short sentences, plain words, no lists, no headings.\nFACTS: {\"product\":\"Budget gaming headset\",\"budget\":1000000,\"spend\":996000,\"creators\":8,\"posts\":20,\"expected_views\":5694000,\"if_everyone_lands_low\":1767750,\"if_everyone_lands_high\":13083000,\"caution_percent\":25,\"limits\":{\"min_creators\":4,\"max_with_a_million_followers\":2,\"max_posts_each\":3,\"max_share_percent\":35},\"left_out_by_you\":[\"ST-1499\"],\"topic_check\":\"on\",\"creators_who_fit\":243,\"held_for_you\":[],\"campaign_rules_this_plan_goes_past\":[],\"auditor_doubts\":[],\"plan\":[{\"creator\":\"GA-1506\",\"posts\":1,\"amount\":300000,\"expected_views\":1080000,\"low\":538000,\"high\":1680000},{\"creator\":\"GA-2318\",\"posts\":2,\"amount\":240000,\"expected_views\":1080000,\"low\":541000,\"high\":1860000},{\"creator\":\"GA-0604\",\"posts\":3,\"amount\":120000,\"expected_views\":934000,\"low\":46900,\"high\":2220000},{\"creator\":\"GA-0858\",\"posts\":3,\"amount\":120000,\"expected_views\":754000,\"low\":309000,\"high\":1320000},{\"creator\":\"GA-2226\",\"posts\":3,\"amount\":120000,\"expected_views\":620000,\"low\":128000,\"high\":1110000},{\"creator\":\"GA-1202\",\"posts\":3,\"amount\":36000,\"expected_views\":663000,\"low\":193000,\"high\":982000},{\"creator\":\"GA-1831\",\"posts\":3,\"amount\":36000,\"expected_views\":453000,\"low\":5310,\"high\":3680000},{\"creator\":\"GA-1913\",\"posts\":2,\"amount\":24000,\"expected_views\":110000,\"low\":6540,\"high\":231000}]}\nMANAGER: Only creators who post about my topics, please\nASSISTANT: Done: the plan now only uses creators where at least half of their recent posts mention your brief's topics, so GA-2318 has replaced ST-0084 with 2 posts for ₹2,40,000. Expected views go from 17.6 million to 17.3 million, and the total spend stays at ₹9,96,000. Everyone else in the plan stays the same.\nMANAGER: What if we leave out ST-1499?\nASSISTANT: Expected views would fall from 17.3 million to 5.7 million, with GA-1506 taking the place of ST-1499 for the same ₹3,00,000. If everyone lands at their low estimate, the two plans are much closer: 1.77 million views without ST-1499, against 1.9 million now. I have not changed anything yet; would you like me to leave ST-1499 out?\nMANAGER: Yes, do it\nASSISTANT: Done: ST-1499 is out, and GA-1506 takes their place with 1 post for ₹3,00,000. Expected views drop from 17.3 million to 5.7 million, while the total spend stays at ₹9,96,000. If you change your mind, just ask me to bring ST-1499 back.\nMANAGER: Cut the budget to ₹6,00,000",
+     "reply": "Done: the budget is now ₹6,00,000, all of it is used, and expected views go from 5.7 million to 4.2 million. GA-1506 drops out, GA-2318 goes from 2 posts to 1, GA-1913 goes from 2 posts to 3, and GA-0627 joins with 1 post for ₹12,000. The Auditor has a mild doubt about GA-0627, a 23% risk because of a 292-day silence in their record, but it does not need a decision from you."
+    }
+   ],
+   "calls": [
+    {
+     "tool": "change_plan",
+     "input": {
+      "budget": 600000
+     },
+     "result": {
+      "legal": true,
+      "product": "Budget gaming headset",
+      "budget": 600000,
+      "spend": 600000,
+      "creators": 8,
+      "posts": 20,
+      "expected_views": 4182100,
+      "if_everyone_lands_low": 926900,
+      "if_everyone_lands_high": 10712000,
+      "caution_percent": 25,
+      "limits": {
+       "min_creators": 4,
+       "max_with_a_million_followers": 2,
+       "max_posts_each": 3,
+       "max_share_percent": 35
+      },
+      "left_out_by_you": [
+       "ST-1499"
+      ],
+      "topic_check": "on",
+      "creators_who_fit": 243,
+      "held_for_you": [],
+      "campaign_rules_this_plan_goes_past": [],
+      "auditor_doubts": [
+       {
+        "creator": "GA-0627",
+        "risk_percent": 23,
+        "evidence": [
+         "the longest silence lasted 292 days, 44% of the history we can see",
+         "that is 146.5 times this creator's usual longest pause"
+        ],
+        "ruling": "none needed"
+       }
+      ],
+      "plan": [
+       {
+        "creator": "GA-0604",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 934000,
+        "low": 46900,
+        "high": 2220000
+       },
+       {
+        "creator": "GA-0858",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 754000,
+        "low": 309000,
+        "high": 1320000
+       },
+       {
+        "creator": "GA-2226",
+        "posts": 3,
+        "amount": 120000,
+        "expected_views": 620000,
+        "low": 128000,
+        "high": 1110000
+       },
+       {
+        "creator": "GA-2318",
+        "posts": 1,
+        "amount": 120000,
+        "expected_views": 537000,
+        "low": 231000,
+        "high": 935000
+       },
+       {
+        "creator": "GA-1202",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 663000,
+        "low": 193000,
+        "high": 982000
+       },
+       {
+        "creator": "GA-1831",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 453000,
+        "low": 5310,
+        "high": 3680000
+       },
+       {
+        "creator": "GA-1913",
+        "posts": 3,
+        "amount": 36000,
+        "expected_views": 171000,
+        "low": 9270,
+        "high": 334000
+       },
+       {
+        "creator": "GA-0627",
+        "posts": 1,
+        "amount": 12000,
+        "expected_views": 50100,
+        "low": 4420,
+        "high": 131000
+       }
+      ]
+     }
+    }
+   ],
+   "answer": "Done: the budget is now ₹6,00,000, all of it is used, and expected views go from 5.7 million to 4.2 million. GA-1506 drops out, GA-2318 goes from 2 posts to 1, GA-1913 goes from 2 posts to 3, and GA-0627 joins with 1 post for ₹12,000. The Auditor has a mild doubt about GA-0627, a 23% risk because of a 292-day silence in their record, but it does not need a decision from you.",
+   "by": "claude",
+   "legal": true,
+   "plan": {
+    "product": "Budget gaming headset",
+    "budget": 600000,
+    "spend": 600000,
+    "creators": 8,
+    "posts": 20,
+    "expected_views": 4182100,
+    "if_everyone_lands_low": 926900,
+    "if_everyone_lands_high": 10712000,
+    "caution_percent": 25,
+    "limits": {
+     "min_creators": 4,
+     "max_with_a_million_followers": 2,
+     "max_posts_each": 3,
+     "max_share_percent": 35
+    },
+    "left_out_by_you": [
+     "ST-1499"
+    ],
+    "topic_check": "on",
+    "creators_who_fit": 243,
+    "held_for_you": [],
+    "campaign_rules_this_plan_goes_past": [],
+    "auditor_doubts": [
+     {
+      "creator": "GA-0627",
+      "risk_percent": 23,
+      "evidence": [
+       "the longest silence lasted 292 days, 44% of the history we can see",
+       "that is 146.5 times this creator's usual longest pause"
+      ],
+      "ruling": "none needed"
+     }
+    ],
+    "plan": [
+     {
+      "creator": "GA-0604",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 934000,
+      "low": 46900,
+      "high": 2220000
+     },
+     {
+      "creator": "GA-0858",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 754000,
+      "low": 309000,
+      "high": 1320000
+     },
+     {
+      "creator": "GA-2226",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 620000,
+      "low": 128000,
+      "high": 1110000
+     },
+     {
+      "creator": "GA-2318",
+      "posts": 1,
+      "amount": 120000,
+      "expected_views": 537000,
+      "low": 231000,
+      "high": 935000
+     },
+     {
+      "creator": "GA-1202",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 663000,
+      "low": 193000,
+      "high": 982000
+     },
+     {
+      "creator": "GA-1831",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 453000,
+      "low": 5310,
+      "high": 3680000
+     },
+     {
+      "creator": "GA-1913",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 171000,
+      "low": 9270,
+      "high": 334000
+     },
+     {
+      "creator": "GA-0627",
+      "posts": 1,
+      "amount": 12000,
+      "expected_views": 50100,
+      "low": 4420,
+      "high": 131000
+     }
+    ]
+   }
+  },
+  {
+   "manager": "Who nearly made it, and what would change this plan?",
+   "asks": [
+    {
+     "prompt": "You help a brand manager with a spending plan for creators. They are not technical.\nRules: use only figures from FACTS or a tool result, copied or rounded. Never calculate a new figure, and never guess one. If you do not have a figure, look it up or say you do not have it. To change anything, call change_plan, then say what changed and what it does to the expected views. If the manager only asks what would happen, call try_change instead, and offer to make the change. The numbers are predictions from past posts, not promises. The plan is a recommendation: only the manager can approve it, and you cannot pay anyone. You cannot change the brief's topics, categories or things to avoid: ask the manager to edit the brief at the top and press Make a plan. Creators are known by codes, and we do not know their audiences.\nWrite rupees the Indian way (₹7,92,000 or ₹7.92 lakh, never ₹792,000) and views as this page does (17.6 million, 526k, never lakh or crore). If a result has notes, a campaign rule the plan goes past, or auditor_doubts of 40 percent or more that you have not mentioned yet, tell the manager. Answer in one to three short sentences, plain words, no lists, no headings.\nFACTS: {\"product\":\"Budget gaming headset\",\"budget\":600000,\"spend\":600000,\"creators\":8,\"posts\":20,\"expected_views\":4182100,\"if_everyone_lands_low\":926900,\"if_everyone_lands_high\":10712000,\"caution_percent\":25,\"limits\":{\"min_creators\":4,\"max_with_a_million_followers\":2,\"max_posts_each\":3,\"max_share_percent\":35},\"left_out_by_you\":[\"ST-1499\"],\"topic_check\":\"on\",\"creators_who_fit\":243,\"held_for_you\":[],\"campaign_rules_this_plan_goes_past\":[],\"auditor_doubts\":[{\"creator\":\"GA-0627\",\"risk_percent\":23,\"evidence\":[\"the longest silence lasted 292 days, 44% of the history we can see\",\"that is 146.5 times this creator's usual longest pause\"],\"ruling\":\"none needed\"}],\"plan\":[{\"creator\":\"GA-0604\",\"posts\":3,\"amount\":120000,\"expected_views\":934000,\"low\":46900,\"high\":2220000},{\"creator\":\"GA-0858\",\"posts\":3,\"amount\":120000,\"expected_views\":754000,\"low\":309000,\"high\":1320000},{\"creator\":\"GA-2226\",\"posts\":3,\"amount\":120000,\"expected_views\":620000,\"low\":128000,\"high\":1110000},{\"creator\":\"GA-2318\",\"posts\":1,\"amount\":120000,\"expected_views\":537000,\"low\":231000,\"high\":935000},{\"creator\":\"GA-1202\",\"posts\":3,\"amount\":36000,\"expected_views\":663000,\"low\":193000,\"high\":982000},{\"creator\":\"GA-1831\",\"posts\":3,\"amount\":36000,\"expected_views\":453000,\"low\":5310,\"high\":3680000},{\"creator\":\"GA-1913\",\"posts\":3,\"amount\":36000,\"expected_views\":171000,\"low\":9270,\"high\":334000},{\"creator\":\"GA-0627\",\"posts\":1,\"amount\":12000,\"expected_views\":50100,\"low\":4420,\"high\":131000}]}\nMANAGER: What if we leave out ST-1499?\nASSISTANT: Expected views would fall from 17.3 million to 5.7 million, with GA-1506 taking the place of ST-1499 for the same ₹3,00,000. If everyone lands at their low estimate, the two plans are much closer: 1.77 million views without ST-1499, against 1.9 million now. I have not changed anything yet; would you like me to leave ST-1499 out?\nMANAGER: Yes, do it\nASSISTANT: Done: ST-1499 is out, and GA-1506 takes their place with 1 post for ₹3,00,000. Expected views drop from 17.3 million to 5.7 million, while the total spend stays at ₹9,96,000. If you change your mind, just ask me to bring ST-1499 back.\nMANAGER: Cut the budget to ₹6,00,000\nASSISTANT: Done: the budget is now ₹6,00,000, all of it is used, and expected views go from 5.7 million to 4.2 million. GA-1506 drops out, GA-2318 goes from 2 posts to 1, GA-1913 goes from 2 posts to 3, and GA-0627 joins with 1 post for ₹12,000. The Auditor has a mild doubt about GA-0627, a 23% risk because of a 292-day silence in their record, but it does not need a decision from you.\nMANAGER: Who nearly made it, and what would change this plan?",
+     "reply": "GA-0919, ED-0906, GA-1850 and GA-1303 came closest, but adding any of them would lower the expected views, by as little as 10k for GA-1303 and as much as 132k for GA-0919. The least secure place is GA-0627's: if their predicted views fell by 12%, the money would go to ED-0906. Next is GA-2318, where a fall of 18% would send the money to GA-0022, while GA-1202 is the safest and stays unless their views fall by 80%."
+    }
+   ],
+   "calls": [
+    {
+     "tool": "strongest_left_out",
+     "input": {},
+     "result": [
+      {
+       "creator": "GA-0919",
+       "value_rank": 13,
+       "change_in_expected_views_if_added": -132000
+      },
+      {
+       "creator": "ED-0906",
+       "value_rank": 14,
+       "change_in_expected_views_if_added": -12600
+      },
+      {
+       "creator": "GA-1850",
+       "value_rank": 15,
+       "change_in_expected_views_if_added": -84100
+      },
+      {
+       "creator": "GA-1303",
+       "value_rank": 16,
+       "change_in_expected_views_if_added": -10100
+      }
+     ]
+    },
+    {
+     "tool": "what_would_change_it",
+     "input": {},
+     "result": [
+      {
+       "creator": "GA-0604",
+       "stays_unless_views_fall_by_percent": 49,
+       "money_would_go_to": "GA-0022"
+      },
+      {
+       "creator": "GA-0858",
+       "stays_unless_views_fall_by_percent": 45,
+       "money_would_go_to": "GA-0022"
+      },
+      {
+       "creator": "GA-2226",
+       "stays_unless_views_fall_by_percent": 25,
+       "money_would_go_to": "GA-0022"
+      },
+      {
+       "creator": "GA-2318",
+       "stays_unless_views_fall_by_percent": 18,
+       "money_would_go_to": "GA-0022"
+      },
+      {
+       "creator": "GA-1202",
+       "stays_unless_views_fall_by_percent": 80,
+       "money_would_go_to": "GA-0627"
+      },
+      {
+       "creator": "GA-1831",
+       "stays_unless_views_fall_by_percent": 64,
+       "money_would_go_to": "GA-0627"
+      },
+      {
+       "creator": "GA-1913",
+       "stays_unless_views_fall_by_percent": 22,
+       "money_would_go_to": "GA-0627"
+      },
+      {
+       "creator": "GA-0627",
+       "stays_unless_views_fall_by_percent": 12,
+       "money_would_go_to": "ED-0906"
+      }
+     ]
+    }
+   ],
+   "answer": "GA-0919, ED-0906, GA-1850 and GA-1303 came closest, but adding any of them would lower the expected views, by as little as 10k for GA-1303 and as much as 132k for GA-0919. The least secure place is GA-0627's: if their predicted views fell by 12%, the money would go to ED-0906. Next is GA-2318, where a fall of 18% would send the money to GA-0022, while GA-1202 is the safest and stays unless their views fall by 80%.",
+   "by": "claude",
+   "legal": true,
+   "plan": {
+    "product": "Budget gaming headset",
+    "budget": 600000,
+    "spend": 600000,
+    "creators": 8,
+    "posts": 20,
+    "expected_views": 4182100,
+    "if_everyone_lands_low": 926900,
+    "if_everyone_lands_high": 10712000,
+    "caution_percent": 25,
+    "limits": {
+     "min_creators": 4,
+     "max_with_a_million_followers": 2,
+     "max_posts_each": 3,
+     "max_share_percent": 35
+    },
+    "left_out_by_you": [
+     "ST-1499"
+    ],
+    "topic_check": "on",
+    "creators_who_fit": 243,
+    "held_for_you": [],
+    "campaign_rules_this_plan_goes_past": [],
+    "auditor_doubts": [
+     {
+      "creator": "GA-0627",
+      "risk_percent": 23,
+      "evidence": [
+       "the longest silence lasted 292 days, 44% of the history we can see",
+       "that is 146.5 times this creator's usual longest pause"
+      ],
+      "ruling": "none needed"
+     }
+    ],
+    "plan": [
+     {
+      "creator": "GA-0604",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 934000,
+      "low": 46900,
+      "high": 2220000
+     },
+     {
+      "creator": "GA-0858",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 754000,
+      "low": 309000,
+      "high": 1320000
+     },
+     {
+      "creator": "GA-2226",
+      "posts": 3,
+      "amount": 120000,
+      "expected_views": 620000,
+      "low": 128000,
+      "high": 1110000
+     },
+     {
+      "creator": "GA-2318",
+      "posts": 1,
+      "amount": 120000,
+      "expected_views": 537000,
+      "low": 231000,
+      "high": 935000
+     },
+     {
+      "creator": "GA-1202",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 663000,
+      "low": 193000,
+      "high": 982000
+     },
+     {
+      "creator": "GA-1831",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 453000,
+      "low": 5310,
+      "high": 3680000
+     },
+     {
+      "creator": "GA-1913",
+      "posts": 3,
+      "amount": 36000,
+      "expected_views": 171000,
+      "low": 9270,
+      "high": 334000
+     },
+     {
+      "creator": "GA-0627",
+      "posts": 1,
+      "amount": 12000,
+      "expected_views": 50100,
+      "low": 4420,
+      "high": 131000
+     }
+    ]
+   }
+  }
+ ]
+}

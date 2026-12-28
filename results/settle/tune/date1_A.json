@@ -1,0 +1,53 @@
+{
+ "plan_date": "2019-06-09",
+ "creators": [
+  {
+   "creator": "GA-1506",
+   "price_per_post": 300000,
+   "posts_in_plan": 1,
+   "spend": 300000,
+   "standing": "in the plan now",
+   "influencer_intel": {
+    "usual_result": 1230780,
+    "expected": 1314659,
+    "low": 716507,
+    "high": 2022540,
+    "for_posts": 1,
+    "value_rank": 7,
+    "of": 327
+   },
+   "trend_scout": {
+    "score": -0.041,
+    "topics": [
+     {
+      "topic": "fortnite",
+      "growth_compared_with_typical_topic": 0.95
+     },
+     {
+      "topic": "royale",
+      "growth_compared_with_typical_topic": 0.97
+     },
+     {
+      "topic": "memes",
+      "growth_compared_with_typical_topic": 0.9
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.75,
+    "suspects": "deleted posts",
+    "evidence": [
+     "the longest silence lasted 139 days, 36% of the history we can see",
+     "that is 70.0 times this creator's usual longest pause"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 6415240,
+    "if_capped_at_one_post": 6415240,
+    "if_dropped": 6332131,
+    "change_if_capped": 0,
+    "change_if_dropped": -83109
+   }
+  }
+ ]
+}

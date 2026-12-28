@@ -1,0 +1,177 @@
+[
+ {
+  "round": "clean",
+  "date": "2019-06-09",
+  "doubts": [
+   {
+    "creator": "GA-1506",
+    "index": 1506,
+    "price_per_post": 300000,
+    "posts_in_plan": 1,
+    "spend": 300000,
+    "standing": "in the plan now",
+    "influencer_intel": {
+     "usual_result": 1230780,
+     "expected": 1314659,
+     "low": 716507,
+     "high": 2022540,
+     "for_posts": 1,
+     "value_rank": 7,
+     "of": 327
+    },
+    "trend_scout": {
+     "score": -0.041,
+     "topics": [
+      {
+       "topic": "fortnite",
+       "growth_compared_with_typical_topic": 0.95
+      },
+      {
+       "topic": "royale",
+       "growth_compared_with_typical_topic": 0.97
+      },
+      {
+       "topic": "memes",
+       "growth_compared_with_typical_topic": 0.9
+      }
+     ]
+    },
+    "campaign_auditor": {
+     "risk": 0.75,
+     "suspects": "deleted posts",
+     "evidence": [
+      "the longest silence lasted 139 days, 36% of the history we can see",
+      "that is 70.0 times this creator's usual longest pause"
+     ]
+    },
+    "plan_total_expected": {
+     "if_backed": 6415240,
+     "if_capped_at_one_post": 6415240,
+     "if_dropped": 6332131,
+     "change_if_capped": 0,
+     "change_if_dropped": -83109
+    }
+   }
+  ]
+ },
+ {
+  "round": "clean",
+  "date": "2019-06-16",
+  "doubts": []
+ },
+ {
+  "round": "clean",
+  "date": "2019-06-23",
+  "doubts": []
+ },
+ {
+  "round": "clean",
+  "date": "2019-06-30",
+  "doubts": [
+   {
+    "creator": "GA-1618",
+    "index": 1618,
+    "price_per_post": 12000,
+    "posts_in_plan": 0,
+    "spend": 0,
+    "standing": "enters the plan only if the other doubtful creators are left out",
+    "influencer_intel": {
+     "usual_result": 27588,
+     "expected": 49320,
+     "low": 5981,
+     "high": 124899,
+     "for_posts": 1,
+     "value_rank": 9,
+     "of": 325
+    },
+    "trend_scout": {
+     "score": -0.08,
+     "topics": [
+      {
+       "topic": "dlc",
+       "growth_compared_with_typical_topic": 0.85
+      },
+      {
+       "topic": "glitch",
+       "growth_compared_with_typical_topic": 0.96
+      },
+      {
+       "topic": "skins",
+       "growth_compared_with_typical_topic": 1.03
+      }
+     ]
+    },
+    "campaign_auditor": {
+     "risk": 0.4,
+     "suspects": "deleted posts",
+     "evidence": [
+      "the longest silence lasted 301 days, 38% of the history we can see",
+      "that is 25.2 times this creator's usual longest pause"
+     ]
+    },
+    "plan_total_expected": {
+     "if_backed": 6320927,
+     "if_capped_at_one_post": 6320927,
+     "if_dropped": 6320927,
+     "change_if_capped": 0,
+     "change_if_dropped": 0
+    }
+   }
+  ]
+ },
+ {
+  "round": "clean",
+  "date": "2019-07-07",
+  "doubts": [
+   {
+    "creator": "GA-2318",
+    "index": 2318,
+    "price_per_post": 120000,
+    "posts_in_plan": 1,
+    "spend": 120000,
+    "standing": "in the plan now",
+    "influencer_intel": {
+     "usual_result": 536368,
+     "expected": 537679,
+     "low": 149471,
+     "high": 933126,
+     "for_posts": 1,
+     "value_rank": 6,
+     "of": 316
+    },
+    "trend_scout": {
+     "score": -0.006,
+     "topics": [
+      {
+       "topic": "mobile",
+       "growth_compared_with_typical_topic": 0.98
+      },
+      {
+       "topic": "pubg mobile",
+       "growth_compared_with_typical_topic": 0.92
+      },
+      {
+       "topic": "ipad",
+       "growth_compared_with_typical_topic": 1.05
+      }
+     ]
+    },
+    "campaign_auditor": {
+     "risk": 0.61,
+     "suspects": "deleted posts",
+     "evidence": [
+      "the longest silence lasted 182 days, 36% of the history we can see",
+      "that is 8.3 times this creator's usual longest pause"
+     ]
+    },
+    "plan_total_expected": {
+     "if_backed": 5943124,
+     "if_capped_at_one_post": 5943124,
+     "if_dropped": 5841310,
+     "change_if_capped": 0,
+     "change_if_dropped": -101814
+    }
+   }
+  ]
+ }
+]

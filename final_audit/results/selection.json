@@ -1,0 +1,157 @@
+{
+ "practice": {
+  "bought, three campaigns": {
+   "purchases": 95,
+   "creators": 29,
+   "expected_over_capped_earned": 0.6834980991358289,
+   "median_earned_over_expected": 0.946626996992503,
+   "inside_range": 0.7052631578947368,
+   "below_range": 0.10526315789473684
+  },
+  "bought, without ST-1499": {
+   "purchases": 95,
+   "creators": 29,
+   "expected_over_capped_earned": 0.6834980991358289,
+   "median_earned_over_expected": 0.946626996992503,
+   "inside_range": 0.7052631578947368,
+   "below_range": 0.10526315789473684
+  },
+  "bought, headset campaign only": {
+   "purchases": 39,
+   "creators": 14,
+   "expected_over_capped_earned": 0.7661114729142515,
+   "median_earned_over_expected": 0.8864092416094307,
+   "inside_range": 0.7692307692307693,
+   "below_range": 0.05128205128205128
+  },
+  "bought, headset campaign, without ST-1499": {
+   "purchases": 39,
+   "creators": 14,
+   "expected_over_capped_earned": 0.7661114729142515,
+   "median_earned_over_expected": 0.8864092416094307,
+   "inside_range": 0.7692307692307693,
+   "below_range": 0.05128205128205128
+  },
+  "everyone who fits the headset brief, one post": {
+   "purchases": 1286,
+   "expected_over_capped_earned": 1.0689227507503842,
+   "median_earned_over_expected": 0.5739421331464372,
+   "inside_range": 0.786158631415241
+  },
+  "expected over earned, without ST-1499, with intervals": {
+   "headset picks": {
+    "value": 0.7661114729142515,
+    "low": 0.5743782352613362,
+    "high": 1.1111014839077424,
+    "purchases": 39,
+    "creators": 14
+   },
+   "picks of the two other campaigns": {
+    "value": 0.6597794656046306,
+    "low": 0.5294064486546369,
+    "high": 0.8990364008212899,
+    "purchases": 56,
+    "creators": 15
+   },
+   "ranked 1 to 10 for value on each date": {
+    "value": 0.8883649124276709,
+    "low": 0.6549076017150439,
+    "high": 1.0971843380043302,
+    "purchases": 40,
+    "creators": 14
+   },
+   "ranked 11 to 40": {
+    "value": 1.2966541133330916,
+    "low": 1.1206731166631758,
+    "high": 1.5145781142303842,
+    "purchases": 120,
+    "creators": 48
+   },
+   "ranked below 40": {
+    "value": 1.0062451408201665,
+    "low": 0.8849905256357294,
+    "high": 1.1736221747817603,
+    "purchases": 1124,
+    "creators": 338
+   }
+  }
+ },
+ "final": {
+  "bought, three campaigns": {
+   "purchases": 100,
+   "creators": 25,
+   "expected_over_capped_earned": 0.8076336458254377,
+   "median_earned_over_expected": 0.6332825186942027,
+   "inside_range": 0.89,
+   "below_range": 0.09
+  },
+  "bought, without ST-1499": {
+   "purchases": 95,
+   "creators": 24,
+   "expected_over_capped_earned": 1.2490109721822686,
+   "median_earned_over_expected": 0.6186753839288744,
+   "inside_range": 0.9052631578947369,
+   "below_range": 0.09473684210526316
+  },
+  "bought, headset campaign only": {
+   "purchases": 40,
+   "creators": 13,
+   "expected_over_capped_earned": 0.5161172780398784,
+   "median_earned_over_expected": 0.602580326844923,
+   "inside_range": 0.825,
+   "below_range": 0.125
+  },
+  "bought, headset campaign, without ST-1499": {
+   "purchases": 35,
+   "creators": 12,
+   "expected_over_capped_earned": 2.015970376776772,
+   "median_earned_over_expected": 0.5689007703333251,
+   "inside_range": 0.8571428571428571,
+   "below_range": 0.14285714285714285
+  },
+  "everyone who fits the headset brief, one post": {
+   "purchases": 1646,
+   "expected_over_capped_earned": 0.6948575243106162,
+   "median_earned_over_expected": 0.5978173751506213,
+   "inside_range": 0.8055893074119077
+  },
+  "expected over earned, without ST-1499, with intervals": {
+   "headset picks": {
+    "value": 2.015970376776772,
+    "low": 1.6457891252808168,
+    "high": 2.8654813456662143,
+    "purchases": 35,
+    "creators": 12
+   },
+   "picks of the two other campaigns": {
+    "value": 1.160170253397024,
+    "low": 1.0104302162715797,
+    "high": 1.623930239920161,
+    "purchases": 60,
+    "creators": 12
+   },
+   "ranked 1 to 10 for value on each date": {
+    "value": 1.4899934536344848,
+    "low": 1.200096325746993,
+    "high": 1.8169395770433603,
+    "purchases": 50,
+    "creators": 17
+   },
+   "ranked 11 to 40": {
+    "value": 1.2703364900087486,
+    "low": 1.1654459345206607,
+    "high": 1.3787747681002422,
+    "purchases": 150,
+    "creators": 52
+   },
+   "ranked below 40": {
+    "value": 1.0295342025789016,
+    "low": 0.8454263271265243,
+    "high": 1.2329221291027308,
+    "purchases": 1441,
+    "creators": 348
+   }
+  }
+ },
+ "verdict": "the periods disagree. On practice weeks picks earned more than forecast, though for the headset the interval includes no difference. On the final weeks, without ST-1499, headset picks earned about half of forecast and the other campaigns' picks about 86%. On the final weeks forecasts run higher for the best-ranked creators, as picking the luckiest would do. It is a possible cause, not a proven one."
+}

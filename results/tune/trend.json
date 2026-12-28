@@ -1,0 +1,402 @@
+{
+ "dates": [
+  {
+   "date": "2019-06-09",
+   "topics": 319,
+   "scout": 3.0,
+   "last_month": 0.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "ps4live",
+     "chance": 0.8259945998694801,
+     "forecast": 1.3903005092064842,
+     "actual": 0.7307692307692307,
+     "hit": false
+    },
+    {
+     "topic": "diaries",
+     "chance": 0.7450677007830727,
+     "forecast": 1.3534898102358395,
+     "actual": 0.717391304347826,
+     "hit": false
+    },
+    {
+     "topic": "dub",
+     "chance": 0.7368181971037733,
+     "forecast": 1.3238220582128972,
+     "actual": 1.394736842105263,
+     "hit": true
+    },
+    {
+     "topic": "kiss",
+     "chance": 0.7050337386302884,
+     "forecast": 1.3122873559193033,
+     "actual": 0.9302325581395349,
+     "hit": false
+    },
+    {
+     "topic": "doctor",
+     "chance": 0.6811631518297028,
+     "forecast": 1.2779714301480831,
+     "actual": 1.0444444444444445,
+     "hit": false
+    },
+    {
+     "topic": "mma",
+     "chance": 0.6649812890900804,
+     "forecast": 1.2520452836995966,
+     "actual": 1.0,
+     "hit": false
+    },
+    {
+     "topic": "holiday",
+     "chance": 0.6584842429189893,
+     "forecast": 1.3854929676050642,
+     "actual": 1.0952380952380953,
+     "hit": true
+    },
+    {
+     "topic": "hip hop",
+     "chance": 0.6540366245991917,
+     "forecast": 1.2576319892420993,
+     "actual": 0.7872340425531915,
+     "hit": false
+    },
+    {
+     "topic": "jailbreak",
+     "chance": 0.6358627274474313,
+     "forecast": 1.2342232243614233,
+     "actual": 1.2765957446808511,
+     "hit": true
+    },
+    {
+     "topic": "television",
+     "chance": 0.6252117509370655,
+     "forecast": 1.2566257434327326,
+     "actual": 0.7959183673469388,
+     "hit": false
+    }
+   ]
+  },
+  {
+   "date": "2019-06-16",
+   "topics": 319,
+   "scout": 4.0,
+   "last_month": 0.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "ps4live",
+     "chance": 0.8245309492104225,
+     "forecast": 1.5414931929924176,
+     "actual": 1.0,
+     "hit": false
+    },
+    {
+     "topic": "doctor",
+     "chance": 0.8018216010047753,
+     "forecast": 1.441617000940584,
+     "actual": 1.2307692307692308,
+     "hit": true
+    },
+    {
+     "topic": "kiss",
+     "chance": 0.7556832528322889,
+     "forecast": 1.3892654152970192,
+     "actual": 0.9230769230769231,
+     "hit": false
+    },
+    {
+     "topic": "television",
+     "chance": 0.7314406427201147,
+     "forecast": 1.3578482420676175,
+     "actual": 0.8636363636363636,
+     "hit": false
+    },
+    {
+     "topic": "diaries",
+     "chance": 0.7306660156630903,
+     "forecast": 1.3577134461243614,
+     "actual": 0.7391304347826086,
+     "hit": false
+    },
+    {
+     "topic": "youth",
+     "chance": 0.7296628034476824,
+     "forecast": 1.3145838735234312,
+     "actual": 1.2894736842105263,
+     "hit": true
+    },
+    {
+     "topic": "hyderabad",
+     "chance": 0.6924215582405197,
+     "forecast": 1.4181820732327304,
+     "actual": 1.263157894736842,
+     "hit": true
+    },
+    {
+     "topic": "cutscenes",
+     "chance": 0.6602161134127901,
+     "forecast": 1.2857587385925593,
+     "actual": 0.4642857142857143,
+     "hit": false
+    },
+    {
+     "topic": "jailbreak",
+     "chance": 0.6486888325686397,
+     "forecast": 1.2596998611120485,
+     "actual": 1.4761904761904763,
+     "hit": true
+    },
+    {
+     "topic": "tournament",
+     "chance": 0.6479418375573327,
+     "forecast": 1.2818022686507313,
+     "actual": 0.6666666666666666,
+     "hit": false
+    }
+   ]
+  },
+  {
+   "date": "2019-06-23",
+   "topics": 319,
+   "scout": 7.0,
+   "last_month": 0.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "ps4live",
+     "chance": 0.8604234378031625,
+     "forecast": 1.6350944317516143,
+     "actual": 1.1875,
+     "hit": true
+    },
+    {
+     "topic": "television",
+     "chance": 0.8313248929443251,
+     "forecast": 1.509268842374392,
+     "actual": 0.8604651162790697,
+     "hit": false
+    },
+    {
+     "topic": "computer",
+     "chance": 0.773918061270713,
+     "forecast": 1.3588554493613791,
+     "actual": 1.6842105263157894,
+     "hit": true
+    },
+    {
+     "topic": "doctor",
+     "chance": 0.7613578901929002,
+     "forecast": 1.4321547309109872,
+     "actual": 1.2619047619047619,
+     "hit": true
+    },
+    {
+     "topic": "cutscenes",
+     "chance": 0.7605616508441422,
+     "forecast": 1.324143893575528,
+     "actual": 0.7727272727272727,
+     "hit": false
+    },
+    {
+     "topic": "romance",
+     "chance": 0.7585786253793477,
+     "forecast": 1.310315381570046,
+     "actual": 1.3725490196078431,
+     "hit": true
+    },
+    {
+     "topic": "tournament",
+     "chance": 0.6826727638356568,
+     "forecast": 1.2721052290434807,
+     "actual": 0.43103448275862066,
+     "hit": false
+    },
+    {
+     "topic": "premier",
+     "chance": 0.6810961928171838,
+     "forecast": 1.3016489882917839,
+     "actual": 3.25,
+     "hit": true
+    },
+    {
+     "topic": "jailbreak",
+     "chance": 0.6792231408382907,
+     "forecast": 1.2904376720538226,
+     "actual": 1.6341463414634145,
+     "hit": true
+    },
+    {
+     "topic": "squirrel",
+     "chance": 0.6791826325128093,
+     "forecast": 1.2410150538542295,
+     "actual": 2.393939393939394,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "date": "2019-06-30",
+   "topics": 319,
+   "scout": 5.0,
+   "last_month": 3.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "television",
+     "chance": 0.8350717436241554,
+     "forecast": 1.4997129720712061,
+     "actual": 1.0263157894736843,
+     "hit": false
+    },
+    {
+     "topic": "ps4live",
+     "chance": 0.8073964168430307,
+     "forecast": 1.5335633394902894,
+     "actual": 1.3125,
+     "hit": true
+    },
+    {
+     "topic": "doctor",
+     "chance": 0.7971857888349586,
+     "forecast": 1.4898741969771698,
+     "actual": 1.2619047619047619,
+     "hit": true
+    },
+    {
+     "topic": "diaries",
+     "chance": 0.7910285585554196,
+     "forecast": 1.397737125096993,
+     "actual": 0.9166666666666666,
+     "hit": false
+    },
+    {
+     "topic": "doodle",
+     "chance": 0.7721567794935251,
+     "forecast": 1.3996885897839861,
+     "actual": 1.7297297297297298,
+     "hit": true
+    },
+    {
+     "topic": "samsung",
+     "chance": 0.7552192108666183,
+     "forecast": 1.3305870009927354,
+     "actual": 1.1923076923076923,
+     "hit": true
+    },
+    {
+     "topic": "cutscenes",
+     "chance": 0.7470265539084094,
+     "forecast": 1.3937103385711795,
+     "actual": 1.0588235294117647,
+     "hit": false
+    },
+    {
+     "topic": "tournament",
+     "chance": 0.7399751850690373,
+     "forecast": 1.3777640187416813,
+     "actual": 0.6521739130434783,
+     "hit": false
+    },
+    {
+     "topic": "ost",
+     "chance": 0.7254869007139993,
+     "forecast": 1.3309367069307587,
+     "actual": 1.1219512195121952,
+     "hit": false
+    },
+    {
+     "topic": "squirrel",
+     "chance": 0.7233187728492485,
+     "forecast": 1.503089270598301,
+     "actual": 1.95,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "date": "2019-07-07",
+   "topics": 319,
+   "scout": 6.0,
+   "last_month": 3.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "ost",
+     "chance": 0.8061805019526305,
+     "forecast": 1.4041399807525876,
+     "actual": 1.3888888888888888,
+     "hit": true
+    },
+    {
+     "topic": "diaries",
+     "chance": 0.7921919879587124,
+     "forecast": 1.472691315827351,
+     "actual": 1.2121212121212122,
+     "hit": true
+    },
+    {
+     "topic": "ps4live",
+     "chance": 0.7769249617519877,
+     "forecast": 1.4735581483336495,
+     "actual": 1.0,
+     "hit": false
+    },
+    {
+     "topic": "television",
+     "chance": 0.771645104323226,
+     "forecast": 1.4353905175195782,
+     "actual": 1.0512820512820513,
+     "hit": false
+    },
+    {
+     "topic": "cutscenes",
+     "chance": 0.7713876460564117,
+     "forecast": 1.4465313366088353,
+     "actual": 1.7692307692307692,
+     "hit": true
+    },
+    {
+     "topic": "tournament",
+     "chance": 0.7672257586332963,
+     "forecast": 1.390760416255395,
+     "actual": 0.7560975609756098,
+     "hit": false
+    },
+    {
+     "topic": "vlogging",
+     "chance": 0.733354473319423,
+     "forecast": 1.3774210502272906,
+     "actual": 1.3541666666666667,
+     "hit": true
+    },
+    {
+     "topic": "bite",
+     "chance": 0.732512606134985,
+     "forecast": 1.4649875927671754,
+     "actual": 1.6666666666666667,
+     "hit": true
+    },
+    {
+     "topic": "hip hop",
+     "chance": 0.7203545258486258,
+     "forecast": 1.3499342223666586,
+     "actual": 1.3513513513513513,
+     "hit": true
+    },
+    {
+     "topic": "kills",
+     "chance": 0.7202069055950214,
+     "forecast": 1.2898678876276533,
+     "actual": 1.024390243902439,
+     "hit": false
+    }
+   ]
+  }
+ ],
+ "scout": 5.0,
+ "last_month": 1.2,
+ "random": 2.0
+}

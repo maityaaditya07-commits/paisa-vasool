@@ -1,0 +1,2040 @@
+{
+ "final": {
+  "clean": {
+   "largest_post": {
+    "creator": "ST-1499",
+    "date": "2019-08-18",
+    "views": 237003745.0,
+    "that_creators_usual": 5853799.5
+   },
+   "bought_posts": {
+    "full": {
+     "bought": 98,
+     "different_real_posts": 61,
+     "never_published": 12,
+     "creators": 13
+    },
+    "most_followed": {
+     "bought": 30,
+     "different_real_posts": 24,
+     "never_published": 5,
+     "creators": 7
+    },
+    "planner_only": {
+     "bought": 82,
+     "different_real_posts": 48,
+     "never_published": 11,
+     "creators": 12
+    },
+    "no_trend": {
+     "bought": 105,
+     "different_real_posts": 67,
+     "never_published": 12,
+     "creators": 14
+    },
+    "no_intel": {
+     "bought": 88,
+     "different_real_posts": 53,
+     "never_published": 11,
+     "creators": 14
+    },
+    "no_audit": {
+     "bought": 98,
+     "different_real_posts": 61,
+     "never_published": 12,
+     "creators": 13
+    }
+   },
+   "views": {
+    "as scored": {
+     "total": {
+      "full": 307669564.0,
+      "most_followed": 297833058.0,
+      "planner_only": 307171962.0,
+      "no_trend": 307523211.0,
+      "no_intel": 307512586.0,
+      "no_audit": 307631481.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9836506.0,
+       "relative": 0.03302691133769308,
+       "low": 3247429.375,
+       "high": 16998422.65,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.999
+      },
+      "planner_only": {
+       "gain": 497602.0,
+       "relative": 0.001619946028798032,
+       "low": -8613371.525,
+       "high": 7715140.224999999,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.5845
+      }
+     }
+    },
+    "without the largest post": {
+     "total": {
+      "full": 70665819.0,
+      "most_followed": 60829313.0,
+      "planner_only": 70168217.0,
+      "no_trend": 70519466.0,
+      "no_intel": 70508841.0,
+      "no_audit": 70627736.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9836506.0,
+       "relative": 0.1617066758587262,
+       "low": 3247429.375,
+       "high": 16998422.65,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.999
+      },
+      "planner_only": {
+       "gain": 497602.0,
+       "relative": 0.007091558276306208,
+       "low": -8613371.525,
+       "high": 7715140.224999999,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.5845
+      }
+     }
+    },
+    "largest post counted as that creator's usual": {
+     "total": {
+      "full": 76519618.5,
+      "most_followed": 66683112.5,
+      "planner_only": 76022016.5,
+      "no_trend": 76373265.5,
+      "no_intel": 76362640.5,
+      "no_audit": 76481535.5
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9836506.0,
+       "relative": 0.1475112008306451,
+       "low": 3247429.375,
+       "high": 16998422.65,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.999
+      },
+      "planner_only": {
+       "gain": 497602.0,
+       "relative": 0.006545498566194965,
+       "low": -8613371.525,
+       "high": 7715140.224999999,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.5845
+      }
+     }
+    },
+    "without the three largest posts": {
+     "total": {
+      "full": 26611652.0,
+      "most_followed": 16775146.0,
+      "planner_only": 26114050.0,
+      "no_trend": 26465299.0,
+      "no_intel": 26454674.0,
+      "no_audit": 26573569.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9836506.0,
+       "relative": 0.586373793706475,
+       "low": 3247429.375,
+       "high": 16998422.65,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.999
+      },
+      "planner_only": {
+       "gain": 497602.0,
+       "relative": 0.019054953176546725,
+       "low": -8613371.525,
+       "high": 7715140.224999999,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.5845
+      }
+     }
+    },
+    "each real post counted once": {
+     "total": {
+      "full": 303734232.0,
+      "most_followed": 297612879.0,
+      "planner_only": 302617210.0,
+      "no_trend": 303545555.0,
+      "no_intel": 303086892.0,
+      "no_audit": 303696149.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 6121353.0,
+       "relative": 0.020568172387459078,
+       "low": 1503512.0,
+       "high": 11136280.149999999,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.997
+      },
+      "planner_only": {
+       "gain": 1117022.0,
+       "relative": 0.0036912044757798144,
+       "low": -5100147.0,
+       "high": 6511955.875,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.6715
+      }
+     }
+    },
+    "every post capped at 10 times its creator's usual": {
+     "total": {
+      "full": 125655915.0,
+      "most_followed": 115819409.0,
+      "planner_only": 125158313.0,
+      "no_trend": 125509562.0,
+      "no_intel": 125498937.0,
+      "no_audit": 125617832.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9836506.0,
+       "relative": 0.08492968566261636,
+       "low": 3247429.375,
+       "high": 16998422.65,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.999
+      },
+      "planner_only": {
+       "gain": 497602.0,
+       "relative": 0.003975780657893655,
+       "low": -8613371.525,
+       "high": 7715140.224999999,
+       "creators": 21,
+       "share_of_draws_above_zero": 0.5845
+      }
+     }
+    },
+    "without the creator of the largest post": {
+     "total": {
+      "full": 13497229.0,
+      "most_followed": 3660723.0,
+      "planner_only": 12999627.0,
+      "no_trend": 13350876.0,
+      "no_intel": 13340251.0,
+      "no_audit": 13459146.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9836506.0,
+       "relative": 2.6870391449994986,
+       "low": 3183280.975,
+       "high": 17388502.825,
+       "creators": 20,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 497602.0,
+       "relative": 0.038278175212258014,
+       "low": -9273528.175,
+       "high": 7631912.524999999,
+       "creators": 20,
+       "share_of_draws_above_zero": 0.5955
+      }
+     }
+    }
+   },
+   "median_views_per_bought_post": {
+    "full": 95766.0,
+    "most_followed": 131967.0,
+    "planner_only": 110118.0,
+    "no_trend": 83172.0,
+    "no_intel": 110118.0,
+    "no_audit": 95766.0
+   },
+   "median_views_per_rupee_per_purchase": {
+    "full": 4.4450166666666675,
+    "most_followed": 0.5151433333333333,
+    "planner_only": 4.22561875,
+    "no_trend": 4.1672875000000005,
+    "no_intel": 4.425372916666666,
+    "no_audit": 4.4450166666666675
+   },
+   "mean_views_after_dropping_top_and_bottom_10_percent_of_posts": {
+    "full": 141086.275,
+    "most_followed": 698964.4166666666,
+    "planner_only": 172834.30303030304,
+    "no_trend": 125510.69411764706,
+    "no_intel": 163162.33333333334,
+    "no_audit": 140610.2375
+   },
+   "posts_that_beat_the_creators_usual": {
+    "full": 0.23469387755102042,
+    "most_followed": 0.43333333333333335,
+    "planner_only": 0.17073170731707318,
+    "no_trend": 0.21904761904761905,
+    "no_intel": 0.22727272727272727,
+    "no_audit": 0.22448979591836735
+   },
+   "by_date": {
+    "2019-08-04": {
+     "as scored": {
+      "full": 26414207.0,
+      "most_followed": 23848480.0,
+      "planner_only": 26320925.0,
+      "no_trend": 26267854.0,
+      "no_intel": 26395705.0,
+      "no_audit": 26376124.0
+     },
+     "without the largest post": {
+      "full": 26414207.0,
+      "most_followed": 23848480.0,
+      "planner_only": 26320925.0,
+      "no_trend": 26267854.0,
+      "no_intel": 26395705.0,
+      "no_audit": 26376124.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 22866298.0,
+      "most_followed": 20300571.0,
+      "planner_only": 22773016.0,
+      "no_trend": 22719945.0,
+      "no_intel": 22847796.0,
+      "no_audit": 22828215.0
+     },
+     "without the creator of the largest post": {
+      "full": 3362503.0,
+      "most_followed": 796776.0,
+      "planner_only": 3269221.0,
+      "no_trend": 3216150.0,
+      "no_intel": 3344001.0,
+      "no_audit": 3324420.0
+     }
+    },
+    "2019-08-11": {
+     "as scored": {
+      "full": 6319148.0,
+      "most_followed": 4154432.0,
+      "planner_only": 6157441.0,
+      "no_trend": 6319148.0,
+      "no_intel": 6319148.0,
+      "no_audit": 6319148.0
+     },
+     "without the largest post": {
+      "full": 6319148.0,
+      "most_followed": 4154432.0,
+      "planner_only": 6157441.0,
+      "no_trend": 6319148.0,
+      "no_intel": 6319148.0,
+      "no_audit": 6319148.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 6319148.0,
+      "most_followed": 4154432.0,
+      "planner_only": 6157441.0,
+      "no_trend": 6319148.0,
+      "no_intel": 6319148.0,
+      "no_audit": 6319148.0
+     },
+     "without the creator of the largest post": {
+      "full": 2714847.0,
+      "most_followed": 550131.0,
+      "planner_only": 2553140.0,
+      "no_trend": 2714847.0,
+      "no_intel": 2714847.0,
+      "no_audit": 2714847.0
+     }
+    },
+    "2019-08-18": {
+     "as scored": {
+      "full": 240624298.0,
+      "most_followed": 237730107.0,
+      "planner_only": 239610049.0,
+      "no_trend": 240624298.0,
+      "no_intel": 239714186.0,
+      "no_audit": 240624298.0
+     },
+     "without the largest post": {
+      "full": 3620553.0,
+      "most_followed": 726362.0,
+      "planner_only": 2606304.0,
+      "no_trend": 3620553.0,
+      "no_intel": 2710441.0,
+      "no_audit": 3620553.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 62158558.0,
+      "most_followed": 59264367.0,
+      "planner_only": 61144309.0,
+      "no_trend": 62158558.0,
+      "no_intel": 61248446.0,
+      "no_audit": 62158558.0
+     },
+     "without the creator of the largest post": {
+      "full": 3620553.0,
+      "most_followed": 726362.0,
+      "planner_only": 2606304.0,
+      "no_trend": 3620553.0,
+      "no_intel": 2710441.0,
+      "no_audit": 3620553.0
+     }
+    },
+    "2019-08-25": {
+     "as scored": {
+      "full": 11340414.0,
+      "most_followed": 10352795.0,
+      "planner_only": 11824546.0,
+      "no_trend": 11340414.0,
+      "no_intel": 11824546.0,
+      "no_audit": 11340414.0
+     },
+     "without the largest post": {
+      "full": 11340414.0,
+      "most_followed": 10352795.0,
+      "planner_only": 11824546.0,
+      "no_trend": 11340414.0,
+      "no_intel": 11824546.0,
+      "no_audit": 11340414.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 11340414.0,
+      "most_followed": 10352795.0,
+      "planner_only": 11824546.0,
+      "no_trend": 11340414.0,
+      "no_intel": 11824546.0,
+      "no_audit": 11340414.0
+     },
+     "without the creator of the largest post": {
+      "full": 1830292.0,
+      "most_followed": 842673.0,
+      "planner_only": 2314424.0,
+      "no_trend": 1830292.0,
+      "no_intel": 2314424.0,
+      "no_audit": 1830292.0
+     }
+    },
+    "2019-09-01": {
+     "as scored": {
+      "full": 22971497.0,
+      "most_followed": 21747244.0,
+      "planner_only": 23259001.0,
+      "no_trend": 22971497.0,
+      "no_intel": 23259001.0,
+      "no_audit": 22971497.0
+     },
+     "without the largest post": {
+      "full": 22971497.0,
+      "most_followed": 21747244.0,
+      "planner_only": 23259001.0,
+      "no_trend": 22971497.0,
+      "no_intel": 23259001.0,
+      "no_audit": 22971497.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 22971497.0,
+      "most_followed": 21747244.0,
+      "planner_only": 23259001.0,
+      "no_trend": 22971497.0,
+      "no_intel": 23259001.0,
+      "no_audit": 22971497.0
+     },
+     "without the creator of the largest post": {
+      "full": 1969034.0,
+      "most_followed": 744781.0,
+      "planner_only": 2256538.0,
+      "no_trend": 1969034.0,
+      "no_intel": 2256538.0,
+      "no_audit": 1969034.0
+     }
+    }
+   },
+   "by_creator_size": {
+    "10k to 50k": {
+     "full": {
+      "posts": 40,
+      "rupees": 480000,
+      "views_as_scored": 3797799.0,
+      "views_without_largest_post": 3797799.0
+     },
+     "most_followed": {
+      "posts": 0,
+      "rupees": 0,
+      "views_as_scored": 0.0,
+      "views_without_largest_post": 0.0
+     },
+     "planner_only": {
+      "posts": 34,
+      "rupees": 408000,
+      "views_as_scored": 3305413.0,
+      "views_without_largest_post": 3305413.0
+     }
+    },
+    "50k to 250k": {
+     "full": {
+      "posts": 42,
+      "rupees": 1680000,
+      "views_as_scored": 4916508.0,
+      "views_without_largest_post": 4916508.0
+     },
+     "most_followed": {
+      "posts": 5,
+      "rupees": 200000,
+      "views_as_scored": 3755.0,
+      "views_without_largest_post": 3755.0
+     },
+     "planner_only": {
+      "posts": 26,
+      "rupees": 1040000,
+      "views_as_scored": 2149417.0,
+      "views_without_largest_post": 2149417.0
+     }
+    },
+    "250k to 1M": {
+     "full": {
+      "posts": 11,
+      "rupees": 1320000,
+      "views_as_scored": 4782922.0,
+      "views_without_largest_post": 4782922.0
+     },
+     "most_followed": {
+      "posts": 15,
+      "rupees": 1800000,
+      "views_as_scored": 2976463.0,
+      "views_without_largest_post": 2976463.0
+     },
+     "planner_only": {
+      "posts": 17,
+      "rupees": 2040000,
+      "views_as_scored": 7544797.0,
+      "views_without_largest_post": 7544797.0
+     }
+    },
+    "1M or more": {
+     "full": {
+      "posts": 5,
+      "rupees": 1500000,
+      "views_as_scored": 294172335.0,
+      "views_without_largest_post": 57168590.0
+     },
+     "most_followed": {
+      "posts": 10,
+      "rupees": 3000000,
+      "views_as_scored": 294852840.0,
+      "views_without_largest_post": 57849095.0
+     },
+     "planner_only": {
+      "posts": 5,
+      "rupees": 1500000,
+      "views_as_scored": 294172335.0,
+      "views_without_largest_post": 57168590.0
+     }
+    }
+   },
+   "dates_won": {
+    "as scored": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "without the largest post": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "largest post counted as that creator's usual": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "without the three largest posts": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "each real post counted once": {
+     "most_followed": 5,
+     "planner_only": 2
+    },
+    "every post capped at 10 times its creator's usual": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "without the creator of the largest post": {
+     "most_followed": 5,
+     "planner_only": 3
+    }
+   },
+   "leave_one_date_out_relative_gain": {
+    "most_followed": {
+     "2019-08-04": 0.02653718341767397,
+     "2019-08-11": 0.026123079178394182,
+     "2019-08-18": 0.11550705721587606,
+     "2019-08-25": 0.030780850510074842,
+     "2019-09-01": 0.031194116333699062
+    },
+    "planner_only": {
+     "2019-08-04": 0.0014396243799519315,
+     "2019-08-11": 0.0011158763998631027,
+     "2019-08-18": -0.007647015560379389,
+     "2019-08-25": 0.003323997254812694,
+     "2019-09-01": 0.0027653052443772363
+    }
+   }
+  },
+  "faked": {
+   "largest_post": {
+    "creator": "ST-1499",
+    "date": "2019-08-04",
+    "views": 23051704.0,
+    "that_creators_usual": 1950378.5
+   },
+   "bought_posts": {
+    "full": {
+     "bought": 105,
+     "different_real_posts": 71,
+     "never_published": 12,
+     "creators": 17
+    },
+    "most_followed": {
+     "bought": 30,
+     "different_real_posts": 24,
+     "never_published": 5,
+     "creators": 7
+    },
+    "planner_only": {
+     "bought": 84,
+     "different_real_posts": 53,
+     "never_published": 11,
+     "creators": 14
+    },
+    "no_trend": {
+     "bought": 105,
+     "different_real_posts": 75,
+     "never_published": 12,
+     "creators": 18
+    },
+    "no_intel": {
+     "bought": 95,
+     "different_real_posts": 67,
+     "never_published": 12,
+     "creators": 20
+    },
+    "no_audit": {
+     "bought": 98,
+     "different_real_posts": 62,
+     "never_published": 13,
+     "creators": 14
+    }
+   },
+   "views": {
+    "as scored": {
+     "total": {
+      "full": 68974210.0,
+      "most_followed": 59891092.0,
+      "planner_only": 65646907.0,
+      "no_trend": 69234255.0,
+      "no_intel": 68974982.0,
+      "no_audit": 67024897.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9083118.0,
+       "relative": 0.151660584181701,
+       "low": 3453684.225,
+       "high": 15213093.074999997,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 3327303.0,
+       "relative": 0.050684840338326986,
+       "low": -3046921.95,
+       "high": 8979118.95,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.8545
+      }
+     }
+    },
+    "without the largest post": {
+     "total": {
+      "full": 45922506.0,
+      "most_followed": 36839388.0,
+      "planner_only": 42595203.0,
+      "no_trend": 46182551.0,
+      "no_intel": 45923278.0,
+      "no_audit": 43973193.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9083118.0,
+       "relative": 0.24655995913938636,
+       "low": 3453684.225,
+       "high": 15213093.074999997,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 3327303.0,
+       "relative": 0.07811450035817413,
+       "low": -3046921.95,
+       "high": 8979118.95,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.8545
+      }
+     }
+    },
+    "largest post counted as that creator's usual": {
+     "total": {
+      "full": 47872884.5,
+      "most_followed": 38789766.5,
+      "planner_only": 44545581.5,
+      "no_trend": 48132929.5,
+      "no_intel": 47873656.5,
+      "no_audit": 45923571.5
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9083118.0,
+       "relative": 0.23416273980406663,
+       "low": 3453684.225,
+       "high": 15213093.074999997,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 3327303.0,
+       "relative": 0.07469434426397599,
+       "low": -3046921.95,
+       "high": 8979118.95,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.8545
+      }
+     }
+    },
+    "without the three largest posts": {
+     "total": {
+      "full": 15409921.0,
+      "most_followed": 6326803.0,
+      "planner_only": 12082618.0,
+      "no_trend": 15669966.0,
+      "no_intel": 15410693.0,
+      "no_audit": 13460608.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9083118.0,
+       "relative": 1.4356568396392302,
+       "low": 3453684.225,
+       "high": 15213093.074999997,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 3327303.0,
+       "relative": 0.2753793093516653,
+       "low": -3046921.95,
+       "high": 8979118.95,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.8545
+      }
+     }
+    },
+    "each real post counted once": {
+     "total": {
+      "full": 66934688.0,
+      "most_followed": 59670913.0,
+      "planner_only": 63162076.0,
+      "no_trend": 67222281.0,
+      "no_intel": 66897740.0,
+      "no_audit": 64206388.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 7263775.0,
+       "relative": 0.12173058253692214,
+       "low": 2499240.1,
+       "high": 12409278.124999998,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.998
+      },
+      "planner_only": {
+       "gain": 3772612.0,
+       "relative": 0.05972906906986401,
+       "low": -963775.65,
+       "high": 8326323.424999992,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.939
+      }
+     }
+    },
+    "every post capped at 10 times its creator's usual": {
+     "total": {
+      "full": 65426301.0,
+      "most_followed": 56343183.0,
+      "planner_only": 62098998.0,
+      "no_trend": 65686346.0,
+      "no_intel": 65427073.0,
+      "no_audit": 63476988.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9083118.0,
+       "relative": 0.16121059401276638,
+       "low": 3453684.225,
+       "high": 15213093.074999997,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 3327303.0,
+       "relative": 0.05358062299169465,
+       "low": -3046921.95,
+       "high": 8979118.95,
+       "creators": 31,
+       "share_of_draws_above_zero": 0.8545
+      }
+     }
+    },
+    "without the creator of the largest post": {
+     "total": {
+      "full": 11805620.0,
+      "most_followed": 2722502.0,
+      "planner_only": 8478317.0,
+      "no_trend": 12065665.0,
+      "no_intel": 11806392.0,
+      "no_audit": 9856307.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 9083118.0,
+       "relative": 3.3363127005967304,
+       "low": 3331619.25,
+       "high": 15243181.75,
+       "creators": 30,
+       "share_of_draws_above_zero": 0.9995
+      },
+      "planner_only": {
+       "gain": 3327303.0,
+       "relative": 0.3924485248664328,
+       "low": -2976773.1,
+       "high": 9121633.649999999,
+       "creators": 30,
+       "share_of_draws_above_zero": 0.8685
+      }
+     }
+    }
+   },
+   "median_views_per_bought_post": {
+    "full": 49124.0,
+    "most_followed": 53932.0,
+    "planner_only": 42764.0,
+    "no_trend": 55811.0,
+    "no_intel": 83172.0,
+    "no_audit": 42764.0
+   },
+   "median_views_per_rupee_per_purchase": {
+    "full": 3.3043208333333336,
+    "most_followed": 0.287205,
+    "planner_only": 3.314425,
+    "no_trend": 3.027248611111111,
+    "no_intel": 3.5811124999999997,
+    "no_audit": 3.152095833333333
+   },
+   "mean_views_after_dropping_top_and_bottom_10_percent_of_posts": {
+    "full": 94092.89411764705,
+    "most_followed": 263616.7916666667,
+    "planner_only": 94924.67647058824,
+    "no_trend": 97152.24705882353,
+    "no_intel": 111994.84415584416,
+    "no_audit": 90306.175
+   },
+   "posts_that_beat_the_creators_usual": {
+    "full": 0.21904761904761905,
+    "most_followed": 0.36666666666666664,
+    "planner_only": 0.11904761904761904,
+    "no_trend": 0.21904761904761905,
+    "no_intel": 0.21052631578947367,
+    "no_audit": 0.16326530612244897
+   },
+   "by_date": {
+    "2019-08-04": {
+     "as scored": {
+      "full": 25945834.0,
+      "most_followed": 23337940.0,
+      "planner_only": 24936360.0,
+      "no_trend": 25993821.0,
+      "no_intel": 26050551.0,
+      "no_audit": 24991559.0
+     },
+     "without the largest post": {
+      "full": 2894130.0,
+      "most_followed": 286236.0,
+      "planner_only": 1884656.0,
+      "no_trend": 2942117.0,
+      "no_intel": 2998847.0,
+      "no_audit": 1939855.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 22397925.0,
+      "most_followed": 19790031.0,
+      "planner_only": 21388451.0,
+      "no_trend": 22445912.0,
+      "no_intel": 22502642.0,
+      "no_audit": 21443650.0
+     },
+     "without the creator of the largest post": {
+      "full": 2894130.0,
+      "most_followed": 286236.0,
+      "planner_only": 1884656.0,
+      "no_trend": 2942117.0,
+      "no_intel": 2998847.0,
+      "no_audit": 1939855.0
+     }
+    },
+    "2019-08-11": {
+     "as scored": {
+      "full": 5654264.0,
+      "most_followed": 4154432.0,
+      "planner_only": 5707643.0,
+      "no_trend": 5654264.0,
+      "no_intel": 5540300.0,
+      "no_audit": 5352876.0
+     },
+     "without the largest post": {
+      "full": 5654264.0,
+      "most_followed": 4154432.0,
+      "planner_only": 5707643.0,
+      "no_trend": 5654264.0,
+      "no_intel": 5540300.0,
+      "no_audit": 5352876.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 5654264.0,
+      "most_followed": 4154432.0,
+      "planner_only": 5707643.0,
+      "no_trend": 5654264.0,
+      "no_intel": 5540300.0,
+      "no_audit": 5352876.0
+     },
+     "without the creator of the largest post": {
+      "full": 2049963.0,
+      "most_followed": 550131.0,
+      "planner_only": 2103342.0,
+      "no_trend": 2049963.0,
+      "no_intel": 1935999.0,
+      "no_audit": 1748575.0
+     }
+    },
+    "2019-08-18": {
+     "as scored": {
+      "full": 3895816.0,
+      "most_followed": 700657.0,
+      "planner_only": 1123875.0,
+      "no_trend": 4107874.0,
+      "no_intel": 3245782.0,
+      "no_audit": 3620553.0
+     },
+     "without the largest post": {
+      "full": 3895816.0,
+      "most_followed": 700657.0,
+      "planner_only": 1123875.0,
+      "no_trend": 4107874.0,
+      "no_intel": 3245782.0,
+      "no_audit": 3620553.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 3895816.0,
+      "most_followed": 700657.0,
+      "planner_only": 1123875.0,
+      "no_trend": 4107874.0,
+      "no_intel": 3245782.0,
+      "no_audit": 3620553.0
+     },
+     "without the creator of the largest post": {
+      "full": 3895816.0,
+      "most_followed": 700657.0,
+      "planner_only": 1123875.0,
+      "no_trend": 4107874.0,
+      "no_intel": 3245782.0,
+      "no_audit": 3620553.0
+     }
+    },
+    "2019-08-25": {
+     "as scored": {
+      "full": 11340414.0,
+      "most_followed": 10352795.0,
+      "planner_only": 11824546.0,
+      "no_trend": 11340414.0,
+      "no_intel": 11824546.0,
+      "no_audit": 11292930.0
+     },
+     "without the largest post": {
+      "full": 11340414.0,
+      "most_followed": 10352795.0,
+      "planner_only": 11824546.0,
+      "no_trend": 11340414.0,
+      "no_intel": 11824546.0,
+      "no_audit": 11292930.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 11340414.0,
+      "most_followed": 10352795.0,
+      "planner_only": 11824546.0,
+      "no_trend": 11340414.0,
+      "no_intel": 11824546.0,
+      "no_audit": 11292930.0
+     },
+     "without the creator of the largest post": {
+      "full": 1830292.0,
+      "most_followed": 842673.0,
+      "planner_only": 2314424.0,
+      "no_trend": 1830292.0,
+      "no_intel": 2314424.0,
+      "no_audit": 1782808.0
+     }
+    },
+    "2019-09-01": {
+     "as scored": {
+      "full": 22137882.0,
+      "most_followed": 21345268.0,
+      "planner_only": 22054483.0,
+      "no_trend": 22137882.0,
+      "no_intel": 22313803.0,
+      "no_audit": 21766979.0
+     },
+     "without the largest post": {
+      "full": 22137882.0,
+      "most_followed": 21345268.0,
+      "planner_only": 22054483.0,
+      "no_trend": 22137882.0,
+      "no_intel": 22313803.0,
+      "no_audit": 21766979.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 22137882.0,
+      "most_followed": 21345268.0,
+      "planner_only": 22054483.0,
+      "no_trend": 22137882.0,
+      "no_intel": 22313803.0,
+      "no_audit": 21766979.0
+     },
+     "without the creator of the largest post": {
+      "full": 1135419.0,
+      "most_followed": 342805.0,
+      "planner_only": 1052020.0,
+      "no_trend": 1135419.0,
+      "no_intel": 1311340.0,
+      "no_audit": 764516.0
+     }
+    }
+   },
+   "by_creator_size": {
+    "10k to 50k": {
+     "full": {
+      "posts": 44,
+      "rupees": 528000,
+      "views_as_scored": 2711785.0,
+      "views_without_largest_post": 2711785.0
+     },
+     "most_followed": {
+      "posts": 0,
+      "rupees": 0,
+      "views_as_scored": 0.0,
+      "views_without_largest_post": 0.0
+     },
+     "planner_only": {
+      "posts": 34,
+      "rupees": 408000,
+      "views_as_scored": 1943764.0,
+      "views_without_largest_post": 1943764.0
+     }
+    },
+    "50k to 250k": {
+     "full": {
+      "posts": 47,
+      "rupees": 1880000,
+      "views_as_scored": 4854017.0,
+      "views_without_largest_post": 4854017.0
+     },
+     "most_followed": {
+      "posts": 5,
+      "rupees": 200000,
+      "views_as_scored": 2217.0,
+      "views_without_largest_post": 2217.0
+     },
+     "planner_only": {
+      "posts": 29,
+      "rupees": 1160000,
+      "views_as_scored": 2149417.0,
+      "views_without_largest_post": 2149417.0
+     }
+    },
+    "250k to 1M": {
+     "full": {
+      "posts": 9,
+      "rupees": 1080000,
+      "views_as_scored": 3063907.0,
+      "views_without_largest_post": 3063907.0
+     },
+     "most_followed": {
+      "posts": 15,
+      "rupees": 1800000,
+      "views_as_scored": 2039780.0,
+      "views_without_largest_post": 2039780.0
+     },
+     "planner_only": {
+      "posts": 16,
+      "rupees": 1920000,
+      "views_as_scored": 4385136.0,
+      "views_without_largest_post": 4385136.0
+     }
+    },
+    "1M or more": {
+     "full": {
+      "posts": 5,
+      "rupees": 1500000,
+      "views_as_scored": 58344501.0,
+      "views_without_largest_post": 35292797.0
+     },
+     "most_followed": {
+      "posts": 10,
+      "rupees": 3000000,
+      "views_as_scored": 57849095.0,
+      "views_without_largest_post": 34797391.0
+     },
+     "planner_only": {
+      "posts": 5,
+      "rupees": 1500000,
+      "views_as_scored": 57168590.0,
+      "views_without_largest_post": 34116886.0
+     }
+    }
+   },
+   "dates_won": {
+    "as scored": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "without the largest post": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "largest post counted as that creator's usual": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "without the three largest posts": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "each real post counted once": {
+     "most_followed": 5,
+     "planner_only": 5
+    },
+    "every post capped at 10 times its creator's usual": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "without the creator of the largest post": {
+     "most_followed": 5,
+     "planner_only": 3
+    }
+   },
+   "leave_one_date_out_relative_gain": {
+    "most_followed": {
+     "2019-08-04": 0.17714543468098176,
+     "2019-08-11": 0.13605562299570884,
+     "2019-08-18": 0.09947483913574895,
+     "2019-08-25": 0.1634190008590728,
+     "2019-09-01": 0.21508176865021755
+    },
+    "planner_only": {
+     "2019-08-04": 0.05693436150587705,
+     "2019-08-11": 0.056401793655657784,
+     "2019-08-18": 0.008607190065091697,
+     "2019-08-25": 0.07081508371585565,
+     "2019-09-01": 0.07441439824497942
+    }
+   }
+  }
+ },
+ "practice": {
+  "clean": {
+   "largest_post": {
+    "creator": "GA-0022",
+    "date": "2019-06-30",
+    "views": 4334034.0,
+    "that_creators_usual": 85725.5
+   },
+   "bought_posts": {
+    "full": {
+     "bought": 91,
+     "different_real_posts": 59,
+     "never_published": 6,
+     "creators": 14
+    },
+    "most_followed": {
+     "bought": 30,
+     "different_real_posts": 28,
+     "never_published": 1,
+     "creators": 9
+    },
+    "planner_only": {
+     "bought": 68,
+     "different_real_posts": 47,
+     "never_published": 2,
+     "creators": 14
+    },
+    "no_trend": {
+     "bought": 83,
+     "different_real_posts": 50,
+     "never_published": 6,
+     "creators": 13
+    },
+    "no_intel": {
+     "bought": 75,
+     "different_real_posts": 52,
+     "never_published": 2,
+     "creators": 16
+    },
+    "no_audit": {
+     "bought": 75,
+     "different_real_posts": 47,
+     "never_published": 6,
+     "creators": 12
+    }
+   },
+   "views": {
+    "as scored": {
+     "total": {
+      "full": 42938099.0,
+      "most_followed": 9927495.0,
+      "planner_only": 37174474.0,
+      "no_trend": 42506029.0,
+      "no_intel": 36535766.0,
+      "no_audit": 43636106.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 33010604.0,
+       "relative": 3.3251695417625493,
+       "low": 9085946.075,
+       "high": 63202093.27499998,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 5763625.0,
+       "relative": 0.15504254343988835,
+       "low": -5766392.95,
+       "high": 18118727.874999993,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.8355
+      }
+     }
+    },
+    "without the largest post": {
+     "total": {
+      "full": 34270031.0,
+      "most_followed": 9927495.0,
+      "planner_only": 32840440.0,
+      "no_trend": 33837961.0,
+      "no_intel": 32201732.0,
+      "no_audit": 34968038.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 24342536.0,
+       "relative": 2.452032058439717,
+       "low": 7724261.675,
+       "high": 41419521.275,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 1429591.0,
+       "relative": 0.043531420407278344,
+       "low": -7621511.175,
+       "high": 9322943.799999999,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.65
+      }
+     }
+    },
+    "largest post counted as that creator's usual": {
+     "total": {
+      "full": 34552981.5,
+      "most_followed": 9927495.0,
+      "planner_only": 33037665.0,
+      "no_trend": 34120911.5,
+      "no_intel": 32398957.0,
+      "no_audit": 35250988.5
+     },
+     "against": {
+      "most_followed": {
+       "gain": 24625486.5,
+       "relative": 2.4805337600270763,
+       "low": 7956725.575,
+       "high": 41950562.49999999,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 1515316.5,
+       "relative": 0.0458663316550973,
+       "low": -7544422.625,
+       "high": 9388262.549999995,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.658
+      }
+     }
+    },
+    "without the three largest posts": {
+     "total": {
+      "full": 28506842.0,
+      "most_followed": 6085369.0,
+      "planner_only": 27077251.0,
+      "no_trend": 28074772.0,
+      "no_intel": 26438543.0,
+      "no_audit": 26421392.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 22421473.0,
+       "relative": 3.6844886481000576,
+       "low": 6953033.15,
+       "high": 37878971.175,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.9985
+      },
+      "planner_only": {
+       "gain": 1429591.0,
+       "relative": 0.05279675547565741,
+       "low": -7621511.175,
+       "high": 9322943.799999999,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.65
+      }
+     }
+    },
+    "each real post counted once": {
+     "total": {
+      "full": 26333819.0,
+      "most_followed": 8006432.0,
+      "planner_only": 27151751.0,
+      "no_trend": 25982779.0,
+      "no_intel": 26104396.0,
+      "no_audit": 27843687.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 18327387.0,
+       "relative": 2.289082952306346,
+       "low": 3373668.675,
+       "high": 35665054.975,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.9945
+      },
+      "planner_only": {
+       "gain": -817932.0,
+       "relative": -0.03012446600589406,
+       "low": -9162457.2,
+       "high": 5412137.199999994,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.456
+      }
+     }
+    },
+    "every post capped at 10 times its creator's usual": {
+     "total": {
+      "full": 34399933.0,
+      "most_followed": 9885108.0,
+      "planner_only": 33598003.0,
+      "no_trend": 34017358.0,
+      "no_intel": 32959295.0,
+      "no_audit": 35196930.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 24514825.0,
+       "relative": 2.4799754337534803,
+       "low": 7039172.875,
+       "high": 43899443.324999996,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.998
+      },
+      "planner_only": {
+       "gain": 801930.0,
+       "relative": 0.023868382891685556,
+       "low": -7794707.3,
+       "high": 7527813.974999997,
+       "creators": 27,
+       "share_of_draws_above_zero": 0.6195
+      }
+     }
+    },
+    "without the creator of the largest post": {
+     "total": {
+      "full": 30631598.0,
+      "most_followed": 9927495.0,
+      "planner_only": 29243397.0,
+      "no_trend": 30199528.0,
+      "no_intel": 28604689.0,
+      "no_audit": 31329605.0
+     },
+     "against": {
+      "most_followed": {
+       "gain": 20704103.0,
+       "relative": 2.0855314457473915,
+       "low": 6207399.075,
+       "high": 38081042.99999998,
+       "creators": 26,
+       "share_of_draws_above_zero": 0.998
+      },
+      "planner_only": {
+       "gain": 1388201.0,
+       "relative": 0.04747057942687028,
+       "low": -7583264.774999999,
+       "high": 9239277.874999996,
+       "creators": 26,
+       "share_of_draws_above_zero": 0.65
+      }
+     }
+    }
+   },
+   "median_views_per_bought_post": {
+    "full": 207252.0,
+    "most_followed": 95686.5,
+    "planner_only": 226345.0,
+    "no_trend": 207252.0,
+    "no_intel": 226345.0,
+    "no_audit": 222171.0
+   },
+   "median_views_per_rupee_per_purchase": {
+    "full": 5.1815766666666665,
+    "most_followed": 0.7973875,
+    "planner_only": 5.20912,
+    "no_trend": 5.1815766666666665,
+    "no_intel": 4.3844875,
+    "no_audit": 5.360055555555555
+   },
+   "mean_views_after_dropping_top_and_bottom_10_percent_of_posts": {
+    "full": 299966.3561643836,
+    "most_followed": 209191.625,
+    "planner_only": 418604.0,
+    "no_trend": 339343.32835820894,
+    "no_intel": 345324.5573770492,
+    "no_audit": 402872.40983606555
+   },
+   "posts_that_beat_the_creators_usual": {
+    "full": 0.4065934065934066,
+    "most_followed": 0.6333333333333333,
+    "planner_only": 0.38235294117647056,
+    "no_trend": 0.3614457831325301,
+    "no_intel": 0.36,
+    "no_audit": 0.36
+   },
+   "by_date": {
+    "2019-06-09": {
+     "as scored": {
+      "full": 7487578.0,
+      "most_followed": 1360809.0,
+      "planner_only": 5398663.0,
+      "no_trend": 7875038.0,
+      "no_intel": 5398663.0,
+      "no_audit": 7875038.0
+     },
+     "without the largest post": {
+      "full": 7487578.0,
+      "most_followed": 1360809.0,
+      "planner_only": 5398663.0,
+      "no_trend": 7875038.0,
+      "no_intel": 5398663.0,
+      "no_audit": 7875038.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 6052147.0,
+      "most_followed": 1360809.0,
+      "planner_only": 5398663.0,
+      "no_trend": 6439607.0,
+      "no_intel": 5398663.0,
+      "no_audit": 6439607.0
+     },
+     "without the creator of the largest post": {
+      "full": 7487578.0,
+      "most_followed": 1360809.0,
+      "planner_only": 5398663.0,
+      "no_trend": 7875038.0,
+      "no_intel": 5398663.0,
+      "no_audit": 7875038.0
+     }
+    },
+    "2019-06-16": {
+     "as scored": {
+      "full": 7370046.0,
+      "most_followed": 1771996.0,
+      "planner_only": 7026545.0,
+      "no_trend": 6710889.0,
+      "no_intel": 7354341.0,
+      "no_audit": 6910552.0
+     },
+     "without the largest post": {
+      "full": 7370046.0,
+      "most_followed": 1771996.0,
+      "planner_only": 7026545.0,
+      "no_trend": 6710889.0,
+      "no_intel": 7354341.0,
+      "no_audit": 6910552.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 6204844.0,
+      "most_followed": 1771996.0,
+      "planner_only": 5910838.0,
+      "no_trend": 5595182.0,
+      "no_intel": 6189139.0,
+      "no_audit": 5794845.0
+     },
+     "without the creator of the largest post": {
+      "full": 5541519.0,
+      "most_followed": 1771996.0,
+      "planner_only": 5198018.0,
+      "no_trend": 4882362.0,
+      "no_intel": 5525814.0,
+      "no_audit": 5082025.0
+     }
+    },
+    "2019-06-23": {
+     "as scored": {
+      "full": 11839265.0,
+      "most_followed": 1982595.0,
+      "planner_only": 11279522.0,
+      "no_trend": 11839265.0,
+      "no_intel": 11177524.0,
+      "no_audit": 11256556.0
+     },
+     "without the largest post": {
+      "full": 7505231.0,
+      "most_followed": 1982595.0,
+      "planner_only": 6945488.0,
+      "no_trend": 7505231.0,
+      "no_intel": 6843490.0,
+      "no_audit": 6922522.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 9427996.0,
+      "most_followed": 1982595.0,
+      "planner_only": 8868253.0,
+      "no_trend": 9427996.0,
+      "no_intel": 8815750.0,
+      "no_audit": 8845287.0
+     },
+     "without the creator of the largest post": {
+      "full": 5736715.0,
+      "most_followed": 1982595.0,
+      "planner_only": 5176972.0,
+      "no_trend": 5736715.0,
+      "no_intel": 5074974.0,
+      "no_audit": 5154006.0
+     }
+    },
+    "2019-06-30": {
+     "as scored": {
+      "full": 10572609.0,
+      "most_followed": 2457626.0,
+      "planner_only": 6792813.0,
+      "no_trend": 10229093.0,
+      "no_intel": 6464688.0,
+      "no_audit": 11742216.0
+     },
+     "without the largest post": {
+      "full": 6238575.0,
+      "most_followed": 2457626.0,
+      "planner_only": 6792813.0,
+      "no_trend": 5895059.0,
+      "no_intel": 6464688.0,
+      "no_audit": 7408182.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 7046345.0,
+      "most_followed": 2457626.0,
+      "planner_only": 6743318.0,
+      "no_trend": 6702829.0,
+      "no_intel": 6415193.0,
+      "no_audit": 8265447.0
+     },
+     "without the creator of the largest post": {
+      "full": 6221514.0,
+      "most_followed": 2457626.0,
+      "planner_only": 6792813.0,
+      "no_trend": 5877998.0,
+      "no_intel": 6464688.0,
+      "no_audit": 7391121.0
+     }
+    },
+    "2019-07-07": {
+     "as scored": {
+      "full": 5668601.0,
+      "most_followed": 2354469.0,
+      "planner_only": 6676931.0,
+      "no_trend": 5851744.0,
+      "no_intel": 6140550.0,
+      "no_audit": 5851744.0
+     },
+     "without the largest post": {
+      "full": 5668601.0,
+      "most_followed": 2354469.0,
+      "planner_only": 6676931.0,
+      "no_trend": 5851744.0,
+      "no_intel": 6140550.0,
+      "no_audit": 5851744.0
+     },
+     "every post capped at 10 times its creator's usual": {
+      "full": 5668601.0,
+      "most_followed": 2312082.0,
+      "planner_only": 6676931.0,
+      "no_trend": 5851744.0,
+      "no_intel": 6140550.0,
+      "no_audit": 5851744.0
+     },
+     "without the creator of the largest post": {
+      "full": 5644272.0,
+      "most_followed": 2354469.0,
+      "planner_only": 6676931.0,
+      "no_trend": 5827415.0,
+      "no_intel": 6140550.0,
+      "no_audit": 5827415.0
+     }
+    }
+   },
+   "by_creator_size": {
+    "10k to 50k": {
+     "full": {
+      "posts": 49,
+      "rupees": 588000,
+      "views_as_scored": 9640760.0,
+      "views_without_largest_post": 9640760.0
+     },
+     "most_followed": {
+      "posts": 0,
+      "rupees": 0,
+      "views_as_scored": 0.0,
+      "views_without_largest_post": 0.0
+     },
+     "planner_only": {
+      "posts": 29,
+      "rupees": 348000,
+      "views_as_scored": 6254738.0,
+      "views_without_largest_post": 6254738.0
+     }
+    },
+    "50k to 250k": {
+     "full": {
+      "posts": 17,
+      "rupees": 680000,
+      "views_as_scored": 12801982.0,
+      "views_without_largest_post": 4133914.0
+     },
+     "most_followed": {
+      "posts": 5,
+      "rupees": 200000,
+      "views_as_scored": 112907.0,
+      "views_without_largest_post": 112907.0
+     },
+     "planner_only": {
+      "posts": 14,
+      "rupees": 560000,
+      "views_as_scored": 8740518.0,
+      "views_without_largest_post": 4406484.0
+     }
+    },
+    "250k to 1M": {
+     "full": {
+      "posts": 21,
+      "rupees": 2520000,
+      "views_as_scored": 14925494.0,
+      "views_without_largest_post": 14925494.0
+     },
+     "most_followed": {
+      "posts": 15,
+      "rupees": 1800000,
+      "views_as_scored": 6236269.0,
+      "views_without_largest_post": 6236269.0
+     },
+     "planner_only": {
+      "posts": 19,
+      "rupees": 2280000,
+      "views_as_scored": 14553883.0,
+      "views_without_largest_post": 14553883.0
+     }
+    },
+    "1M or more": {
+     "full": {
+      "posts": 4,
+      "rupees": 1200000,
+      "views_as_scored": 5569863.0,
+      "views_without_largest_post": 5569863.0
+     },
+     "most_followed": {
+      "posts": 10,
+      "rupees": 3000000,
+      "views_as_scored": 3578319.0,
+      "views_without_largest_post": 3578319.0
+     },
+     "planner_only": {
+      "posts": 6,
+      "rupees": 1800000,
+      "views_as_scored": 7625335.0,
+      "views_without_largest_post": 7625335.0
+     }
+    }
+   },
+   "dates_won": {
+    "as scored": {
+     "most_followed": 5,
+     "planner_only": 4
+    },
+    "without the largest post": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "largest post counted as that creator's usual": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "without the three largest posts": {
+     "most_followed": 5,
+     "planner_only": 3
+    },
+    "each real post counted once": {
+     "most_followed": 5,
+     "planner_only": 2
+    },
+    "every post capped at 10 times its creator's usual": {
+     "most_followed": 5,
+     "planner_only": 4
+    },
+    "without the creator of the largest post": {
+     "most_followed": 5,
+     "planner_only": 3
+    }
+   },
+   "leave_one_date_out_relative_gain": {
+    "most_followed": {
+     "2019-06-09": 3.1381837737486817,
+     "2019-06-16": 3.3612356521654903,
+     "2019-06-23": 2.9143140882830494,
+     "2019-06-30": 3.332805568611712,
+     "2019-07-07": 3.9213482166837936
+    },
+    "planner_only": {
+     "2019-06-09": 0.11564488472064482,
+     "2019-06-16": 0.17978428966049376,
+     "2019-06-23": 0.20096125298861334,
+     "2019-06-30": 0.0652969236935399,
+     "2019-07-07": 0.22204919917647126
+    }
+   }
+  }
+ },
+ "what_one_agent_adds_to_plans": {
+  "practice": {
+   "Influencer Intel": {
+    "as scored": {
+     "gain": 6972936.0,
+     "relative": 0.1908523280995395,
+     "low": -1176959.025,
+     "high": 18178932.574999984,
+     "creators": 27,
+     "share_of_draws_above_zero": 0.943
+    },
+    "each real post counted once": {
+     "gain": 816902.0,
+     "relative": 0.03129365644008771,
+     "low": -2222353.9,
+     "high": 4359914.149999989,
+     "creators": 27,
+     "share_of_draws_above_zero": 0.6485
+    }
+   },
+   "Trend Scout": {
+    "as scored": {
+     "gain": 1002673.0,
+     "relative": 0.023588959580298597,
+     "low": -1218513.425,
+     "high": 3612741.85,
+     "creators": 27,
+     "share_of_draws_above_zero": 0.8145
+    },
+    "each real post counted once": {
+     "gain": 938519.0,
+     "relative": 0.03612080909436208,
+     "low": -1152955.4,
+     "high": 3463735.65,
+     "creators": 27,
+     "share_of_draws_above_zero": 0.826
+    }
+   },
+   "Campaign Auditor": {
+    "as scored": {
+     "gain": -127404.0,
+     "relative": -0.0029196922383495907,
+     "low": -10287841.4,
+     "high": 7032332.6999999955,
+     "creators": 27,
+     "share_of_draws_above_zero": 0.5415
+    },
+    "each real post counted once": {
+     "gain": -922389.0,
+     "relative": -0.03312740155425537,
+     "low": -11364210.0,
+     "high": 6178075.624999997,
+     "creators": 27,
+     "share_of_draws_above_zero": 0.472
+    }
+   }
+  },
+  "final": {
+   "Influencer Intel": {
+    "as scored": {
+     "gain": 156978.0,
+     "relative": 0.0005104766671241222,
+     "low": -4964275.7,
+     "high": 4368925.449999998,
+     "creators": 21,
+     "share_of_draws_above_zero": 0.562
+    },
+    "each real post counted once": {
+     "gain": 647340.0,
+     "relative": 0.002135823148696249,
+     "low": -3273241.275,
+     "high": 4327214.25,
+     "creators": 21,
+     "share_of_draws_above_zero": 0.647
+    }
+   },
+   "Trend Scout": {
+    "as scored": {
+     "gain": 146353.0,
+     "relative": 0.0004759087924585959,
+     "low": -449845.45,
+     "high": 1132930.1499999973,
+     "creators": 21,
+     "share_of_draws_above_zero": 0.625
+    },
+    "each real post counted once": {
+     "gain": 188677.0,
+     "relative": 0.0006215772126855885,
+     "low": -390822.55,
+     "high": 1197840.0,
+     "creators": 21,
+     "share_of_draws_above_zero": 0.6485
+    }
+   },
+   "Campaign Auditor": {
+    "as scored": {
+     "gain": 38083.0,
+     "relative": 0.00012379422247751036,
+     "low": -1045508.0,
+     "high": 1197840.0,
+     "creators": 21,
+     "share_of_draws_above_zero": 0.5495
+    },
+    "each real post counted once": {
+     "gain": 38083.0,
+     "relative": 0.00012539836321730902,
+     "low": -1045508.0,
+     "high": 1197840.0,
+     "creators": 21,
+     "share_of_draws_above_zero": 0.5495
+    }
+   }
+  },
+  "largest_practice_post_bought_twice": 4334034.0
+ },
+ "three_campaigns": {
+  "as scored": {
+   "most_followed": {
+    "plan_dates": 30,
+    "won": 30,
+    "tied": 0,
+    "median_relative_gain": 1.8687244640764678,
+    "by_campaign_and_period": {
+     "Budget gaming headset, final": {
+      "ours": 307669564.0,
+      "baseline": 297833058.0,
+      "won": 5
+     },
+     "High-protein snack, final": {
+      "ours": 55627321.0,
+      "baseline": 17733190.0,
+      "won": 5
+     },
+     "Sunscreen for daily use, final": {
+      "ours": 60893874.0,
+      "baseline": 17733190.0,
+      "won": 5
+     },
+     "Budget gaming headset, practice": {
+      "ours": 42938099.0,
+      "baseline": 9927495.0,
+      "won": 5
+     },
+     "High-protein snack, practice": {
+      "ours": 78074571.0,
+      "baseline": 30007305.0,
+      "won": 5
+     },
+     "Sunscreen for daily use, practice": {
+      "ours": 71341152.0,
+      "baseline": 30007305.0,
+      "won": 5
+     }
+    }
+   },
+   "planner_only": {
+    "plan_dates": 30,
+    "won": 16,
+    "tied": 5,
+    "median_relative_gain": 0.0038884697532479695,
+    "by_campaign_and_period": {
+     "Budget gaming headset, final": {
+      "ours": 307669564.0,
+      "baseline": 307171962.0,
+      "won": 3
+     },
+     "High-protein snack, final": {
+      "ours": 55627321.0,
+      "baseline": 50913231.0,
+      "won": 3
+     },
+     "Sunscreen for daily use, final": {
+      "ours": 60893874.0,
+      "baseline": 61405349.0,
+      "won": 1
+     },
+     "Budget gaming headset, practice": {
+      "ours": 42938099.0,
+      "baseline": 37174474.0,
+      "won": 4
+     },
+     "High-protein snack, practice": {
+      "ours": 78074571.0,
+      "baseline": 73794890.0,
+      "won": 3
+     },
+     "Sunscreen for daily use, practice": {
+      "ours": 71341152.0,
+      "baseline": 69989001.0,
+      "won": 2
+     }
+    }
+   }
+  },
+  "every post capped at 10 times its creator's usual": {
+   "most_followed": {
+    "plan_dates": 30,
+    "won": 30,
+    "tied": 0,
+    "median_relative_gain": 1.5101697814424442,
+    "by_campaign_and_period": {
+     "Budget gaming headset, final": {
+      "ours": 125655915.0,
+      "baseline": 115819409.0,
+      "won": 5
+     },
+     "High-protein snack, final": {
+      "ours": 48781273.0,
+      "baseline": 17445888.0,
+      "won": 5
+     },
+     "Sunscreen for daily use, final": {
+      "ours": 54047826.0,
+      "baseline": 17445888.0,
+      "won": 5
+     },
+     "Budget gaming headset, practice": {
+      "ours": 34399933.0,
+      "baseline": 9885108.0,
+      "won": 5
+     },
+     "High-protein snack, practice": {
+      "ours": 71325921.0,
+      "baseline": 29953902.0,
+      "won": 5
+     },
+     "Sunscreen for daily use, practice": {
+      "ours": 64592502.0,
+      "baseline": 29953902.0,
+      "won": 5
+     }
+    }
+   },
+   "planner_only": {
+    "plan_dates": 30,
+    "won": 14,
+    "tied": 5,
+    "median_relative_gain": 0.0,
+    "by_campaign_and_period": {
+     "Budget gaming headset, final": {
+      "ours": 125655915.0,
+      "baseline": 125158313.0,
+      "won": 3
+     },
+     "High-protein snack, final": {
+      "ours": 48781273.0,
+      "baseline": 47708877.0,
+      "won": 3
+     },
+     "Sunscreen for daily use, final": {
+      "ours": 54047826.0,
+      "baseline": 54559301.0,
+      "won": 1
+     },
+     "Budget gaming headset, practice": {
+      "ours": 34399933.0,
+      "baseline": 33598003.0,
+      "won": 4
+     },
+     "High-protein snack, practice": {
+      "ours": 71325921.0,
+      "baseline": 73753987.0,
+      "won": 2
+     },
+     "Sunscreen for daily use, practice": {
+      "ours": 64592502.0,
+      "baseline": 65607984.0,
+      "won": 1
+     }
+    }
+   }
+  }
+ },
+ "how_different_are_the_campaigns": {
+  "final": {
+   "full": {
+    "shared_purchases": 19,
+    "sunscreen": 30,
+    "snack": 30
+   },
+   "most_followed": {
+    "shared_purchases": 30,
+    "sunscreen": 30,
+    "snack": 30
+   }
+  },
+  "practice": {
+   "full": {
+    "shared_purchases": 16,
+    "sunscreen": 26,
+    "snack": 30
+   },
+   "most_followed": {
+    "shared_purchases": 30,
+    "sunscreen": 30,
+    "snack": 30
+   }
+  }
+ },
+ "reading_notes": {
+  "dates_are_not_independent": "each date's 28 days overlap the next date's by 21 days, so five dates hold roughly two separate months",
+  "smallest_possible_p_value_from_five_dates": 0.0625,
+  "both_plans_bought_the_viral_post": "so it adds nothing to the difference; on the final weeks the ways of counting that change it are not separate evidence",
+  "campaigns": "sunscreen and snack share the whole most-followed baseline and most of our picks, so the 30 plan-dates are nearer to four independent blocks",
+  "added_after_the_final_test": true
+ }
+}

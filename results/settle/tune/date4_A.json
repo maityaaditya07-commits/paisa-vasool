@@ -1,0 +1,149 @@
+{
+ "plan_date": "2019-06-30",
+ "creators": [
+  {
+   "creator": "GA-1202",
+   "price_per_post": 12000,
+   "posts_in_plan": 3,
+   "spend": 36000,
+   "standing": "in the plan now",
+   "influencer_intel": {
+    "usual_result": 308702,
+    "expected": 1111774,
+    "low": 125658,
+    "high": 2310819,
+    "for_posts": 3,
+    "value_rank": 1,
+    "of": 325
+   },
+   "trend_scout": {
+    "score": 0.014,
+    "topics": [
+     {
+      "topic": "memes",
+      "growth_compared_with_typical_topic": 0.99
+     },
+     {
+      "topic": "trolling",
+      "growth_compared_with_typical_topic": 0.98
+     },
+     {
+      "topic": "livestream",
+      "growth_compared_with_typical_topic": 1.26
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.65,
+    "suspects": "a burst of inflated results",
+    "evidence": [
+     "2 posts inside two weeks got about 4.6 times the views of the posts around them",
+     "the like rate on every one of them was at least 84% lower than usual"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 6064990,
+    "if_capped_at_one_post": 5403778,
+    "if_dropped": 5106661,
+    "change_if_capped": -661212,
+    "change_if_dropped": -958329
+   }
+  },
+  {
+   "creator": "GA-1618",
+   "price_per_post": 12000,
+   "posts_in_plan": 2,
+   "spend": 24000,
+   "standing": "enters the plan only if the other doubtful creators are left out",
+   "influencer_intel": {
+    "usual_result": 27588,
+    "expected": 105220,
+    "low": 17682,
+    "high": 247887,
+    "for_posts": 2,
+    "value_rank": 10,
+    "of": 325
+   },
+   "trend_scout": {
+    "score": -0.08,
+    "topics": [
+     {
+      "topic": "dlc",
+      "growth_compared_with_typical_topic": 0.85
+     },
+     {
+      "topic": "glitch",
+      "growth_compared_with_typical_topic": 0.96
+     },
+     {
+      "topic": "skins",
+      "growth_compared_with_typical_topic": 1.03
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.4,
+    "suspects": "deleted posts",
+    "evidence": [
+     "the longest silence lasted 301 days, 38% of the history we can see",
+     "that is 25.2 times this creator's usual longest pause"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 5115949,
+    "if_capped_at_one_post": 5104043,
+    "if_dropped": 5104043,
+    "change_if_capped": -11906,
+    "change_if_dropped": -11906
+   }
+  },
+  {
+   "creator": "GA-2264",
+   "price_per_post": 12000,
+   "posts_in_plan": 2,
+   "spend": 24000,
+   "standing": "enters the plan only if the other doubtful creators are left out",
+   "influencer_intel": {
+    "usual_result": 26918,
+    "expected": 95932,
+    "low": 27570,
+    "high": 204403,
+    "for_posts": 2,
+    "value_rank": 12,
+    "of": 325
+   },
+   "trend_scout": {
+    "score": -0.011,
+    "topics": [
+     {
+      "topic": "mod",
+      "growth_compared_with_typical_topic": 0.97
+     },
+     {
+      "topic": "avengers",
+      "growth_compared_with_typical_topic": 0.97
+     },
+     {
+      "topic": "parody",
+      "growth_compared_with_typical_topic": 0.96
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.5,
+    "suspects": "deleted posts",
+    "evidence": [
+     "the longest silence lasted 254 days, 42% of the history we can see",
+     "that is 51.0 times this creator's usual longest pause"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 5106661,
+    "if_capped_at_one_post": 5104043,
+    "if_dropped": 5104043,
+    "change_if_capped": -2618,
+    "change_if_dropped": -2618
+   }
+  }
+ ]
+}

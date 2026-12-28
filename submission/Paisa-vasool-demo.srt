@@ -1,0 +1,59 @@
+1
+00:00:07,000 --> 00:00:14,400
+A brand manager describes the campaign in plain words
+
+2
+00:00:14,700 --> 00:00:20,500
+Claude reads the brief. For our test brief, the locked settings are kept
+
+3
+00:00:20,800 --> 00:00:25,400
+Three trained agents check 326 creators, and the planner splits the money
+
+4
+00:00:25,600 --> 00:00:29,600
+Each coin is ₹1,000. The whole budget is on the table
+
+5
+00:00:29,900 --> 00:00:34,600
+Every creator comes with a low, an expected and a high result
+
+6
+00:00:34,800 --> 00:00:39,600
+And with reasons, taken from the agents’ own figures
+
+7
+00:00:40,000 --> 00:00:48,600
+The manager asks about a pick that looks odd
+
+8
+00:00:48,800 --> 00:00:57,300
+A history channel for a gaming headset? One sentence changes the rule
+
+9
+00:00:57,500 --> 00:01:06,500
+The biggest bet crushes things under a car. What if we drop it?
+
+10
+00:01:06,700 --> 00:01:13,900
+The safer choice costs most of the views. That is a person’s call
+
+11
+00:01:14,100 --> 00:01:22,000
+Cut the budget, and the plan is solved again in about 0.02 seconds
+
+12
+00:01:22,300 --> 00:01:32,900
+It names who nearly made it, and what would change its mind
+
+13
+00:01:33,300 --> 00:01:37,900
+Nothing is fixed until a person holds a thumb to it
+
+14
+00:01:38,100 --> 00:01:41,100
+Approved. The system itself never pays anyone
+
+15
+00:01:41,300 --> 00:01:47,200
+Then it checks itself: 7 of 8 landed in range, but the total came in low

@@ -1,0 +1,1015 @@
+{
+ "dates": [
+  {
+   "date": "2019-08-04",
+   "in_every_plan": [
+    {
+     "creator": "ST-0084",
+     "earned": {
+      "full": 967350.0,
+      "most_followed": 509002.0,
+      "planner_only": 967350.0
+     }
+    },
+    {
+     "creator": "ST-1499",
+     "earned": {
+      "full": 23051704.0,
+      "most_followed": 23051704.0,
+      "planner_only": 23051704.0
+     }
+    }
+   ],
+   "total": {
+    "full": 26414207.0,
+    "most_followed": 23848480.0,
+    "planner_only": 26320925.0
+   },
+   "rest": {
+    "full": 2395153.0,
+    "most_followed": 287774.0,
+    "planner_only": 2301871.0
+   },
+   "rest_spend": {
+    "full": 456000,
+    "most_followed": 580000,
+    "planner_only": 456000
+   },
+   "biggest": {
+    "full": 0.8727009673241374,
+    "most_followed": 0.9665900719878164,
+    "planner_only": 0.8757938408319617
+   },
+   "plans": {
+    "full": [
+     {
+      "creator": "GA-0057",
+      "band": 1,
+      "posts": 3,
+      "earned": 313184.0,
+      "expected": 483753.7006713897
+     },
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 967350.0,
+      "expected": 1700384.4087488565
+     },
+     {
+      "creator": "GA-0858",
+      "band": 2,
+      "posts": 3,
+      "earned": 550330.0,
+      "expected": 685418.265710289
+     },
+     {
+      "creator": "GA-0919",
+      "band": 3,
+      "posts": 1,
+      "earned": 399280.0,
+      "expected": 453216.16671344225
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 417215.0,
+      "expected": 821677.1130949326
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 23051704.0,
+      "expected": 3218232.5234010275
+     },
+     {
+      "creator": "GA-1850",
+      "band": 2,
+      "posts": 3,
+      "earned": 657452.0,
+      "expected": 828702.5199684098
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 57692.0,
+      "expected": 170718.05705844198
+     }
+    ],
+    "most_followed": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 1,
+      "earned": 509002.0,
+      "expected": 865006.287891923
+     },
+     {
+      "creator": "ST-1248",
+      "band": 2,
+      "posts": 1,
+      "earned": 1538.0,
+      "expected": 9716.164212786156
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 23051704.0,
+      "expected": 3218232.5234010275
+     },
+     {
+      "creator": "GA-1712",
+      "band": 3,
+      "posts": 1,
+      "earned": 22302.0,
+      "expected": 46059.281781413854
+     },
+     {
+      "creator": "GA-1738",
+      "band": 4,
+      "posts": 1,
+      "earned": 151361.0,
+      "expected": 150428.22827748186
+     },
+     {
+      "creator": "GA-2044",
+      "band": 3,
+      "posts": 1,
+      "earned": 112573.0,
+      "expected": 216379.70781135117
+     }
+    ],
+    "planner_only": [
+     {
+      "creator": "GA-0057",
+      "band": 1,
+      "posts": 3,
+      "earned": 313184.0,
+      "expected": 483753.7006713897
+     },
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 967350.0,
+      "expected": 1700384.4087488565
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 417215.0,
+      "expected": 821677.1130949326
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 23051704.0,
+      "expected": 3218232.5234010275
+     },
+     {
+      "creator": "GA-1850",
+      "band": 2,
+      "posts": 3,
+      "earned": 657452.0,
+      "expected": 828702.5199684098
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 57692.0,
+      "expected": 170718.05705844198
+     },
+     {
+      "creator": "GA-2318",
+      "band": 3,
+      "posts": 2,
+      "earned": 856328.0,
+      "expected": 1318538.5706093442
+     }
+    ]
+   }
+  },
+  {
+   "date": "2019-08-11",
+   "in_every_plan": [
+    {
+     "creator": "ST-0084",
+     "earned": {
+      "full": 959909.0,
+      "most_followed": 458348.0,
+      "planner_only": 458348.0
+     }
+    },
+    {
+     "creator": "ST-1499",
+     "earned": {
+      "full": 3604301.0,
+      "most_followed": 3604301.0,
+      "planner_only": 3604301.0
+     }
+    }
+   ],
+   "total": {
+    "full": 6319148.0,
+    "most_followed": 4154432.0,
+    "planner_only": 6157441.0
+   },
+   "rest": {
+    "full": 1754938.0,
+    "most_followed": 91783.0,
+    "planner_only": 2094792.0
+   },
+   "rest_spend": {
+    "full": 456000,
+    "most_followed": 580000,
+    "planner_only": 576000
+   },
+   "biggest": {
+    "full": 0.5703776838269969,
+    "most_followed": 0.8675797317178378,
+    "planner_only": 0.5853569689096493
+   },
+   "plans": {
+    "full": [
+     {
+      "creator": "GA-0057",
+      "band": 1,
+      "posts": 3,
+      "earned": 395500.0,
+      "expected": 494880.61137081
+     },
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 959909.0,
+      "expected": 1564843.8851290203
+     },
+     {
+      "creator": "GA-0858",
+      "band": 2,
+      "posts": 3,
+      "earned": 516474.0,
+      "expected": 665393.745582854
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 441393.0,
+      "expected": 751555.5835957713
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 3604301.0,
+      "expected": 5393831.186332455
+     },
+     {
+      "creator": "GA-1850",
+      "band": 2,
+      "posts": 3,
+      "earned": 264101.0,
+      "expected": 813799.6536295108
+     },
+     {
+      "creator": "GA-1895",
+      "band": 2,
+      "posts": 3,
+      "earned": 83172.0,
+      "expected": 922719.7132303731
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 54298.0,
+      "expected": 134497.95317211992
+     }
+    ],
+    "most_followed": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 1,
+      "earned": 458348.0,
+      "expected": 798643.5581664736
+     },
+     {
+      "creator": "ST-1248",
+      "band": 2,
+      "posts": 1,
+      "earned": 2217.0,
+      "expected": 7465.779705417387
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 3604301.0,
+      "expected": 5393831.186332455
+     },
+     {
+      "creator": "GA-1712",
+      "band": 3,
+      "posts": 1,
+      "earned": 24989.0,
+      "expected": 43366.11339724368
+     },
+     {
+      "creator": "GA-1738",
+      "band": 4,
+      "posts": 1,
+      "earned": 64577.0,
+      "expected": 187530.69512864703
+     },
+     {
+      "creator": "GA-2044",
+      "band": 3,
+      "posts": 1,
+      "earned": 0.0,
+      "expected": 160281.47918645543
+     }
+    ],
+    "planner_only": [
+     {
+      "creator": "GA-0057",
+      "band": 1,
+      "posts": 3,
+      "earned": 395500.0,
+      "expected": 494880.61137081
+     },
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 1,
+      "earned": 458348.0,
+      "expected": 798643.5581664736
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 441393.0,
+      "expected": 751555.5835957713
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 3604301.0,
+      "expected": 5393831.186332455
+     },
+     {
+      "creator": "GA-1850",
+      "band": 2,
+      "posts": 3,
+      "earned": 264101.0,
+      "expected": 813799.6536295108
+     },
+     {
+      "creator": "GA-1895",
+      "band": 2,
+      "posts": 3,
+      "earned": 83172.0,
+      "expected": 922719.7132303731
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 54298.0,
+      "expected": 134497.95317211992
+     },
+     {
+      "creator": "GA-2318",
+      "band": 3,
+      "posts": 2,
+      "earned": 856328.0,
+      "expected": 1165913.2957554534
+     }
+    ]
+   }
+  },
+  {
+   "date": "2019-08-18",
+   "in_every_plan": [
+    {
+     "creator": "ST-0084",
+     "earned": {
+      "full": 923043.0,
+      "most_followed": 501561.0,
+      "planner_only": 923043.0
+     }
+    },
+    {
+     "creator": "ST-1499",
+     "earned": {
+      "full": 237003745.0,
+      "most_followed": 237003745.0,
+      "planner_only": 237003745.0
+     }
+    }
+   ],
+   "total": {
+    "full": 240624298.0,
+    "most_followed": 237730107.0,
+    "planner_only": 239610049.0
+   },
+   "rest": {
+    "full": 2697510.0,
+    "most_followed": 224801.0,
+    "planner_only": 1683261.0
+   },
+   "rest_spend": {
+    "full": 456000,
+    "most_followed": 580000,
+    "planner_only": 460000
+   },
+   "biggest": {
+    "full": 0.9849535020773339,
+    "most_followed": 0.9969445939802651,
+    "planner_only": 0.9891227266515855
+   },
+   "plans": {
+    "full": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 923043.0,
+      "expected": 1491966.5853492515
+     },
+     {
+      "creator": "GA-0604",
+      "band": 2,
+      "posts": 3,
+      "earned": 1130759.0,
+      "expected": 780565.8642932464
+     },
+     {
+      "creator": "GA-0858",
+      "band": 2,
+      "posts": 3,
+      "earned": 599339.0,
+      "expected": 756660.5031763138
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 260518.0,
+      "expected": 732366.2034774338
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 237003745.0,
+      "expected": 9570084.39885316
+     },
+     {
+      "creator": "GA-1831",
+      "band": 1,
+      "posts": 3,
+      "earned": 477675.0,
+      "expected": 877311.4451091147
+     },
+     {
+      "creator": "GA-1895",
+      "band": 2,
+      "posts": 3,
+      "earned": 83172.0,
+      "expected": 1130789.6850652727
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 146047.0,
+      "expected": 124225.55188304128
+     }
+    ],
+    "most_followed": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 1,
+      "earned": 501561.0,
+      "expected": 761206.09224473
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 237003745.0,
+      "expected": 9570084.39885316
+     },
+     {
+      "creator": "GA-1712",
+      "band": 3,
+      "posts": 1,
+      "earned": 25705.0,
+      "expected": 34365.21785637653
+     },
+     {
+      "creator": "GA-1738",
+      "band": 4,
+      "posts": 1,
+      "earned": 199096.0,
+      "expected": 147227.16749710665
+     },
+     {
+      "creator": "GA-1820",
+      "band": 2,
+      "posts": 1,
+      "earned": 0.0,
+      "expected": 53392.215622502335
+     },
+     {
+      "creator": "GA-2044",
+      "band": 3,
+      "posts": 1,
+      "earned": 0.0,
+      "expected": 169817.74698156377
+     }
+    ],
+    "planner_only": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 923043.0,
+      "expected": 1491966.5853492515
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 260518.0,
+      "expected": 732366.2034774338
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 237003745.0,
+      "expected": 9570084.39885316
+     },
+     {
+      "creator": "GA-1850",
+      "band": 2,
+      "posts": 1,
+      "earned": 132577.0,
+      "expected": 216385.7725757993
+     },
+     {
+      "creator": "GA-1895",
+      "band": 2,
+      "posts": 3,
+      "earned": 83172.0,
+      "expected": 1130789.6850652727
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 146047.0,
+      "expected": 124225.55188304128
+     },
+     {
+      "creator": "GA-2318",
+      "band": 3,
+      "posts": 2,
+      "earned": 1060947.0,
+      "expected": 1214393.0888898093
+     }
+    ]
+   }
+  },
+  {
+   "date": "2019-08-25",
+   "in_every_plan": [
+    {
+     "creator": "ST-0084",
+     "earned": {
+      "full": 823458.0,
+      "most_followed": 421482.0,
+      "planner_only": 823458.0
+     }
+    },
+    {
+     "creator": "ST-1499",
+     "earned": {
+      "full": 9510122.0,
+      "most_followed": 9510122.0,
+      "planner_only": 9510122.0
+     }
+    }
+   ],
+   "total": {
+    "full": 11340414.0,
+    "most_followed": 10352795.0,
+    "planner_only": 11824546.0
+   },
+   "rest": {
+    "full": 1006834.0,
+    "most_followed": 421191.0,
+    "planner_only": 1490966.0
+   },
+   "rest_spend": {
+    "full": 456000,
+    "most_followed": 580000,
+    "planner_only": 456000
+   },
+   "biggest": {
+    "full": 0.8386044812826058,
+    "most_followed": 0.918604299611844,
+    "planner_only": 0.804269525443091
+   },
+   "plans": {
+    "full": [
+     {
+      "creator": "GA-0022",
+      "band": 2,
+      "posts": 3,
+      "earned": 47484.0,
+      "expected": 687358.1017137042
+     },
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 823458.0,
+      "expected": 1449853.3298969797
+     },
+     {
+      "creator": "GA-0858",
+      "band": 2,
+      "posts": 3,
+      "earned": 281642.0,
+      "expected": 688163.1641353549
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 434975.0,
+      "expected": 735079.0498070501
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 9510122.0,
+      "expected": 14641072.120330192
+     },
+     {
+      "creator": "GA-1831",
+      "band": 1,
+      "posts": 3,
+      "earned": 29167.0,
+      "expected": 1221951.9527835755
+     },
+     {
+      "creator": "GA-1895",
+      "band": 2,
+      "posts": 3,
+      "earned": 83172.0,
+      "expected": 1018051.0684616747
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 130394.0,
+      "expected": 115025.60831814616
+     }
+    ],
+    "most_followed": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 1,
+      "earned": 421482.0,
+      "expected": 737962.254070456
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 9510122.0,
+      "expected": 14641072.120330192
+     },
+     {
+      "creator": "GA-1712",
+      "band": 3,
+      "posts": 1,
+      "earned": 43287.0,
+      "expected": 27650.38420680725
+     },
+     {
+      "creator": "GA-1738",
+      "band": 4,
+      "posts": 1,
+      "earned": 157725.0,
+      "expected": 157134.43015290538
+     },
+     {
+      "creator": "GA-1820",
+      "band": 2,
+      "posts": 1,
+      "earned": 0.0,
+      "expected": 46828.58670277687
+     },
+     {
+      "creator": "GA-2044",
+      "band": 3,
+      "posts": 1,
+      "earned": 220179.0,
+      "expected": 150660.12178389425
+     }
+    ],
+    "planner_only": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 823458.0,
+      "expected": 1449853.3298969797
+     },
+     {
+      "creator": "GA-0858",
+      "band": 2,
+      "posts": 3,
+      "earned": 281642.0,
+      "expected": 688163.1641353549
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 434975.0,
+      "expected": 735079.0498070501
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 9510122.0,
+      "expected": 14641072.120330192
+     },
+     {
+      "creator": "GA-1831",
+      "band": 1,
+      "posts": 3,
+      "earned": 29167.0,
+      "expected": 1221951.9527835755
+     },
+     {
+      "creator": "GA-1895",
+      "band": 2,
+      "posts": 3,
+      "earned": 83172.0,
+      "expected": 1018051.0684616747
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 130394.0,
+      "expected": 115025.60831814616
+     },
+     {
+      "creator": "GA-2318",
+      "band": 3,
+      "posts": 1,
+      "earned": 531616.0,
+      "expected": 542461.7928086208
+     }
+    ]
+   }
+  },
+  {
+   "date": "2019-09-01",
+   "in_every_plan": [
+    {
+     "creator": "ST-1499",
+     "earned": {
+      "full": 21002463.0,
+      "most_followed": 21002463.0,
+      "planner_only": 21002463.0
+     }
+    },
+    {
+     "creator": "ST-0084",
+     "earned": {
+      "full": 709882.0,
+      "most_followed": 401976.0,
+      "planner_only": 709882.0
+     }
+    }
+   ],
+   "total": {
+    "full": 22971497.0,
+    "most_followed": 21747244.0,
+    "planner_only": 23259001.0
+   },
+   "rest": {
+    "full": 1259152.0,
+    "most_followed": 342805.0,
+    "planner_only": 1546656.0
+   },
+   "rest_spend": {
+    "full": 456000,
+    "most_followed": 580000,
+    "planner_only": 460000
+   },
+   "biggest": {
+    "full": 0.9142836011079295,
+    "most_followed": 0.9657528558561259,
+    "planner_only": 0.9029821616156257
+   },
+   "plans": {
+    "full": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 709882.0,
+      "expected": 1375252.7291033946
+     },
+     {
+      "creator": "GA-0604",
+      "band": 2,
+      "posts": 3,
+      "earned": 59097.0,
+      "expected": 934123.5151594633
+     },
+     {
+      "creator": "GA-0858",
+      "band": 2,
+      "posts": 3,
+      "earned": 165008.0,
+      "expected": 753566.6531387023
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 494636.0,
+      "expected": 663155.6169311495
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 21002463.0,
+      "expected": 12693587.054231258
+     },
+     {
+      "creator": "GA-1831",
+      "band": 1,
+      "posts": 3,
+      "earned": 14711.0,
+      "expected": 453081.4078647933
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 130394.0,
+      "expected": 109608.55341086289
+     },
+     {
+      "creator": "GA-2226",
+      "band": 2,
+      "posts": 3,
+      "earned": 395306.0,
+      "expected": 620295.8658176244
+     }
+    ],
+    "most_followed": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 1,
+      "earned": 401976.0,
+      "expected": 696522.8441813735
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 21002463.0,
+      "expected": 12693587.054231258
+     },
+     {
+      "creator": "GA-1712",
+      "band": 3,
+      "posts": 1,
+      "earned": 14880.0,
+      "expected": 25141.137586597928
+     },
+     {
+      "creator": "GA-1738",
+      "band": 4,
+      "posts": 1,
+      "earned": 107746.0,
+      "expected": 141377.8540441582
+     },
+     {
+      "creator": "GA-1820",
+      "band": 2,
+      "posts": 1,
+      "earned": 0.0,
+      "expected": 44091.76928148605
+     },
+     {
+      "creator": "GA-2044",
+      "band": 3,
+      "posts": 1,
+      "earned": 220179.0,
+      "expected": 147704.00284734723
+     }
+    ],
+    "planner_only": [
+     {
+      "creator": "ST-0084",
+      "band": 3,
+      "posts": 2,
+      "earned": 709882.0,
+      "expected": 1375252.7291033946
+     },
+     {
+      "creator": "GA-0604",
+      "band": 2,
+      "posts": 3,
+      "earned": 59097.0,
+      "expected": 934123.5151594633
+     },
+     {
+      "creator": "GA-0858",
+      "band": 2,
+      "posts": 3,
+      "earned": 165008.0,
+      "expected": 753566.6531387023
+     },
+     {
+      "creator": "GA-1202",
+      "band": 1,
+      "posts": 3,
+      "earned": 494636.0,
+      "expected": 663155.6169311495
+     },
+     {
+      "creator": "ST-1499",
+      "band": 4,
+      "posts": 1,
+      "earned": 21002463.0,
+      "expected": 12693587.054231258
+     },
+     {
+      "creator": "GA-1913",
+      "band": 1,
+      "posts": 2,
+      "earned": 130394.0,
+      "expected": 109608.55341086289
+     },
+     {
+      "creator": "GA-2226",
+      "band": 2,
+      "posts": 1,
+      "earned": 340024.0,
+      "expected": 198716.29328178582
+     },
+     {
+      "creator": "GA-2318",
+      "band": 3,
+      "posts": 1,
+      "earned": 357497.0,
+      "expected": 536945.0831603762
+     }
+    ]
+   }
+  }
+ ],
+ "rest_total": {
+  "full": 9113587.0,
+  "most_followed": 1368354.0,
+  "planner_only": 9117546.0
+ },
+ "rest_spend": {
+  "full": 2280000,
+  "most_followed": 2900000,
+  "planner_only": 2408000
+ }
+}

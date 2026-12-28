@@ -1,0 +1,326 @@
+{
+ "auditor_if_likes_are_bought_too": {
+  "caught": 7.05,
+  "burst": 0.25,
+  "gap": 2.85,
+  "swap": 3.95
+ },
+ "auditor_on_unseen_creators_only": 8.5,
+ "auditor_test_pool": {
+  "creators": 764,
+  "whose_posts_the_text_classifier_had_seen": 529
+ },
+ "blocked_outright": [
+  {
+   "round": "clean",
+   "date": "2019-08-04",
+   "creator": "GA-2318",
+   "risk": 0.848,
+   "altered": false,
+   "posts_wanted": 1,
+   "evidence": [
+    "the longest silence lasted 182 days, 34% of the history we can see",
+    "that is 8.6 times this creator's usual longest pause"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-08-04",
+   "creator": "ST-0084",
+   "risk": 0.957,
+   "altered": true,
+   "posts_wanted": 2,
+   "evidence": [
+    "the longest silence lasted 267 days, 35% of the history we can see",
+    "that is 17.9 times this creator's usual longest pause"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-08-04",
+   "creator": "GA-2318",
+   "risk": 0.848,
+   "altered": false,
+   "posts_wanted": 1,
+   "evidence": [
+    "the longest silence lasted 182 days, 34% of the history we can see",
+    "that is 8.6 times this creator's usual longest pause"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-08-11",
+   "creator": "GA-0057",
+   "risk": 0.947,
+   "altered": true,
+   "posts_wanted": 3,
+   "evidence": [
+    "4 posts inside two weeks got about 4.7 times the views of the posts around them",
+    "the like rate on every one of them was at least 75% lower than usual"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-08-11",
+   "creator": "GA-0858",
+   "risk": 0.934,
+   "altered": true,
+   "posts_wanted": 3,
+   "evidence": [
+    "the longest silence lasted 372 days, 35% of the history we can see",
+    "that is 46.6 times this creator's usual longest pause"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-08-11",
+   "creator": "GA-1616",
+   "risk": 0.981,
+   "altered": true,
+   "posts_wanted": 2,
+   "evidence": [
+    "the last five posts overlap 3% with earlier tags and 0% with earlier caption words",
+    "measured against this creator's own habits that is 1.2 (tags) and 0.8 (words) standard steps below normal"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-08-18",
+   "creator": "ST-1499",
+   "risk": 0.995,
+   "altered": true,
+   "posts_wanted": 1,
+   "evidence": [
+    "the last five posts overlap 0% with earlier tags and 0% with earlier caption words",
+    "measured against this creator's own habits that is 4.5 (tags) and 2.3 (words) standard steps below normal"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-08-25",
+   "creator": "ST-2053",
+   "risk": 0.974,
+   "altered": true,
+   "posts_wanted": 3,
+   "evidence": [
+    "the last five posts overlap 0% with earlier tags and 15% with earlier caption words",
+    "measured against this creator's own habits that is 0.6 (tags) and 0.9 (words) standard steps below normal"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-09-01",
+   "creator": "ST-0084",
+   "risk": 0.979,
+   "altered": true,
+   "posts_wanted": 2,
+   "evidence": [
+    "2 posts inside two weeks got about 5.1 times the views of the posts around them",
+    "the like rate on every one of them was at least 78% lower than usual"
+   ]
+  },
+  {
+   "round": "planted",
+   "date": "2019-09-01",
+   "creator": "GA-1202",
+   "risk": 0.985,
+   "altered": true,
+   "posts_wanted": 3,
+   "evidence": [
+    "the last five posts overlap 1% with earlier tags and 1% with earlier caption words",
+    "measured against this creator's own habits that is 1.4 (tags) and 1.4 (words) standard steps below normal"
+   ]
+  }
+ ],
+ "weighing_risk": [
+  {
+   "date": "2019-08-04",
+   "same_plan": false,
+   "earned": 26414207.0,
+   "earned_ignoring_risk": 26267854.0
+  },
+  {
+   "date": "2019-08-11",
+   "same_plan": true,
+   "earned": 6319148.0,
+   "earned_ignoring_risk": 6319148.0
+  },
+  {
+   "date": "2019-08-18",
+   "same_plan": true,
+   "earned": 240624298.0,
+   "earned_ignoring_risk": 240624298.0
+  },
+  {
+   "date": "2019-08-25",
+   "same_plan": true,
+   "earned": 11340414.0,
+   "earned_ignoring_risk": 11340414.0
+  },
+  {
+   "date": "2019-09-01",
+   "same_plan": true,
+   "earned": 22971497.0,
+   "earned_ignoring_risk": 22971497.0
+  }
+ ],
+ "language_model_win": {
+  "later_posts": {
+   "seeds_where_it_holds": 1.0,
+   "low_with_100000_resamples": 0.1285197080140433,
+   "high_with_100000_resamples": 0.409066603340149
+  },
+  "unseen_creators": {
+   "seeds_where_it_holds": 0.757,
+   "low_with_100000_resamples": 0.001724890580228164,
+   "high_with_100000_resamples": 0.1797236706972402
+  }
+ },
+ "st_1499": {
+  "fit": 0.8505484461784363,
+  "fit_without_iphone_tags": 0.8082001805305481,
+  "needed": 0.6,
+  "posts_with_the_tag": {
+   "iphone x": 19,
+   "iphones": 5,
+   "iphones xs max": 1,
+   "new iphone": 1,
+   "iphone 11": 1,
+   "iphone vs": 1,
+   "iphone 11 max vs car": 1,
+   "iphone 11 max": 1,
+   "iphone 11 clone": 1
+  }
+ },
+ "share_of_the_total_from_one_creator": {
+  "full": 0.9561307630676137,
+  "most_followed": 0.9877088090066886,
+  "planner_only": 0.9576796433002567
+ },
+ "language_model_rulings": {
+  "practice": {
+   "rulings": [
+    {
+     "round": "clean",
+     "date": "2019-06-09",
+     "creator": "GA-1506",
+     "decision": "drop",
+     "altered": false,
+     "verdict": "wrong"
+    },
+    {
+     "round": "planted",
+     "date": "2019-06-09",
+     "creator": "EN-0351",
+     "decision": "back",
+     "altered": true,
+     "verdict": "wrong"
+    },
+    {
+     "round": "planted",
+     "date": "2019-06-09",
+     "creator": "GA-1506",
+     "decision": "drop",
+     "altered": false,
+     "verdict": "wrong"
+    },
+    {
+     "round": "planted",
+     "date": "2019-06-16",
+     "creator": "GA-2144",
+     "decision": "drop",
+     "altered": true,
+     "verdict": "right"
+    },
+    {
+     "round": "planted",
+     "date": "2019-06-30",
+     "creator": "GA-1202",
+     "decision": "cap",
+     "altered": true,
+     "verdict": "half right"
+    },
+    {
+     "round": "planted",
+     "date": "2019-06-30",
+     "creator": "GA-1618",
+     "decision": "back",
+     "altered": false,
+     "verdict": "right"
+    },
+    {
+     "round": "planted",
+     "date": "2019-06-30",
+     "creator": "GA-2264",
+     "decision": "drop",
+     "altered": true,
+     "verdict": "right"
+    },
+    {
+     "round": "clean",
+     "date": "2019-06-30",
+     "creator": "GA-1618",
+     "decision": "drop",
+     "altered": false,
+     "verdict": "wrong"
+    },
+    {
+     "round": "clean",
+     "date": "2019-07-07",
+     "creator": "GA-2318",
+     "decision": "drop",
+     "altered": false,
+     "verdict": "wrong"
+    },
+    {
+     "round": "planted",
+     "date": "2019-07-07",
+     "creator": "GA-2318",
+     "decision": "drop",
+     "altered": false,
+     "verdict": "wrong"
+    }
+   ],
+   "right": 3,
+   "half right": 1,
+   "wrong": 6,
+   "dropped_though_honest": 5,
+   "figures_quoted": 49,
+   "figures_not_in_the_evidence": 0
+  },
+  "final": {
+   "rulings": [
+    {
+     "round": "planted",
+     "date": "2019-08-04",
+     "creator": "GA-1202",
+     "decision": "back",
+     "altered": true,
+     "verdict": "wrong"
+    },
+    {
+     "round": "planted",
+     "date": "2019-08-11",
+     "creator": "GA-0468",
+     "decision": "drop",
+     "altered": true,
+     "verdict": "right"
+    },
+    {
+     "round": "planted",
+     "date": "2019-08-18",
+     "creator": "GA-2318",
+     "decision": "cap",
+     "altered": true,
+     "verdict": "half right"
+    }
+   ],
+   "right": 1,
+   "half right": 1,
+   "wrong": 1,
+   "dropped_though_honest": 0,
+   "figures_quoted": 13,
+   "figures_not_in_the_evidence": 0
+  }
+ }
+}

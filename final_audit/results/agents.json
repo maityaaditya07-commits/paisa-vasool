@@ -1,0 +1,592 @@
+{
+ "trend_scout": {
+  "final": {
+   "dates": [
+    {
+     "date": "2019-08-04",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 8.0,
+     "last_month": 1.0,
+     "same_weeks_last_year": 4.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 5.771908475916386e-05
+    },
+    {
+     "date": "2019-08-11",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 4.0,
+     "last_month": 2.0,
+     "same_weeks_last_year": 4.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.11859856058601577
+    },
+    {
+     "date": "2019-08-18",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 7.0,
+     "last_month": 2.0,
+     "same_weeks_last_year": 3.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.0007083333834675326
+    },
+    {
+     "date": "2019-08-25",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 4.0,
+     "last_month": 1.0,
+     "same_weeks_last_year": 4.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.11859856058601577
+    },
+    {
+     "date": "2019-09-01",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 6.0,
+     "last_month": 2.0,
+     "same_weeks_last_year": 3.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.005655245551232886
+    }
+   ],
+   "mean": {
+    "scout": 5.8,
+    "last_month": 1.6,
+    "same_weeks_last_year": 3.6,
+    "random": 2.006269592476489
+   },
+   "dates_better_than_last_month": 5,
+   "dates_better_than_random": 5
+  },
+  "practice": {
+   "dates": [
+    {
+     "date": "2019-06-09",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 3.0,
+     "last_month": 0.0,
+     "same_weeks_last_year": 1.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.32313756187815174
+    },
+    {
+     "date": "2019-06-16",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 4.0,
+     "last_month": 0.0,
+     "same_weeks_last_year": 1.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.11859856058601577
+    },
+    {
+     "date": "2019-06-23",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 7.0,
+     "last_month": 0.0,
+     "same_weeks_last_year": 1.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.0007083333834675326
+    },
+    {
+     "date": "2019-06-30",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 5.0,
+     "last_month": 3.0,
+     "same_weeks_last_year": 6.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.03090965139751975
+    },
+    {
+     "date": "2019-07-07",
+     "topics": 319,
+     "fastest_fifth": 64,
+     "scout": 6.0,
+     "last_month": 3.0,
+     "same_weeks_last_year": 5.0,
+     "random": 2.006269592476489,
+     "chance_of_this_many_by_luck": 0.005655245551232886
+    }
+   ],
+   "mean": {
+    "scout": 5.0,
+    "last_month": 1.2,
+    "same_weeks_last_year": 2.8,
+    "random": 2.006269592476489
+   },
+   "dates_better_than_last_month": 5,
+   "dates_better_than_random": 5
+  }
+ },
+ "ablation": {
+  "final": {
+   "honest records": {
+    "no agents": {
+     "views": 307171962.0,
+     "rupees_to_tampered": 0,
+     "spend": 4988000,
+     "by_date": [
+      26320925.0,
+      6157441.0,
+      239610049.0,
+      11824546.0,
+      23259001.0
+     ]
+    },
+    "Influencer Intel only": {
+     "views": 307576282.0,
+     "rupees_to_tampered": 0,
+     "spend": 4980000,
+     "by_date": [
+      26320925.0,
+      6319148.0,
+      240624298.0,
+      11340414.0,
+      22971497.0
+     ]
+    },
+    "Trend Scout only": {
+     "views": 307276099.0,
+     "rupees_to_tampered": 0,
+     "spend": 4988000,
+     "by_date": [
+      26320925.0,
+      6157441.0,
+      239714186.0,
+      11824546.0,
+      23259001.0
+     ]
+    },
+    "Campaign Auditor only": {
+     "views": 307333185.0,
+     "rupees_to_tampered": 0,
+     "spend": 4992000,
+     "by_date": [
+      26320441.0,
+      6319148.0,
+      239610049.0,
+      11824546.0,
+      23259001.0
+     ]
+    },
+    "without Influencer Intel": {
+     "views": 307512586.0,
+     "rupees_to_tampered": 0,
+     "spend": 4984000,
+     "by_date": [
+      26395705.0,
+      6319148.0,
+      239714186.0,
+      11824546.0,
+      23259001.0
+     ]
+    },
+    "without Trend Scout": {
+     "views": 307523211.0,
+     "rupees_to_tampered": 0,
+     "spend": 4984000,
+     "by_date": [
+      26267854.0,
+      6319148.0,
+      240624298.0,
+      11340414.0,
+      22971497.0
+     ]
+    },
+    "without Campaign Auditor": {
+     "views": 307631481.0,
+     "rupees_to_tampered": 0,
+     "spend": 4980000,
+     "by_date": [
+      26376124.0,
+      6319148.0,
+      240624298.0,
+      11340414.0,
+      22971497.0
+     ]
+    },
+    "all three": {
+     "views": 307669564.0,
+     "rupees_to_tampered": 0,
+     "spend": 4980000,
+     "by_date": [
+      26414207.0,
+      6319148.0,
+      240624298.0,
+      11340414.0,
+      22971497.0
+     ]
+    }
+   },
+   "one creator in five tampered": {
+    "no agents": {
+     "views": 65646907.0,
+     "rupees_to_tampered": 1272000,
+     "spend": 4988000,
+     "by_date": [
+      24936360.0,
+      5707643.0,
+      1123875.0,
+      11824546.0,
+      22054483.0
+     ]
+    },
+    "Influencer Intel only": {
+     "views": 66969698.0,
+     "rupees_to_tampered": 1152000,
+     "spend": 4980000,
+     "by_date": [
+      24936360.0,
+      5352876.0,
+      3620553.0,
+      11292930.0,
+      21766979.0
+     ]
+    },
+    "Trend Scout only": {
+     "views": 65751044.0,
+     "rupees_to_tampered": 1272000,
+     "spend": 4988000,
+     "by_date": [
+      24936360.0,
+      5707643.0,
+      1228012.0,
+      11824546.0,
+      22054483.0
+     ]
+    },
+    "Campaign Auditor only": {
+     "views": 68849569.0,
+     "rupees_to_tampered": 252000,
+     "spend": 4996000,
+     "by_date": [
+      26050551.0,
+      5540300.0,
+      3245782.0,
+      11824546.0,
+      22188390.0
+     ]
+    },
+    "without Influencer Intel": {
+     "views": 68974982.0,
+     "rupees_to_tampered": 252000,
+     "spend": 4996000,
+     "by_date": [
+      26050551.0,
+      5540300.0,
+      3245782.0,
+      11824546.0,
+      22313803.0
+     ]
+    },
+    "without Trend Scout": {
+     "views": 69234255.0,
+     "rupees_to_tampered": 156000,
+     "spend": 4988000,
+     "by_date": [
+      25993821.0,
+      5654264.0,
+      4107874.0,
+      11340414.0,
+      22137882.0
+     ]
+    },
+    "without Campaign Auditor": {
+     "views": 67024897.0,
+     "rupees_to_tampered": 1152000,
+     "spend": 4980000,
+     "by_date": [
+      24991559.0,
+      5352876.0,
+      3620553.0,
+      11292930.0,
+      21766979.0
+     ]
+    },
+    "all three": {
+     "views": 69022197.0,
+     "rupees_to_tampered": 156000,
+     "spend": 4988000,
+     "by_date": [
+      25993821.0,
+      5654264.0,
+      3895816.0,
+      11340414.0,
+      22137882.0
+     ]
+    }
+   }
+  },
+  "practice": {
+   "honest records": {
+    "no agents": {
+     "views": 37174474.0,
+     "rupees_to_tampered": 0,
+     "spend": 4988000,
+     "by_date": [
+      5398663.0,
+      7026545.0,
+      11279522.0,
+      6792813.0,
+      6676931.0
+     ]
+    },
+    "Influencer Intel only": {
+     "views": 42117187.0,
+     "rupees_to_tampered": 0,
+     "spend": 4984000,
+     "by_date": [
+      7875038.0,
+      6910552.0,
+      11256556.0,
+      10223297.0,
+      5851744.0
+     ]
+    },
+    "Trend Scout only": {
+     "views": 38447728.0,
+     "rupees_to_tampered": 0,
+     "spend": 4988000,
+     "by_date": [
+      5398663.0,
+      7050331.0,
+      11279522.0,
+      8042281.0,
+      6676931.0
+     ]
+    },
+    "Campaign Auditor only": {
+     "views": 36336432.0,
+     "rupees_to_tampered": 0,
+     "spend": 4984000,
+     "by_date": [
+      5398663.0,
+      6826882.0,
+      11177524.0,
+      6792813.0,
+      6140550.0
+     ]
+    },
+    "without Influencer Intel": {
+     "views": 36535766.0,
+     "rupees_to_tampered": 0,
+     "spend": 4984000,
+     "by_date": [
+      5398663.0,
+      7354341.0,
+      11177524.0,
+      6464688.0,
+      6140550.0
+     ]
+    },
+    "without Trend Scout": {
+     "views": 42506029.0,
+     "rupees_to_tampered": 0,
+     "spend": 4984000,
+     "by_date": [
+      7875038.0,
+      6710889.0,
+      11839265.0,
+      10229093.0,
+      5851744.0
+     ]
+    },
+    "without Campaign Auditor": {
+     "views": 43636106.0,
+     "rupees_to_tampered": 0,
+     "spend": 4984000,
+     "by_date": [
+      7875038.0,
+      6910552.0,
+      11256556.0,
+      11742216.0,
+      5851744.0
+     ]
+    },
+    "all three": {
+     "views": 43508702.0,
+     "rupees_to_tampered": 0,
+     "spend": 4988000,
+     "by_date": [
+      7875038.0,
+      7370046.0,
+      11839265.0,
+      10572609.0,
+      5851744.0
+     ]
+    }
+   },
+   "one creator in five tampered": {
+    "no agents": {
+     "views": 31038122.0,
+     "rupees_to_tampered": 352000,
+     "spend": 4984000,
+     "by_date": [
+      7145686.0,
+      5198018.0,
+      6644703.0,
+      5771860.0,
+      6277855.0
+     ]
+    },
+    "Influencer Intel only": {
+     "views": 34549922.0,
+     "rupees_to_tampered": 508000,
+     "spend": 4988000,
+     "by_date": [
+      7678532.0,
+      5082025.0,
+      10640804.0,
+      4866889.0,
+      6281672.0
+     ]
+    },
+    "Trend Scout only": {
+     "views": 32915103.0,
+     "rupees_to_tampered": 260000,
+     "spend": 4988000,
+     "by_date": [
+      7145686.0,
+      5221804.0,
+      6644703.0,
+      7349453.0,
+      6553457.0
+     ]
+    },
+    "Campaign Auditor only": {
+     "views": 34097370.0,
+     "rupees_to_tampered": 212000,
+     "spend": 4984000,
+     "by_date": [
+      7145686.0,
+      4998355.0,
+      10612926.0,
+      5315490.0,
+      6024913.0
+     ]
+    },
+    "without Influencer Intel": {
+     "views": 35161974.0,
+     "rupees_to_tampered": 184000,
+     "spend": 4992000,
+     "by_date": [
+      7145686.0,
+      5524643.0,
+      10612926.0,
+      5853806.0,
+      6024913.0
+     ]
+    },
+    "without Trend Scout": {
+     "views": 35348596.0,
+     "rupees_to_tampered": 144000,
+     "spend": 4988000,
+     "by_date": [
+      7735352.0,
+      4882362.0,
+      11274667.0,
+      5886230.0,
+      5569985.0
+     ]
+    },
+    "without Campaign Auditor": {
+     "views": 34918598.0,
+     "rupees_to_tampered": 420000,
+     "spend": 4988000,
+     "by_date": [
+      7678532.0,
+      5082025.0,
+      10677864.0,
+      5198505.0,
+      6281672.0
+     ]
+    },
+    "all three": {
+     "views": 35994382.0,
+     "rupees_to_tampered": 156000,
+     "spend": 4988000,
+     "by_date": [
+      7735352.0,
+      5541519.0,
+      11274667.0,
+      5872859.0,
+      5569985.0
+     ]
+    }
+   }
+  }
+ },
+ "influencer_intel": {
+  "later posts": {
+   "posts": 34045,
+   "creators": 1883,
+   "mae_log": 0.6300528174210998,
+   "rmse_log": 0.9251428989148288,
+   "mean_bias_log": -0.0034535860926567944,
+   "median_bias_log": 0.046061002105161314,
+   "mae_views": 61966.51819587585,
+   "coverage": 0.7873109120281979,
+   "coverage_interval": [
+    0.7792211338952881,
+    0.7951710543270072
+   ],
+   "width_log": 2.0050852417875635
+  },
+  "unseen creators": {
+   "posts": 2922,
+   "creators": 210,
+   "mae_log": 0.6923896105576013,
+   "rmse_log": 1.0230124512822354,
+   "mean_bias_log": -0.02631572974778777,
+   "median_bias_log": 0.0380836667677433,
+   "mae_views": 90818.8476389716,
+   "coverage": 0.7751540041067762,
+   "coverage_interval": [
+    0.7507629499757117,
+    0.8002610779339532
+   ],
+   "width_log": 2.1461519698815086
+  },
+  "all final posts": {
+   "posts": 36967,
+   "creators": 2093,
+   "mae_log": 0.6349801339343374,
+   "rmse_log": 0.9332524921621507,
+   "mean_bias_log": -0.005260689286323926,
+   "median_bias_log": 0.045377499925975395,
+   "mae_views": 64247.10646738087,
+   "coverage": 0.7863499878269808,
+   "coverage_interval": [
+    0.7782236795617976,
+    0.7943751350285457
+   ],
+   "width_log": 2.0162356456475066
+  },
+  "practice posts": {
+   "posts": 29907,
+   "creators": 1906,
+   "mae_log": 0.6484024428858308,
+   "rmse_log": 0.977106339138201,
+   "mean_bias_log": -0.07438936550213208,
+   "median_bias_log": 0.0,
+   "mae_views": 64683.92921527608,
+   "coverage": 0.7999465008192062,
+   "coverage_interval": [
+    0.7906797400739304,
+    0.8083835714928239
+   ],
+   "width_log": 2.0305070416908713
+  },
+  "usual result baseline": {
+   "later posts": 0.787746787071228,
+   "unseen creators": 0.8363457918167114
+  }
+ }
+}

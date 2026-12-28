@@ -1,0 +1,20 @@
+{
+  "name": "paisa-vasool-tools",
+  "private": true,
+  "type": "module",
+  "description": "Builds the deck, the prototype, the exports and the demo video without a browser",
+  "scripts": {
+    "deck": "node build.mjs deck",
+    "app": "node build.mjs app",
+    "site": "node site.mjs",
+    "check": "node check_planner.mjs && node check_app.mjs && node check_page.mjs",
+    "pdf": "node pdf.mjs && ../.venv/bin/python -W ignore shrink_pdf.py ../submission/Paisa-vasool-deck.pdf",
+    "pptx": "node pptx.mjs",
+    "report": "node example.mjs > /dev/null && ../.venv/bin/python report.py",
+    "talk": "test ! -f ../team-only/script.mjs || node ../team-only/script.mjs",
+    "video": "node video.mjs",
+    "all": "npm run check && npm run deck && npm run app && npm run pdf && npm run pptx && npm run report && npm run talk"
+  },
+  "dependencies": { "@napi-rs/canvas": "^0.1.65" },
+  "devDependencies": { "esbuild": "^0.24.2", "jszip": "^3.10.1", "pptxgenjs": "^4.0.1", "three": "^0.170.0" }
+}

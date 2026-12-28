@@ -1,0 +1,34 @@
+{
+ "parts": {
+  "Error on later posts": {
+   "points": 12,
+   "of": 12,
+   "beat_usual": true,
+   "beat_language_model": true
+  },
+  "Error on unseen creators": {
+   "points": 6,
+   "of": 6,
+   "beat_usual": true,
+   "beat_language_model": true
+  },
+  "Ranges": {
+   "points": 4,
+   "of": 4
+  },
+  "Trend Scout": {
+   "points": 4,
+   "of": 4
+  },
+  "Campaign Auditor": {
+   "points": 4,
+   "of": 4
+  },
+  "Spending plan result": {
+   "points": 10,
+   "of": 10
+  }
+ },
+ "total": 40,
+ "of": 40
+}

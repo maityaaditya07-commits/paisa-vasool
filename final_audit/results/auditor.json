@@ -1,0 +1,1421 @@
+{
+ "note": "every tampered record is one we altered ourselves; untouched means we did not alter it, not that it is proven honest",
+ "assumes": "accuracy, precision and F1 are stated for a world where one record in five is tampered, the brief's own share; precision falls if tampering is rarer",
+ "thresholds_on_practice_weeks": {
+  "same, refit": [
+   {
+    "threshold": 0.05,
+    "accuracy": 0.7271581600504096,
+    "precision": 0.4207350521119035,
+    "recall": 0.966603654694392,
+    "f1": 0.5862793808522836,
+    "false_positive_rate": 0.332703213610586,
+    "false_negative_rate": 0.03339634530560798,
+    "untouched_records": 529,
+    "untouched_flagged": 176
+   },
+   {
+    "threshold": 0.1,
+    "accuracy": 0.8472589792060492,
+    "precision": 0.5732708089097304,
+    "recall": 0.9243856332703214,
+    "f1": 0.7076700434153401,
+    "false_positive_rate": 0.1720226843100189,
+    "false_negative_rate": 0.07561436672967858,
+    "untouched_records": 529,
+    "untouched_flagged": 91
+   },
+   {
+    "threshold": 0.15,
+    "accuracy": 0.8831758034026467,
+    "precision": 0.6486486486486488,
+    "recall": 0.9073724007561438,
+    "f1": 0.7565011820330971,
+    "false_positive_rate": 0.12287334593572778,
+    "false_negative_rate": 0.09262759924385622,
+    "untouched_records": 529,
+    "untouched_flagged": 65
+   },
+   {
+    "threshold": 0.2,
+    "accuracy": 0.8943919344675489,
+    "precision": 0.6789297658862876,
+    "recall": 0.8954001260239446,
+    "f1": 0.7722826086956521,
+    "false_positive_rate": 0.10586011342155009,
+    "false_negative_rate": 0.10459987397605541,
+    "untouched_records": 529,
+    "untouched_flagged": 56
+   },
+   {
+    "threshold": 0.25,
+    "accuracy": 0.9053560176433524,
+    "precision": 0.710261569416499,
+    "recall": 0.8897290485192185,
+    "f1": 0.7899300699300699,
+    "false_positive_rate": 0.09073724007561437,
+    "false_negative_rate": 0.11027095148078148,
+    "untouched_records": 529,
+    "untouched_flagged": 48
+   },
+   {
+    "threshold": 0.3,
+    "accuracy": 0.9172015496632573,
+    "precision": 0.7491953748956968,
+    "recall": 0.8809037785620332,
+    "f1": 0.8097287029772473,
+    "false_positive_rate": 0.07372400756143667,
+    "false_negative_rate": 0.11909622143796683,
+    "untouched_records": 529,
+    "untouched_flagged": 39
+   },
+   {
+    "threshold": 0.35,
+    "accuracy": 0.923249980233887,
+    "precision": 0.7725738047853096,
+    "recall": 0.8733387480503425,
+    "f1": 0.8198717948717948,
+    "false_positive_rate": 0.06427221172022685,
+    "false_negative_rate": 0.1266612519496575,
+    "untouched_records": 529,
+    "untouched_flagged": 34
+   },
+   {
+    "threshold": 0.4,
+    "accuracy": 0.9277868422376678,
+    "precision": 0.7923861774979771,
+    "recall": 0.8657773113773746,
+    "f1": 0.8274575805454419,
+    "false_positive_rate": 0.05671077504725898,
+    "false_negative_rate": 0.13422268862262543,
+    "untouched_records": 529,
+    "untouched_flagged": 30
+   },
+   {
+    "threshold": 0.45,
+    "accuracy": 0.9328242061809234,
+    "precision": 0.8186171453924962,
+    "recall": 0.8531569477288136,
+    "f1": 0.8355302405931677,
+    "false_positive_rate": 0.04725897920604915,
+    "false_negative_rate": 0.14684305227118644,
+    "untouched_records": 529,
+    "untouched_flagged": 25
+   },
+   {
+    "threshold": 0.5,
+    "accuracy": 0.9316863968412554,
+    "precision": 0.8223243921605423,
+    "recall": 0.8399064643575055,
+    "f1": 0.8310224419985635,
+    "false_positive_rate": 0.045368620037807186,
+    "false_negative_rate": 0.1600935356424945,
+    "untouched_records": 529,
+    "untouched_flagged": 24
+   },
+   {
+    "threshold": 0.55,
+    "accuracy": 0.9321833049420075,
+    "precision": 0.8325802111314193,
+    "recall": 0.8272681315153302,
+    "f1": 0.8299156710920216,
+    "false_positive_rate": 0.04158790170132325,
+    "false_negative_rate": 0.17273186848466981,
+    "untouched_records": 529,
+    "untouched_flagged": 22
+   },
+   {
+    "threshold": 0.6,
+    "accuracy": 0.9336891233668998,
+    "precision": 0.8442391048190377,
+    "recall": 0.8196743502938562,
+    "f1": 0.8317753998668882,
+    "false_positive_rate": 0.03780718336483932,
+    "false_negative_rate": 0.18032564970614384,
+    "untouched_records": 529,
+    "untouched_flagged": 20
+   },
+   {
+    "threshold": 0.65,
+    "accuracy": 0.9382144850867673,
+    "precision": 0.8764357428015468,
+    "recall": 0.8044939755283541,
+    "f1": 0.8389253486720513,
+    "false_positive_rate": 0.02835538752362949,
+    "false_negative_rate": 0.1955060244716459,
+    "untouched_records": 529,
+    "untouched_flagged": 15
+   },
+   {
+    "threshold": 0.7,
+    "accuracy": 0.9364443997211181,
+    "precision": 0.8815805871924034,
+    "recall": 0.7880821120271406,
+    "f1": 0.8322134661108127,
+    "false_positive_rate": 0.026465028355387523,
+    "false_negative_rate": 0.21191788797285938,
+    "untouched_records": 529,
+    "untouched_flagged": 14
+   },
+   {
+    "threshold": 0.75,
+    "accuracy": 0.9369362764476582,
+    "precision": 0.9022648892892836,
+    "recall": 0.7678571856409372,
+    "f1": 0.8296526211968636,
+    "false_positive_rate": 0.020793950850661626,
+    "false_negative_rate": 0.2321428143590628,
+    "untouched_records": 529,
+    "untouched_flagged": 11
+   },
+   {
+    "threshold": 0.8,
+    "accuracy": 0.9304874922432982,
+    "precision": 0.8984160797314973,
+    "recall": 0.735613264619137,
+    "f1": 0.8089044271848753,
+    "false_positive_rate": 0.020793950850661626,
+    "false_negative_rate": 0.264386735380863,
+    "untouched_records": 529,
+    "untouched_flagged": 11
+   },
+   {
+    "threshold": 0.85,
+    "accuracy": 0.9255495578380424,
+    "precision": 0.9109084179688726,
+    "recall": 0.6958007192469231,
+    "f1": 0.788955160221625,
+    "false_positive_rate": 0.017013232514177693,
+    "false_negative_rate": 0.3041992807530769,
+    "untouched_records": 529,
+    "untouched_flagged": 9
+   },
+   {
+    "threshold": 0.9,
+    "accuracy": 0.9189718746181548,
+    "precision": 0.9244632727794931,
+    "recall": 0.6477894298015482,
+    "f1": 0.7617828042059709,
+    "false_positive_rate": 0.013232514177693762,
+    "false_negative_rate": 0.3522105701984518,
+    "untouched_records": 529,
+    "untouched_flagged": 7
+   },
+   {
+    "threshold": 0.95,
+    "accuracy": 0.8917610049331426,
+    "precision": 0.9550069499720814,
+    "recall": 0.4814893346846167,
+    "f1": 0.6402044556225694,
+    "false_positive_rate": 0.005671077504725898,
+    "false_negative_rate": 0.5185106653153833,
+    "untouched_records": 529,
+    "untouched_flagged": 3
+   }
+  ],
+  "wider": [
+   {
+    "threshold": 0.05,
+    "accuracy": 0.2,
+    "precision": 0.2,
+    "recall": 1.0,
+    "f1": 0.33333333333333337,
+    "false_positive_rate": 1.0,
+    "false_negative_rate": 0.0,
+    "untouched_records": 529,
+    "untouched_flagged": 529
+   },
+   {
+    "threshold": 0.1,
+    "accuracy": 0.5863894139886578,
+    "precision": 0.32464307883302296,
+    "recall": 0.9886578449905482,
+    "f1": 0.488785046728972,
+    "false_positive_rate": 0.5141776937618148,
+    "false_negative_rate": 0.011342155009451793,
+    "untouched_records": 529,
+    "untouched_flagged": 272
+   },
+   {
+    "threshold": 0.15,
+    "accuracy": 0.7198487712665407,
+    "precision": 0.41423948220064727,
+    "recall": 0.9678638941398866,
+    "f1": 0.5801699716713881,
+    "false_positive_rate": 0.34215500945179583,
+    "false_negative_rate": 0.032136105860113395,
+    "untouched_records": 529,
+    "untouched_flagged": 181
+   },
+   {
+    "threshold": 0.2,
+    "accuracy": 0.7978575929426591,
+    "precision": 0.49717326238776194,
+    "recall": 0.9420289855072465,
+    "f1": 0.6508489333913801,
+    "false_positive_rate": 0.2381852551984877,
+    "false_negative_rate": 0.05797101449275355,
+    "untouched_records": 529,
+    "untouched_flagged": 126
+   },
+   {
+    "threshold": 0.25,
+    "accuracy": 0.8419595046252705,
+    "precision": 0.5649035735489336,
+    "recall": 0.9130111337123635,
+    "f1": 0.6979607816202478,
+    "false_positive_rate": 0.17580340264650285,
+    "false_negative_rate": 0.08698886628763647,
+    "untouched_records": 529,
+    "untouched_flagged": 93
+   },
+   {
+    "threshold": 0.3,
+    "accuracy": 0.8726964092759374,
+    "precision": 0.6305763293635254,
+    "recall": 0.8776597401415014,
+    "f1": 0.7338790903604351,
+    "false_positive_rate": 0.1285444234404537,
+    "false_negative_rate": 0.12234025985849861,
+    "untouched_records": 529,
+    "untouched_flagged": 68
+   },
+   {
+    "threshold": 0.35,
+    "accuracy": 0.8918240169054175,
+    "precision": 0.6937186112526385,
+    "recall": 0.8220690448295441,
+    "f1": 0.7524597444036908,
+    "false_positive_rate": 0.09073724007561437,
+    "false_negative_rate": 0.17793095517045587,
+    "untouched_records": 529,
+    "untouched_flagged": 48
+   },
+   {
+    "threshold": 0.4,
+    "accuracy": 0.90074512256188,
+    "precision": 0.7438106713083491,
+    "recall": 0.7683758963632749,
+    "f1": 0.7558937547912813,
+    "false_positive_rate": 0.0661625708884688,
+    "false_negative_rate": 0.23162410363672514,
+    "untouched_records": 529,
+    "untouched_flagged": 35
+   },
+   {
+    "threshold": 0.45,
+    "accuracy": 0.9081438781353249,
+    "precision": 0.8095405294198328,
+    "recall": 0.707070997481917,
+    "f1": 0.7548440974970938,
+    "false_positive_rate": 0.04158790170132325,
+    "false_negative_rate": 0.29292900251808296,
+    "untouched_records": 529,
+    "untouched_flagged": 22
+   },
+   {
+    "threshold": 0.5,
+    "accuracy": 0.9061066507579406,
+    "precision": 0.8367942909029518,
+    "recall": 0.6590776772301566,
+    "f1": 0.7373791999807001,
+    "false_positive_rate": 0.03213610586011342,
+    "false_negative_rate": 0.34092232276984336,
+    "untouched_records": 529,
+    "untouched_flagged": 17
+   },
+   {
+    "threshold": 0.55,
+    "accuracy": 0.9026788473840449,
+    "precision": 0.8776369077201257,
+    "recall": 0.5965700403228705,
+    "f1": 0.7103098871192737,
+    "false_positive_rate": 0.020793950850661626,
+    "false_negative_rate": 0.40342995967712947,
+    "untouched_records": 529,
+    "untouched_flagged": 11
+   },
+   {
+    "threshold": 0.6,
+    "accuracy": 0.897228910755401,
+    "precision": 0.9326985616343416,
+    "recall": 0.523951737141844,
+    "f1": 0.6709764615551006,
+    "false_positive_rate": 0.00945179584120983,
+    "false_negative_rate": 0.47604826285815605,
+    "untouched_records": 529,
+    "untouched_flagged": 5
+   },
+   {
+    "threshold": 0.65,
+    "accuracy": 0.8832100646651382,
+    "precision": 0.9365307605097046,
+    "recall": 0.44629607001756194,
+    "f1": 0.6045153140493655,
+    "false_positive_rate": 0.007561436672967864,
+    "false_negative_rate": 0.553703929982438,
+    "untouched_records": 529,
+    "untouched_flagged": 4
+   },
+   {
+    "threshold": 0.7,
+    "accuracy": 0.8724469968685685,
+    "precision": 0.9799621592106766,
+    "recall": 0.36979642101581045,
+    "f1": 0.5369649128605298,
+    "false_positive_rate": 0.001890359168241966,
+    "false_negative_rate": 0.6302035789841895,
+    "untouched_records": 529,
+    "untouched_flagged": 1
+   },
+   {
+    "threshold": 0.75,
+    "accuracy": 0.8575100447792304,
+    "precision": 0.9750178104963191,
+    "recall": 0.2951116605691203,
+    "f1": 0.45308629032703035,
+    "false_positive_rate": 0.001890359168241966,
+    "false_negative_rate": 0.7048883394308797,
+    "untouched_records": 529,
+    "untouched_flagged": 1
+   },
+   {
+    "threshold": 0.8,
+    "accuracy": 0.8470098063879286,
+    "precision": 0.969775036631966,
+    "recall": 0.2426104686126105,
+    "f1": 0.3881233734126999,
+    "false_positive_rate": 0.001890359168241966,
+    "false_negative_rate": 0.7573895313873895,
+    "untouched_records": 529,
+    "untouched_flagged": 1
+   },
+   {
+    "threshold": 0.85,
+    "accuracy": 0.800505533313687,
+    "precision": 1.0,
+    "recall": 0.002527666568435075,
+    "f1": 0.005042587157892724,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.9974723334315649,
+    "untouched_records": 529,
+    "untouched_flagged": 0
+   },
+   {
+    "threshold": 0.9,
+    "accuracy": 0.8,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 1.0,
+    "untouched_records": 529,
+    "untouched_flagged": 0
+   },
+   {
+    "threshold": 0.95,
+    "accuracy": 0.8,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 1.0,
+    "untouched_records": 529,
+    "untouched_flagged": 0
+   }
+  ]
+ },
+ "thresholds": {
+  "same, refit": {
+   "doubt": 0.43,
+   "block": 0.92,
+   "best_f1": 0.65
+  },
+  "wider": {
+   "doubt": 0.43,
+   "block": 0.6,
+   "best_f1": 0.44
+  },
+  "locked": {
+   "doubt": 0.4,
+   "block": 0.8
+  }
+ },
+ "kinds": {
+  "the brief's three kinds": [
+   "views x5 for two weeks (the brief's burst)",
+   "a third of the history deleted (the brief's gap)",
+   "last five posts from someone else (the brief's swap)"
+  ],
+  "kinds only the wider version was trained on": [
+   "views x2 for two weeks",
+   "views x3 for two weeks",
+   "views and likes x5 for two weeks",
+   "views x3 for the whole last third",
+   "likes fall 85% for 20 posts",
+   "a fifth of the history deleted",
+   "a quarter of the posts in one week",
+   "20 posts with nearly the same count",
+   "ten counts copied from ten other posts"
+  ],
+  "kinds neither was trained on": [
+   "views x10 for two weeks",
+   "views x5 for one day or two",
+   "views x5 for four weeks",
+   "a tenth of the history deleted"
+  ]
+ },
+ "final": {
+  "locked": {
+   "doubt": {
+    "the brief's three kinds": {
+     "threshold": 0.4,
+     "accuracy": 0.9401377862254946,
+     "precision": 0.848825729755581,
+     "recall": 0.8525213918604572,
+     "f1": 0.8506695469538738,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.14747860813954283,
+     "untouched_records": 764,
+     "untouched_flagged": 29,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.5916230366492147,
+      "a third of the history deleted (the brief's gap)": 0.9790301441677588,
+      "last five posts from someone else (the brief's swap)": 0.9869109947643979
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.4,
+     "accuracy": 0.7868477165967915,
+     "precision": 0.3617897261158602,
+     "recall": 0.08607104371694224,
+     "f1": 0.13905937483421,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.9139289562830577,
+     "untouched_records": 764,
+     "untouched_flagged": 29,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.05759162303664921,
+      "views x3 for two weeks": 0.32591623036649214,
+      "views and likes x5 for two weeks": 0.03534031413612566,
+      "views x3 for the whole last third": 0.041884816753926704,
+      "likes fall 85% for 20 posts": 0.042105263157894736,
+      "a fifth of the history deleted": 0.051451187335092345,
+      "a quarter of the posts in one week": 0.13350785340314136,
+      "20 posts with nearly the same count": 0.05,
+      "ten counts copied from ten other posts": 0.03684210526315789
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.4,
+     "accuracy": 0.8295054626688592,
+     "precision": 0.6634860952409054,
+     "recall": 0.2993597740772799,
+     "f1": 0.4125708047444447,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.70064022592272,
+     "untouched_records": 764,
+     "untouched_flagged": 29,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.643979057591623,
+      "views x5 for one day or two": 0.11232876712328767,
+      "views x5 for four weeks": 0.39659685863874344,
+      "a tenth of the history deleted": 0.044534412955465584
+     }
+    },
+    "all kinds": {
+     "threshold": 0.4,
+     "accuracy": 0.8262540411701903,
+     "precision": 0.650907799354753,
+     "recall": 0.2831026665839357,
+     "f1": 0.39458601464902265,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.7168973334160643,
+     "untouched_records": 764,
+     "untouched_flagged": 29,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.5916230366492147,
+      "views x2 for two weeks": 0.05759162303664921,
+      "views x3 for two weeks": 0.32591623036649214,
+      "views x10 for two weeks": 0.643979057591623,
+      "views x5 for one day or two": 0.11232876712328767,
+      "views x5 for four weeks": 0.39659685863874344,
+      "views and likes x5 for two weeks": 0.03534031413612566,
+      "views x3 for the whole last third": 0.041884816753926704,
+      "likes fall 85% for 20 posts": 0.042105263157894736,
+      "a third of the history deleted (the brief's gap)": 0.9790301441677588,
+      "a fifth of the history deleted": 0.051451187335092345,
+      "a tenth of the history deleted": 0.044534412955465584,
+      "a quarter of the posts in one week": 0.13350785340314136,
+      "20 posts with nearly the same count": 0.05,
+      "ten counts copied from ten other posts": 0.03684210526315789,
+      "last five posts from someone else (the brief's swap)": 0.9869109947643979
+     }
+    }
+   },
+   "block": {
+    "the brief's three kinds": {
+     "threshold": 0.8,
+     "accuracy": 0.9326147818270399,
+     "precision": 0.9439175485059457,
+     "recall": 0.704958725889126,
+     "f1": 0.8071229147660148,
+     "false_positive_rate": 0.010471204188481676,
+     "false_negative_rate": 0.295041274110874,
+     "untouched_records": 764,
+     "untouched_flagged": 8,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.4096858638743455,
+      "a third of the history deleted (the brief's gap)": 0.765399737876802,
+      "last five posts from someone else (the brief's swap)": 0.9397905759162304
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.8,
+     "accuracy": 0.7972139639645099,
+     "precision": 0.40026997983826657,
+     "recall": 0.027954636576475747,
+     "f1": 0.05225949835641818,
+     "false_positive_rate": 0.010471204188481676,
+     "false_negative_rate": 0.9720453634235242,
+     "untouched_records": 764,
+     "untouched_flagged": 8,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.014397905759162303,
+      "views x3 for two weeks": 0.13089005235602094,
+      "views and likes x5 for two weeks": 0.009162303664921465,
+      "views x3 for the whole last third": 0.009162303664921465,
+      "likes fall 85% for 20 posts": 0.006578947368421052,
+      "a fifth of the history deleted": 0.018469656992084433,
+      "a quarter of the posts in one week": 0.04319371727748691,
+      "20 posts with nearly the same count": 0.009210526315789473,
+      "ten counts copied from ten other posts": 0.010526315789473684
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.8,
+     "accuracy": 0.8228927226650476,
+     "precision": 0.7887094247657007,
+     "recall": 0.1563484300791646,
+     "f1": 0.26096493398491594,
+     "false_positive_rate": 0.010471204188481676,
+     "false_negative_rate": 0.8436515699208353,
+     "untouched_records": 764,
+     "untouched_flagged": 8,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.3730366492146597,
+      "views x5 for one day or two": 0.043835616438356165,
+      "views x5 for four weeks": 0.1950261780104712,
+      "a tenth of the history deleted": 0.01349527665317139
+     }
+    },
+    "all kinds": {
+     "threshold": 0.8,
+     "accuracy": 0.8290213069888687,
+     "precision": 0.816997911852606,
+     "recall": 0.1869913516982699,
+     "f1": 0.30432903900120495,
+     "false_positive_rate": 0.010471204188481676,
+     "false_negative_rate": 0.8130086483017301,
+     "untouched_records": 764,
+     "untouched_flagged": 8,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.4096858638743455,
+      "views x2 for two weeks": 0.014397905759162303,
+      "views x3 for two weeks": 0.13089005235602094,
+      "views x10 for two weeks": 0.3730366492146597,
+      "views x5 for one day or two": 0.043835616438356165,
+      "views x5 for four weeks": 0.1950261780104712,
+      "views and likes x5 for two weeks": 0.009162303664921465,
+      "views x3 for the whole last third": 0.009162303664921465,
+      "likes fall 85% for 20 posts": 0.006578947368421052,
+      "a third of the history deleted (the brief's gap)": 0.765399737876802,
+      "a fifth of the history deleted": 0.018469656992084433,
+      "a tenth of the history deleted": 0.01349527665317139,
+      "a quarter of the posts in one week": 0.04319371727748691,
+      "20 posts with nearly the same count": 0.009210526315789473,
+      "ten counts copied from ten other posts": 0.010526315789473684,
+      "last five posts from someone else (the brief's swap)": 0.9397905759162304
+     }
+    }
+   }
+  },
+  "same, refit": {
+   "doubt": {
+    "the brief's three kinds": {
+     "threshold": 0.43,
+     "accuracy": 0.930190714068422,
+     "precision": 0.8042402845742477,
+     "recall": 0.8603776541117432,
+     "f1": 0.8313623844884921,
+     "false_positive_rate": 0.05235602094240838,
+     "false_negative_rate": 0.13962234588825684,
+     "untouched_records": 764,
+     "untouched_flagged": 40,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.6086387434554974,
+      "a third of the history deleted (the brief's gap)": 0.9855832241153342,
+      "last five posts from someone else (the brief's swap)": 0.9869109947643979
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.43,
+     "accuracy": 0.7786530880632814,
+     "precision": 0.32901328715384026,
+     "recall": 0.1026895240860397,
+     "f1": 0.15652535492541755,
+     "false_positive_rate": 0.05235602094240838,
+     "false_negative_rate": 0.8973104759139603,
+     "untouched_records": 764,
+     "untouched_flagged": 40,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.07722513089005235,
+      "views x3 for two weeks": 0.33638743455497383,
+      "views and likes x5 for two weeks": 0.05366492146596859,
+      "views x3 for the whole last third": 0.05235602094240838,
+      "likes fall 85% for 20 posts": 0.05526315789473684,
+      "a fifth of the history deleted": 0.06728232189973615,
+      "a quarter of the posts in one week": 0.1649214659685864,
+      "20 posts with nearly the same count": 0.06315789473684211,
+      "ten counts copied from ten other posts": 0.05394736842105263
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.43,
+     "accuracy": 0.8220833341802364,
+     "precision": 0.6043113606663717,
+     "recall": 0.31984075467081463,
+     "f1": 0.4182934788417549,
+     "false_positive_rate": 0.05235602094240838,
+     "false_negative_rate": 0.6801592453291854,
+     "untouched_records": 764,
+     "untouched_flagged": 40,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.6845549738219895,
+      "views x5 for one day or two": 0.1232876712328767,
+      "views x5 for four weeks": 0.4175392670157068,
+      "a tenth of the history deleted": 0.05398110661268556
+     }
+    },
+    "all kinds": {
+     "threshold": 0.43,
+     "accuracy": 0.817923954468484,
+     "precision": 0.5881272596687931,
+     "recall": 0.29904385611205286,
+     "f1": 0.396486856903976,
+     "false_positive_rate": 0.05235602094240838,
+     "false_negative_rate": 0.7009561438879471,
+     "untouched_records": 764,
+     "untouched_flagged": 40,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.6086387434554974,
+      "views x2 for two weeks": 0.07722513089005235,
+      "views x3 for two weeks": 0.33638743455497383,
+      "views x10 for two weeks": 0.6845549738219895,
+      "views x5 for one day or two": 0.1232876712328767,
+      "views x5 for four weeks": 0.4175392670157068,
+      "views and likes x5 for two weeks": 0.05366492146596859,
+      "views x3 for the whole last third": 0.05235602094240838,
+      "likes fall 85% for 20 posts": 0.05526315789473684,
+      "a third of the history deleted (the brief's gap)": 0.9855832241153342,
+      "a fifth of the history deleted": 0.06728232189973615,
+      "a tenth of the history deleted": 0.05398110661268556,
+      "a quarter of the posts in one week": 0.1649214659685864,
+      "20 posts with nearly the same count": 0.06315789473684211,
+      "ten counts copied from ten other posts": 0.05394736842105263,
+      "last five posts from someone else (the brief's swap)": 0.9869109947643979
+     }
+    }
+   },
+   "block": {
+    "the brief's three kinds": {
+     "threshold": 0.92,
+     "accuracy": 0.914015013758037,
+     "precision": 0.9738867799684565,
+     "recall": 0.5857818750729074,
+     "f1": 0.7315466938886563,
+     "false_positive_rate": 0.003926701570680628,
+     "false_negative_rate": 0.41421812492709265,
+     "untouched_records": 764,
+     "untouched_flagged": 3,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.2774869109947644,
+      "a third of the history deleted (the brief's gap)": 0.6120576671035387,
+      "last five posts from someone else (the brief's swap)": 0.8678010471204188
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.92,
+     "accuracy": 0.799798922229711,
+     "precision": 0.48346847121191583,
+     "recall": 0.01470141743127752,
+     "f1": 0.028535132179531294,
+     "false_positive_rate": 0.003926701570680628,
+     "false_negative_rate": 0.9852985825687225,
+     "untouched_records": 764,
+     "untouched_flagged": 3,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.006544502617801047,
+      "views x3 for two weeks": 0.05759162303664921,
+      "views and likes x5 for two weeks": 0.006544502617801047,
+      "views x3 for the whole last third": 0.005235602094240838,
+      "likes fall 85% for 20 posts": 0.002631578947368421,
+      "a fifth of the history deleted": 0.006596306068601583,
+      "a quarter of the posts in one week": 0.03795811518324607,
+      "20 posts with nearly the same count": 0.003947368421052632,
+      "ten counts copied from ten other posts": 0.005263157894736842
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.92,
+     "accuracy": 0.8074491352540704,
+     "precision": 0.7712355232765906,
+     "recall": 0.05295248255307443,
+     "f1": 0.09910077628345167,
+     "false_positive_rate": 0.003926701570680628,
+     "false_negative_rate": 0.9470475174469256,
+     "untouched_records": 764,
+     "untouched_flagged": 3,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.12041884816753927,
+      "views x5 for one day or two": 0.02054794520547945,
+      "views x5 for four weeks": 0.06544502617801047,
+      "a tenth of the history deleted": 0.005398110661268556
+     }
+    },
+    "all kinds": {
+     "threshold": 0.92,
+     "accuracy": 0.823126992647362,
+     "precision": 0.8931862740116272,
+     "recall": 0.13134176951953236,
+     "f1": 0.22900820817927586,
+     "false_positive_rate": 0.003926701570680628,
+     "false_negative_rate": 0.8686582304804676,
+     "untouched_records": 764,
+     "untouched_flagged": 3,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.2774869109947644,
+      "views x2 for two weeks": 0.006544502617801047,
+      "views x3 for two weeks": 0.05759162303664921,
+      "views x10 for two weeks": 0.12041884816753927,
+      "views x5 for one day or two": 0.02054794520547945,
+      "views x5 for four weeks": 0.06544502617801047,
+      "views and likes x5 for two weeks": 0.006544502617801047,
+      "views x3 for the whole last third": 0.005235602094240838,
+      "likes fall 85% for 20 posts": 0.002631578947368421,
+      "a third of the history deleted (the brief's gap)": 0.6120576671035387,
+      "a fifth of the history deleted": 0.006596306068601583,
+      "a tenth of the history deleted": 0.005398110661268556,
+      "a quarter of the posts in one week": 0.03795811518324607,
+      "20 posts with nearly the same count": 0.003947368421052632,
+      "ten counts copied from ten other posts": 0.005263157894736842,
+      "last five posts from someone else (the brief's swap)": 0.8678010471204188
+     }
+    }
+   },
+   "best_f1": {
+    "the brief's three kinds": {
+     "threshold": 0.65,
+     "accuracy": 0.9444979288607706,
+     "precision": 0.8965490617995195,
+     "recall": 0.8167304820001876,
+     "f1": 0.8547804706246359,
+     "false_positive_rate": 0.02356020942408377,
+     "false_negative_rate": 0.1832695179998124,
+     "untouched_records": 764,
+     "untouched_flagged": 18,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.5274869109947644,
+      "a third of the history deleted (the brief's gap)": 0.9462647444298821,
+      "last five posts from someone else (the brief's swap)": 0.9764397905759162
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.65,
+     "accuracy": 0.7935583917591434,
+     "precision": 0.3969498553880933,
+     "recall": 0.06203279649205208,
+     "f1": 0.10729777910329022,
+     "false_positive_rate": 0.02356020942408377,
+     "false_negative_rate": 0.9379672035079479,
+     "untouched_records": 764,
+     "untouched_flagged": 18,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.03534031413612566,
+      "views x3 for two weeks": 0.24083769633507854,
+      "views and likes x5 for two weeks": 0.024869109947643978,
+      "views x3 for the whole last third": 0.028795811518324606,
+      "likes fall 85% for 20 posts": 0.025,
+      "a fifth of the history deleted": 0.04221635883905013,
+      "a quarter of the posts in one week": 0.11518324607329843,
+      "20 posts with nearly the same count": 0.02368421052631579,
+      "ten counts copied from ten other posts": 0.02236842105263158
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.65,
+     "accuracy": 0.8288620175472473,
+     "precision": 0.7168173971306164,
+     "recall": 0.2385509254325714,
+     "f1": 0.3579717882897795,
+     "false_positive_rate": 0.02356020942408377,
+     "false_negative_rate": 0.7614490745674286,
+     "untouched_records": 764,
+     "untouched_flagged": 18,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.5615183246073299,
+      "views x5 for one day or two": 0.0684931506849315,
+      "views x5 for four weeks": 0.29450261780104714,
+      "a tenth of the history deleted": 0.029689608636977057
+     }
+    },
+    "all kinds": {
+     "threshold": 0.65,
+     "accuracy": 0.8306854614127245,
+     "precision": 0.7243686403928207,
+     "recall": 0.24766814475995733,
+     "f1": 0.36912808245252826,
+     "false_positive_rate": 0.02356020942408377,
+     "false_negative_rate": 0.7523318552400426,
+     "untouched_records": 764,
+     "untouched_flagged": 18,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.5274869109947644,
+      "views x2 for two weeks": 0.03534031413612566,
+      "views x3 for two weeks": 0.24083769633507854,
+      "views x10 for two weeks": 0.5615183246073299,
+      "views x5 for one day or two": 0.0684931506849315,
+      "views x5 for four weeks": 0.29450261780104714,
+      "views and likes x5 for two weeks": 0.024869109947643978,
+      "views x3 for the whole last third": 0.028795811518324606,
+      "likes fall 85% for 20 posts": 0.025,
+      "a third of the history deleted (the brief's gap)": 0.9462647444298821,
+      "a fifth of the history deleted": 0.04221635883905013,
+      "a tenth of the history deleted": 0.029689608636977057,
+      "a quarter of the posts in one week": 0.11518324607329843,
+      "20 posts with nearly the same count": 0.02368421052631579,
+      "ten counts copied from ten other posts": 0.02236842105263158,
+      "last five posts from someone else (the brief's swap)": 0.9764397905759162
+     }
+    }
+   }
+  },
+  "wider": {
+   "doubt": {
+    "the brief's three kinds": {
+     "threshold": 0.43,
+     "accuracy": 0.9120215279540895,
+     "precision": 0.812844219539086,
+     "recall": 0.7276469067861546,
+     "f1": 0.767889632000058,
+     "false_positive_rate": 0.041884816753926704,
+     "false_negative_rate": 0.2723530932138454,
+     "untouched_records": 764,
+     "untouched_flagged": 32,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.5039267015706806,
+      "a third of the history deleted (the brief's gap)": 0.7667103538663171,
+      "last five posts from someone else (the brief's swap)": 0.912303664921466
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.43,
+     "accuracy": 0.8585526156238884,
+     "precision": 0.7331504255639382,
+     "recall": 0.46030234513514906,
+     "f1": 0.5655370174828677,
+     "false_positive_rate": 0.041884816753926704,
+     "false_negative_rate": 0.5396976548648509,
+     "untouched_records": 764,
+     "untouched_flagged": 32,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.058900523560209424,
+      "views x3 for two weeks": 0.24083769633507854,
+      "views and likes x5 for two weeks": 0.03926701570680628,
+      "views x3 for the whole last third": 0.061518324607329845,
+      "likes fall 85% for 20 posts": 0.4513157894736842,
+      "a fifth of the history deleted": 0.6319261213720316,
+      "a quarter of the posts in one week": 0.7984293193717278,
+      "20 posts with nearly the same count": 0.8671052631578947,
+      "ten counts copied from ten other posts": 0.993421052631579
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.43,
+     "accuracy": 0.809081954841589,
+     "precision": 0.559673021778344,
+     "recall": 0.21294904122365177,
+     "f1": 0.30851263274404955,
+     "false_positive_rate": 0.041884816753926704,
+     "false_negative_rate": 0.7870509587763482,
+     "untouched_records": 764,
+     "untouched_flagged": 32,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.35340314136125656,
+      "views x5 for one day or two": 0.08356164383561644,
+      "views x5 for four weeks": 0.3743455497382199,
+      "a tenth of the history deleted": 0.04048582995951417
+     }
+    },
+    "all kinds": {
+     "threshold": 0.43,
+     "accuracy": 0.8562103714902263,
+     "precision": 0.7280782293297196,
+     "recall": 0.4485911244668383,
+     "f1": 0.5551422420258141,
+     "false_positive_rate": 0.041884816753926704,
+     "false_negative_rate": 0.5514088755331616,
+     "untouched_records": 764,
+     "untouched_flagged": 32,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.5039267015706806,
+      "views x2 for two weeks": 0.058900523560209424,
+      "views x3 for two weeks": 0.24083769633507854,
+      "views x10 for two weeks": 0.35340314136125656,
+      "views x5 for one day or two": 0.08356164383561644,
+      "views x5 for four weeks": 0.3743455497382199,
+      "views and likes x5 for two weeks": 0.03926701570680628,
+      "views x3 for the whole last third": 0.061518324607329845,
+      "likes fall 85% for 20 posts": 0.4513157894736842,
+      "a third of the history deleted (the brief's gap)": 0.7667103538663171,
+      "a fifth of the history deleted": 0.6319261213720316,
+      "a tenth of the history deleted": 0.04048582995951417,
+      "a quarter of the posts in one week": 0.7984293193717278,
+      "20 posts with nearly the same count": 0.8671052631578947,
+      "ten counts copied from ten other posts": 0.993421052631579,
+      "last five posts from someone else (the brief's swap)": 0.912303664921466
+     }
+    }
+   },
+   "block": {
+    "the brief's three kinds": {
+     "threshold": 0.6,
+     "accuracy": 0.9003974162795432,
+     "precision": 0.9705534573530058,
+     "recall": 0.5176938876804384,
+     "f1": 0.6752232338468939,
+     "false_positive_rate": 0.003926701570680628,
+     "false_negative_rate": 0.48230611231956155,
+     "untouched_records": 764,
+     "untouched_flagged": 3,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.18324607329842932,
+      "a third of the history deleted (the brief's gap)": 0.5543905635648755,
+      "last five posts from someone else (the brief's swap)": 0.8154450261780105
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.6,
+     "accuracy": 0.8568597737742294,
+     "precision": 0.9502496505324985,
+     "recall": 0.3000056751538694,
+     "f1": 0.4560353107333922,
+     "false_positive_rate": 0.003926701570680628,
+     "false_negative_rate": 0.6999943248461307,
+     "untouched_records": 764,
+     "untouched_flagged": 3,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.006544502617801047,
+      "views x3 for two weeks": 0.07460732984293193,
+      "views and likes x5 for two weeks": 0.003926701570680628,
+      "views x3 for the whole last third": 0.003926701570680628,
+      "likes fall 85% for 20 posts": 0.09605263157894736,
+      "a fifth of the history deleted": 0.30474934036939316,
+      "a quarter of the posts in one week": 0.5536649214659686,
+      "20 posts with nearly the same count": 0.6631578947368421,
+      "ten counts copied from ten other posts": 0.993421052631579
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.6,
+     "accuracy": 0.8019446378609343,
+     "precision": 0.6181811524309911,
+     "recall": 0.025429995587393943,
+     "f1": 0.048850440291258436,
+     "false_positive_rate": 0.003926701570680628,
+     "false_negative_rate": 0.9745700044126061,
+     "untouched_records": 764,
+     "untouched_flagged": 3,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.032722513089005235,
+      "views x5 for one day or two": 0.0136986301369863,
+      "views x5 for four weeks": 0.04450261780104712,
+      "a tenth of the history deleted": 0.010796221322537112
+     }
+    },
+    "all kinds": {
+     "threshold": 0.6,
+     "accuracy": 0.851294297765652,
+     "precision": 0.9454407115662361,
+     "recall": 0.27217829511098224,
+     "f1": 0.42267480975816907,
+     "false_positive_rate": 0.003926701570680628,
+     "false_negative_rate": 0.7278217048890178,
+     "untouched_records": 764,
+     "untouched_flagged": 3,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.18324607329842932,
+      "views x2 for two weeks": 0.006544502617801047,
+      "views x3 for two weeks": 0.07460732984293193,
+      "views x10 for two weeks": 0.032722513089005235,
+      "views x5 for one day or two": 0.0136986301369863,
+      "views x5 for four weeks": 0.04450261780104712,
+      "views and likes x5 for two weeks": 0.003926701570680628,
+      "views x3 for the whole last third": 0.003926701570680628,
+      "likes fall 85% for 20 posts": 0.09605263157894736,
+      "a third of the history deleted (the brief's gap)": 0.5543905635648755,
+      "a fifth of the history deleted": 0.30474934036939316,
+      "a tenth of the history deleted": 0.010796221322537112,
+      "a quarter of the posts in one week": 0.5536649214659686,
+      "20 posts with nearly the same count": 0.6631578947368421,
+      "ten counts copied from ten other posts": 0.993421052631579,
+      "last five posts from someone else (the brief's swap)": 0.8154450261780105
+     }
+    }
+   },
+   "best_f1": {
+    "the brief's three kinds": {
+     "threshold": 0.44,
+     "accuracy": 0.9119332386396127,
+     "precision": 0.8202476012726899,
+     "recall": 0.7167342560252882,
+     "f1": 0.7650051969881272,
+     "false_positive_rate": 0.03926701570680628,
+     "false_negative_rate": 0.2832657439747118,
+     "untouched_records": 764,
+     "untouched_flagged": 30,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.48429319371727747,
+      "a third of the history deleted (the brief's gap)": 0.7549148099606815,
+      "last five posts from someone else (the brief's swap)": 0.9109947643979057
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.44,
+     "accuracy": 0.8589543902626802,
+     "precision": 0.7420496315152046,
+     "recall": 0.45184001414062536,
+     "f1": 0.5616728769143398,
+     "false_positive_rate": 0.03926701570680628,
+     "false_negative_rate": 0.5481599858593746,
+     "untouched_records": 764,
+     "untouched_flagged": 30,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.0549738219895288,
+      "views x3 for two weeks": 0.22643979057591623,
+      "views and likes x5 for two weeks": 0.03664921465968586,
+      "views x3 for the whole last third": 0.05366492146596859,
+      "likes fall 85% for 20 posts": 0.42236842105263156,
+      "a fifth of the history deleted": 0.6226912928759895,
+      "a quarter of the posts in one week": 0.7931937172774869,
+      "20 posts with nearly the same count": 0.8631578947368421,
+      "ten counts copied from ten other posts": 0.993421052631579
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.44,
+     "accuracy": 0.8072413665025031,
+     "precision": 0.5516734126781845,
+     "recall": 0.19327489533974018,
+     "f1": 0.2862604557913241,
+     "false_positive_rate": 0.03926701570680628,
+     "false_negative_rate": 0.8067251046602598,
+     "untouched_records": 764,
+     "untouched_flagged": 30,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.29581151832460734,
+      "views x5 for one day or two": 0.08082191780821918,
+      "views x5 for four weeks": 0.35732984293193715,
+      "a tenth of the history deleted": 0.03913630229419703
+     }
+    },
+    "all kinds": {
+     "threshold": 0.44,
+     "accuracy": 0.8559596683933108,
+     "precision": 0.7355464762697489,
+     "recall": 0.43686640479377836,
+     "f1": 0.5481610614090239,
+     "false_positive_rate": 0.03926701570680628,
+     "false_negative_rate": 0.5631335952062216,
+     "untouched_records": 764,
+     "untouched_flagged": 30,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.48429319371727747,
+      "views x2 for two weeks": 0.0549738219895288,
+      "views x3 for two weeks": 0.22643979057591623,
+      "views x10 for two weeks": 0.29581151832460734,
+      "views x5 for one day or two": 0.08082191780821918,
+      "views x5 for four weeks": 0.35732984293193715,
+      "views and likes x5 for two weeks": 0.03664921465968586,
+      "views x3 for the whole last third": 0.05366492146596859,
+      "likes fall 85% for 20 posts": 0.42236842105263156,
+      "a third of the history deleted (the brief's gap)": 0.7549148099606815,
+      "a fifth of the history deleted": 0.6226912928759895,
+      "a tenth of the history deleted": 0.03913630229419703,
+      "a quarter of the posts in one week": 0.7931937172774869,
+      "20 posts with nearly the same count": 0.8631578947368421,
+      "ten counts copied from ten other posts": 0.993421052631579,
+      "last five posts from someone else (the brief's swap)": 0.9109947643979057
+     }
+    }
+   }
+  },
+  "jump rule at the same false alarm rate": {
+   "doubt": {
+    "the brief's three kinds": {
+     "threshold": 313.6728736207952,
+     "accuracy": 0.7784494017598393,
+     "precision": 0.22499635153673275,
+     "recall": 0.044079469532181004,
+     "f1": 0.0737169157973153,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.955920530467819,
+     "untouched_records": 764,
+     "untouched_flagged": 29,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.03664921465968586,
+      "a third of the history deleted (the brief's gap)": 0.03014416775884666,
+      "last five posts from someone else (the brief's swap)": 0.06544502617801047
+     }
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 313.6728736207952,
+     "accuracy": 0.7772721421682189,
+     "precision": 0.2009895776184693,
+     "recall": 0.03819317157407926,
+     "f1": 0.06418882171476495,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.9618068284259207,
+     "untouched_records": 764,
+     "untouched_flagged": 29,
+     "caught_by_kind": {
+      "views x2 for two weeks": 0.03795811518324607,
+      "views x3 for two weeks": 0.04057591623036649,
+      "views and likes x5 for two weeks": 0.041884816753926704,
+      "views x3 for the whole last third": 0.04057591623036649,
+      "likes fall 85% for 20 posts": 0.038157894736842106,
+      "a fifth of the history deleted": 0.029023746701846966,
+      "a quarter of the posts in one week": 0.04319371727748691,
+      "20 posts with nearly the same count": 0.03684210526315789,
+      "ten counts copied from ten other posts": 0.035526315789473684
+     }
+    },
+    "kinds neither was trained on": {
+     "threshold": 313.6728736207952,
+     "accuracy": 0.7779604243244836,
+     "precision": 0.21520245355888037,
+     "recall": 0.04163458235540246,
+     "f1": 0.06977081201616231,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.9583654176445975,
+     "untouched_records": 764,
+     "untouched_flagged": 29,
+     "caught_by_kind": {
+      "views x10 for two weeks": 0.04712041884816754,
+      "views x5 for one day or two": 0.038356164383561646,
+      "views x5 for four weeks": 0.04057591623036649,
+      "a tenth of the history deleted": 0.04048582995951417
+     }
+    },
+    "all kinds": {
+     "threshold": 313.6728736207952,
+     "accuracy": 0.7776649488807139,
+     "precision": 0.20916336801086946,
+     "recall": 0.04015720513655413,
+     "f1": 0.06737844510968986,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.9598427948634458,
+     "untouched_records": 764,
+     "untouched_flagged": 29,
+     "caught_by_kind": {
+      "views x5 for two weeks (the brief's burst)": 0.03664921465968586,
+      "views x2 for two weeks": 0.03795811518324607,
+      "views x3 for two weeks": 0.04057591623036649,
+      "views x10 for two weeks": 0.04712041884816754,
+      "views x5 for one day or two": 0.038356164383561646,
+      "views x5 for four weeks": 0.04057591623036649,
+      "views and likes x5 for two weeks": 0.041884816753926704,
+      "views x3 for the whole last third": 0.04057591623036649,
+      "likes fall 85% for 20 posts": 0.038157894736842106,
+      "a third of the history deleted (the brief's gap)": 0.03014416775884666,
+      "a fifth of the history deleted": 0.029023746701846966,
+      "a tenth of the history deleted": 0.04048582995951417,
+      "a quarter of the posts in one week": 0.04319371727748691,
+      "20 posts with nearly the same count": 0.03684210526315789,
+      "ten counts copied from ten other posts": 0.035526315789473684,
+      "last five posts from someone else (the brief's swap)": 0.06544502617801047
+     }
+    }
+   }
+  }
+ },
+ "at_equal_false_alarms": {
+  "0.02": {
+   "locked": {
+    "the brief's three kinds": 0.7944568720422508,
+    "kinds only the wider version was trained on": 0.05314488752652882,
+    "kinds neither was trained on": 0.22041638851955858,
+    "all kinds": 0.23395875987148415
+   },
+   "wider": {
+    "the brief's three kinds": 0.64907570694352,
+    "kinds only the wider version was trained on": 0.4011933798380889,
+    "kinds neither was trained on": 0.10481447358016246,
+    "all kinds": 0.3735765896058756
+   }
+  },
+  "0.038": {
+   "locked": {
+    "the brief's three kinds": 0.8538308642060023,
+    "kinds only the wider version was trained on": 0.08825828841075414,
+    "kinds neither was trained on": 0.3033575949235382,
+    "all kinds": 0.2855779730005592
+   },
+   "wider": {
+    "the brief's three kinds": 0.7128052671666678,
+    "kinds only the wider version was trained on": 0.4486320475817826,
+    "kinds neither was trained on": 0.18733912111611545,
+    "all kinds": 0.4328412946375318
+   }
+  },
+  "0.05": {
+   "locked": {
+    "the brief's three kinds": 0.8634323271553687,
+    "kinds only the wider version was trained on": 0.10312159919938726,
+    "kinds neither was trained on": 0.31896576363588675,
+    "all kinds": 0.2996409018002586
+   },
+   "wider": {
+    "the brief's three kinds": 0.7507862552293121,
+    "kinds only the wider version was trained on": 0.4776594922219693,
+    "kinds neither was trained on": 0.24229049775919173,
+    "all kinds": 0.4700285116701517
+   }
+  }
+ },
+ "share_deleted": {
+  "10% deleted": {
+   "locked": 0.03914590747330961,
+   "wider": 0.03558718861209965
+  },
+  "15% deleted": {
+   "locked": 0.051194539249146756,
+   "wider": 0.09215017064846416
+  },
+  "20% deleted": {
+   "locked": 0.06734006734006734,
+   "wider": 0.5858585858585859
+  },
+  "25% deleted": {
+   "locked": 0.07744107744107744,
+   "wider": 0.5959595959595959
+  },
+  "30% deleted": {
+   "locked": 0.2550335570469799,
+   "wider": 0.6845637583892618
+  },
+  "33% deleted": {
+   "locked": 0.959731543624161,
+   "wider": 0.7885906040268457
+  },
+  "36% deleted": {
+   "locked": 0.959731543624161,
+   "wider": 0.7046979865771812
+  },
+  "40% deleted": {
+   "locked": 0.9264214046822743,
+   "wider": 0.7190635451505016
+  },
+  "50% deleted": {
+   "locked": 0.8181818181818182,
+   "wider": 0.7171717171717171
+  }
+ },
+ "read_this_first": "the honest false alarm rate is the one on test creators (untouched_flagged); the lower rate on plan dates includes creators whose untouched records the Auditor was trained on",
+ "untouched_unseen_creators": {
+  "creators": 235,
+  "flagged": 0.03404255319148936,
+  "blocked": 0.00851063829787234
+ },
+ "brief_draws_locked": {
+  "creators": 1000,
+  "tampered": 200,
+  "ten least trusted": {
+   "caught": 170,
+   "missed": 30,
+   "false_alarms": 30,
+   "correctly_passed": 770,
+   "accuracy": 0.94,
+   "precision": 0.85,
+   "recall": 0.85,
+   "f1": 0.85,
+   "false_positive_rate": 0.0375,
+   "false_negative_rate": 0.15
+  },
+  "risk of 40% or more": {
+   "caught": 174,
+   "missed": 26,
+   "false_alarms": 30,
+   "correctly_passed": 770,
+   "accuracy": 0.944,
+   "precision": 0.8529411764705882,
+   "recall": 0.87,
+   "f1": 0.8613861386138614,
+   "false_positive_rate": 0.0375,
+   "false_negative_rate": 0.13
+  },
+  "risk of 80% or more": {
+   "caught": 137,
+   "missed": 63,
+   "false_alarms": 11,
+   "correctly_passed": 789,
+   "accuracy": 0.926,
+   "precision": 0.9256756756756757,
+   "recall": 0.685,
+   "f1": 0.7873563218390804,
+   "false_positive_rate": 0.01375,
+   "false_negative_rate": 0.315
+  }
+ },
+ "untouched_creators_on_plan_dates": {
+  "final": {
+   "flagged_among_creators_the_auditor_never_trained_on": 0.03048780487804878,
+   "flagged_among_creators_it_trained_on": 0.021663778162911613,
+   "creator_dates_of_creators_it_never_trained_on": 492,
+   "creator_dates": 1646,
+   "creators": 383,
+   "doubted_40_to_80": 0.020656136087484813,
+   "blocked_80_or_more": 0.0036452004860267314,
+   "creators_ever_doubted_or_blocked": 13,
+   "creators_ever_blocked": 3
+  },
+  "practice": {
+   "flagged_among_creators_the_auditor_never_trained_on": 0.023622047244094488,
+   "flagged_among_creators_it_trained_on": 0.009828009828009828,
+   "creator_dates_of_creators_it_never_trained_on": 381,
+   "creator_dates": 1602,
+   "creators": 376,
+   "doubted_40_to_80": 0.011235955056179775,
+   "blocked_80_or_more": 0.0018726591760299626,
+   "creators_ever_doubted_or_blocked": 8,
+   "creators_ever_blocked": 1
+  }
+ },
+ "money": {
+  "plans": 100,
+  "rupees_per_plan": 1000000,
+  "to_tampered_creators": {
+   "full_by_rule": 46920.0,
+   "no_audit": 181600.0,
+   "planner_only": 172280.0
+  },
+  "views_per_plan": {
+   "full_by_rule": 57420262.6,
+   "no_audit": 57029287.65,
+   "planner_only": 57016282.28
+  },
+  "auditor_gain_views": 390974.95,
+  "standard_error": 47064.46299041386,
+  "note": "a tampered creator's posts are counted as earning nothing, as the brief asks"
+ }
+}

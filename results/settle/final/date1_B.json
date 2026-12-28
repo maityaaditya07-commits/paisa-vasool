@@ -1,0 +1,53 @@
+{
+ "plan_date": "2019-08-04",
+ "creators": [
+  {
+   "creator": "GA-1202",
+   "price_per_post": 12000,
+   "posts_in_plan": 3,
+   "spend": 36000,
+   "standing": "in the plan now",
+   "influencer_intel": {
+    "usual_result": 242880,
+    "expected": 826996,
+    "low": 197142,
+    "high": 999977,
+    "for_posts": 3,
+    "value_rank": 1,
+    "of": 324
+   },
+   "trend_scout": {
+    "score": -0.085,
+    "topics": [
+     {
+      "topic": "memes",
+      "growth_compared_with_typical_topic": 0.85
+     },
+     {
+      "topic": "trolling",
+      "growth_compared_with_typical_topic": 0.95
+     },
+     {
+      "topic": "drama",
+      "growth_compared_with_typical_topic": 0.98
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.56,
+    "suspects": "deleted posts",
+    "evidence": [
+     "the longest silence lasted 432 days, 37% of the history we can see",
+     "that is 8.4 times this creator's usual longest pause"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 7580984,
+    "if_capped_at_one_post": 7116693,
+    "if_dropped": 6895117,
+    "change_if_capped": -464291,
+    "change_if_dropped": -685867
+   }
+  }
+ ]
+}

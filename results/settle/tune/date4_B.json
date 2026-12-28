@@ -1,0 +1,53 @@
+{
+ "plan_date": "2019-06-30",
+ "creators": [
+  {
+   "creator": "GA-1618",
+   "price_per_post": 12000,
+   "posts_in_plan": 0,
+   "spend": 0,
+   "standing": "enters the plan only if the other doubtful creators are left out",
+   "influencer_intel": {
+    "usual_result": 27588,
+    "expected": 49320,
+    "low": 5981,
+    "high": 124899,
+    "for_posts": 1,
+    "value_rank": 9,
+    "of": 325
+   },
+   "trend_scout": {
+    "score": -0.08,
+    "topics": [
+     {
+      "topic": "dlc",
+      "growth_compared_with_typical_topic": 0.85
+     },
+     {
+      "topic": "glitch",
+      "growth_compared_with_typical_topic": 0.96
+     },
+     {
+      "topic": "skins",
+      "growth_compared_with_typical_topic": 1.03
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.4,
+    "suspects": "deleted posts",
+    "evidence": [
+     "the longest silence lasted 301 days, 38% of the history we can see",
+     "that is 25.2 times this creator's usual longest pause"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 6320927,
+    "if_capped_at_one_post": 6320927,
+    "if_dropped": 6320927,
+    "change_if_capped": 0,
+    "change_if_dropped": 0
+   }
+  }
+ ]
+}

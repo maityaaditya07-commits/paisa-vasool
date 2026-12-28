@@ -1,0 +1,96 @@
+{
+ "range_correction_log": {
+  "low": 0.07196277938978439,
+  "high": -0.08743984319308476
+ },
+ "wider_auditor_cut_offs": {
+  "doubt": 0.43,
+  "block": 0.6
+ },
+ "plans": {
+  "practice": {
+   "honest records": {
+    "original": {
+     "views": 43508702.0,
+     "rupees_to_tampered": 0,
+     "untouched_creator_dates_doubted_or_blocked": 21,
+     "same_plan_as_original": 5
+    },
+    "corrected ranges": {
+     "views": 43508702.0,
+     "rupees_to_tampered": 0,
+     "untouched_creator_dates_doubted_or_blocked": 21,
+     "same_plan_as_original": 5
+    },
+    "corrected ranges and wider Auditor": {
+     "views": 43643090.0,
+     "rupees_to_tampered": 0,
+     "untouched_creator_dates_doubted_or_blocked": 50,
+     "same_plan_as_original": 2
+    }
+   },
+   "one creator in five tampered": {
+    "original": {
+     "views": 35994382.0,
+     "rupees_to_tampered": 156000,
+     "untouched_creator_dates_doubted_or_blocked": 18,
+     "same_plan_as_original": 5
+    },
+    "corrected ranges": {
+     "views": 35994382.0,
+     "rupees_to_tampered": 156000,
+     "untouched_creator_dates_doubted_or_blocked": 18,
+     "same_plan_as_original": 5
+    },
+    "corrected ranges and wider Auditor": {
+     "views": 36362155.0,
+     "rupees_to_tampered": 244000,
+     "untouched_creator_dates_doubted_or_blocked": 38,
+     "same_plan_as_original": 1
+    }
+   }
+  },
+  "final": {
+   "honest records": {
+    "original": {
+     "views": 307669564.0,
+     "rupees_to_tampered": 0,
+     "untouched_creator_dates_doubted_or_blocked": 40,
+     "same_plan_as_original": 5
+    },
+    "corrected ranges": {
+     "views": 307523211.0,
+     "rupees_to_tampered": 0,
+     "untouched_creator_dates_doubted_or_blocked": 40,
+     "same_plan_as_original": 4
+    },
+    "corrected ranges and wider Auditor": {
+     "views": 307631481.0,
+     "rupees_to_tampered": 0,
+     "untouched_creator_dates_doubted_or_blocked": 57,
+     "same_plan_as_original": 4
+    }
+   },
+   "one creator in five tampered": {
+    "original": {
+     "views": 69022197.0,
+     "rupees_to_tampered": 156000,
+     "untouched_creator_dates_doubted_or_blocked": 33,
+     "same_plan_as_original": 5
+    },
+    "corrected ranges": {
+     "views": 69022197.0,
+     "rupees_to_tampered": 156000,
+     "untouched_creator_dates_doubted_or_blocked": 33,
+     "same_plan_as_original": 5
+    },
+    "corrected ranges and wider Auditor": {
+     "views": 68691069.0,
+     "rupees_to_tampered": 316000,
+     "untouched_creator_dates_doubted_or_blocked": 44,
+     "same_plan_as_original": 2
+    }
+   }
+  }
+ }
+}

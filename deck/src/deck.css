@@ -1,0 +1,78 @@
+:root{
+  --ink:#1B1030; --bg:#E0087C; --on:#fff; --mute:#FFE4F1; --mark:currentColor; --stone:#E9EAE6;
+  --type:"Anek",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--on);font:440 32px/1.32 var(--type);-webkit-font-smoothing:antialiased;overscroll-behavior:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--mark);outline-offset:4px;border-radius:6px}
+#stage{position:fixed;inset:0}
+#stage canvas{display:block}
+#deck{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0;pointer-events:none}
+.slide{position:absolute;inset:0;visibility:hidden}
+.slide.on,.slide.off{visibility:visible}
+.b{position:absolute;color:var(--on);white-space:pre-line;font-variant-numeric:lining-nums}
+.b.h{font-weight:800;font-stretch:75%;letter-spacing:-.02em;white-space:pre}
+.b.h .w{display:inline-block;will-change:font-variation-settings,opacity,transform}
+.b.n{font-weight:800;font-stretch:75%;letter-spacing:-.02em;white-space:pre}
+.b b{font-weight:720}
+.code{white-space:nowrap}
+.b.mute{color:var(--mute)}
+svg.m{position:absolute;inset:0;width:1920px;height:1080px;overflow:visible}
+svg.m text{font-family:var(--type);fill:var(--on);font-variant-numeric:lining-nums}
+.legend{position:absolute;left:128px;bottom:72px;display:flex;align-items:center;gap:14px;font-size:26px;font-weight:520;color:var(--mute)}
+.legend i{width:22px;height:22px;border-radius:50%;background:#F0B93A;flex:none}
+.live{pointer-events:auto}
+.tag{position:fixed;left:0;top:0;font:640 28px/1.15 var(--type);color:var(--on);white-space:nowrap;pointer-events:none;transform-origin:0 0;text-align:center}
+.tag small{display:block;font-size:23px;font-weight:460;color:var(--mute)}
+
+/* controls on slides people can touch */
+.panel{position:absolute;color:var(--on)}
+.panel label{display:block;font-size:26px;font-weight:560}
+.panel output{font-weight:760;font-stretch:112%}
+input[type=range]{appearance:none;width:100%;height:44px;background:none;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:color-mix(in srgb,var(--on) 26%,transparent)}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:color-mix(in srgb,var(--on) 26%,transparent)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:40px;height:40px;margin-top:-16px;border-radius:50%;border:3px solid #7A4E05;background:#F0B93A;box-shadow:0 6px 14px rgba(27,16,48,.45)}
+input[type=range]::-moz-range-thumb{width:36px;height:36px;border-radius:50%;border:3px solid #7A4E05;background:#E9B03F}
+.pick{display:flex;gap:10px;flex-wrap:wrap}
+.pick button{font-size:26px;font-weight:600;line-height:1;padding:17px 24px;border-radius:12px;background:color-mix(in srgb,var(--on) 14%,transparent);transition:background-color .2s,transform .12s}
+.pick button:hover{background:color-mix(in srgb,var(--on) 24%,transparent)}
+.pick button:active{transform:translateY(2px)}
+.pick button[aria-pressed=true]{background:var(--on);color:var(--bg)}
+
+/* the strip at the foot: one slot for each slide, filled as you go */
+#bar{position:fixed;left:0;right:0;bottom:0;height:34px;display:flex;align-items:end;gap:10px;padding:0 14px 9px;color:var(--on);font-size:14px;font-weight:600;opacity:.0;transition:opacity .3s}
+body.seen #bar,#bar:focus-within{opacity:.92}
+#slots{flex:1;display:flex;gap:5px;height:16px;align-items:end}
+#slots button{flex:1;height:16px;padding:6px 0;min-width:0}
+#slots button::before{content:"";display:block;height:4px;border-radius:2px;background:currentColor;opacity:.32;transition:opacity .3s}
+#slots button.past::before,#slots button[aria-current]::before{opacity:1}
+#prev,#next{padding:2px 6px;line-height:16px}
+
+#notes{position:fixed;right:0;top:0;bottom:0;width:min(460px,92vw);padding:26px 28px;overflow:auto;background:var(--ink);color:#fff;font-size:19px;line-height:1.45;box-shadow:-20px 0 60px rgba(27,16,48,.5)}
+#notes h2{font-size:23px;font-weight:740;line-height:1.15;margin-bottom:12px}
+#notes p{margin-bottom:12px}
+#notes .clock{display:flex;justify-content:space-between;gap:12px;font-size:34px;font-weight:760;font-stretch:115%;margin-bottom:18px;font-variant-numeric:tabular-nums}
+#notes .clock span+span{color:#CFC6E8;font-weight:500;font-size:19px;align-self:end}
+#notes .late{color:#FF8CC6}
+#grid{position:fixed;inset:0;padding:34px;overflow:auto;background:var(--ink);color:#fff;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:12px;align-content:start}
+#grid[hidden],#notes[hidden]{display:none}
+#grid button{text-align:left;font-size:21px;font-weight:620;line-height:1.18;padding:20px;border-radius:12px;background:#33244F;min-height:112px}
+#grid button:hover,#grid button[aria-current]{background:#E0087C}
+
+/* phones held upright: the coins take the top half, the words flow below */
+.tall #deck{left:0;top:auto;bottom:34px;width:100%;height:57%;transform:none!important}
+.tall .slide{overflow:auto;padding:6px 20px 18px;pointer-events:none}
+.tall .slide.on{pointer-events:auto}
+.tall .b,.tall .legend,.tall .panel{position:static;width:auto!important;margin-bottom:12px;transform:none}
+.tall .b{font-size:18px!important;text-align:left!important;white-space:normal}
+.tall .b.h{font-size:clamp(32px,10vw,46px)!important;white-space:normal;line-height:.92!important}
+.tall .b.n{font-size:clamp(54px,18vw,86px)!important}
+.tall .legend{font-size:15px}
+.tall svg.m{position:static;width:100%;height:auto;display:block;margin-bottom:12px}
+.tall .plot{display:none}
+.tall .tag{font-size:12px}.tall .tag small{font-size:11px}
+.tall .panel label,.tall .pick button{font-size:17px}
+.tall .pick button{padding:14px 16px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

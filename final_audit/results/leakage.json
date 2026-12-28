@@ -1,0 +1,15 @@
+{
+ "posts": 939254,
+ "duplicate_post_ids": 0,
+ "youngest_result_at_collection_days": 31,
+ "test_posts_median_age_at_collection_days": 70.0,
+ "training_posts_median_age_at_collection_days": 711.0,
+ "training_rows_in_last_week_before_tuning": 3816,
+ "embargo_days": 7,
+ "unseen": {
+  "creators": 235,
+  "posts": 92215,
+  "posts_in_tuning_weeks": 3335
+ },
+ "category_label_is_a_later_snapshot": "the channel category used to choose who is studied comes from the 2019 channel list, like the follower count"
+}

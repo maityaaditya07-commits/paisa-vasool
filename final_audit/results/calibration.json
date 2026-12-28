@@ -1,0 +1,2102 @@
+{
+ "reading_note": "final-week numbers were worked out after the final test. They are a report, not a choice.",
+ "posts": {
+  "existing": {
+   "tuning_already_calibrated_here": {
+    "posts": 29907,
+    "creators": 1906,
+    "mean_bias_log": -0.07438936550213208,
+    "mean_bias_log_interval": [
+     -0.10568331748523438,
+     -0.03165439811899176
+    ],
+    "median_bias_log": 0.0,
+    "mae_log": 0.6484024428858308,
+    "rmse_log": 0.977106339138201,
+    "median_error_views": 0.0,
+    "mae_views": 64683.92921527608,
+    "coverage": 0.7999465008192062,
+    "coverage_interval": [
+     0.7906797400739304,
+     0.8083835714928239
+    ],
+    "below": 0.10806834520346408,
+    "above": 0.09198515397732972,
+    "width_log": 2.0305070416908713,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 12636,
+      "coverage": 0.8079297245963912,
+      "width": 1.940058575825369,
+      "median_bias": 0.0001391499586569575
+     },
+     "50k to 250k": {
+      "posts": 10225,
+      "coverage": 0.7906112469437653,
+      "width": 2.049055715588893,
+      "median_bias": 0.010251545646561139
+     },
+     "250k to 1M": {
+      "posts": 4342,
+      "coverage": 0.8014739751266697,
+      "width": 2.2643251249691505,
+      "median_bias": -0.018020722436178097
+     },
+     "1M or more": {
+      "posts": 2704,
+      "coverage": 0.7954881656804734,
+      "width": 2.007581193493728,
+      "median_bias": -0.008865909633221255
+     }
+    }
+   },
+   "final": {
+    "posts": 36967,
+    "creators": 2093,
+    "mean_bias_log": -0.005260689286323926,
+    "mean_bias_log_interval": [
+     -0.028572013934606108,
+     0.018890137749338655
+    ],
+    "median_bias_log": 0.045377499925975395,
+    "mae_log": 0.6349801339343374,
+    "rmse_log": 0.9332524921621507,
+    "median_error_views": 37.39514235233759,
+    "mae_views": 64247.10646738087,
+    "coverage": 0.7863499878269808,
+    "coverage_interval": [
+     0.7782236795617976,
+     0.7943751350285457
+    ],
+    "below": 0.13265885790028945,
+    "above": 0.08099115427272974,
+    "width_log": 2.0162356456475066,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 15612,
+      "coverage": 0.7834358186010761,
+      "width": 1.925598590344652,
+      "median_bias": 0.04296735947963515
+     },
+     "50k to 250k": {
+      "posts": 11894,
+      "coverage": 0.7826635278291576,
+      "width": 1.998997596918865,
+      "median_bias": 0.054510578842240476
+     },
+     "250k to 1M": {
+      "posts": 5942,
+      "coverage": 0.7936721642544597,
+      "width": 2.3082760163038682,
+      "median_bias": 0.025973542951339704
+     },
+     "1M or more": {
+      "posts": 3519,
+      "coverage": 0.7993748223927252,
+      "width": 1.983485198510969,
+      "median_bias": 0.05346659188313985
+     }
+    }
+   },
+   "final_later_posts": {
+    "posts": 34045,
+    "creators": 1883,
+    "mean_bias_log": -0.0034535860926567944,
+    "mean_bias_log_interval": [
+     -0.0275542857454681,
+     0.022577623596542085
+    ],
+    "median_bias_log": 0.046061002105161314,
+    "mae_log": 0.6300528174210998,
+    "rmse_log": 0.9251428989148288,
+    "median_error_views": 36.605073026083154,
+    "mae_views": 61966.51819587585,
+    "coverage": 0.7873109120281979,
+    "coverage_interval": [
+     0.7792211338952881,
+     0.7951710543270072
+    ],
+    "below": 0.1325598472609781,
+    "above": 0.0801292407108239,
+    "width_log": 2.0050852417875635,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 14447,
+      "coverage": 0.7828614937357237,
+      "width": 1.9240562066075417,
+      "median_bias": 0.04342931963428254
+     },
+     "50k to 250k": {
+      "posts": 11289,
+      "coverage": 0.7839489768801489,
+      "width": 1.993116175071235,
+      "median_bias": 0.05018266167725982
+     },
+     "250k to 1M": {
+      "posts": 5046,
+      "coverage": 0.7988505747126436,
+      "width": 2.2981644134928287,
+      "median_bias": 0.03802106282658105
+     },
+     "1M or more": {
+      "posts": 3263,
+      "coverage": 0.8007968127490039,
+      "width": 1.9520260217390306,
+      "median_bias": 0.05137817559870861
+     }
+    }
+   },
+   "final_unseen_creators": {
+    "posts": 2922,
+    "creators": 210,
+    "mean_bias_log": -0.02631572974778777,
+    "mean_bias_log_interval": [
+     -0.08608048334875405,
+     0.038884033829480684
+    ],
+    "median_bias_log": 0.0380836667677433,
+    "mae_log": 0.6923896105576013,
+    "rmse_log": 1.0230124512822354,
+    "median_error_views": 52.19612623035698,
+    "mae_views": 90818.8476389716,
+    "coverage": 0.7751540041067762,
+    "coverage_interval": [
+     0.7507629499757117,
+     0.8002610779339532
+    ],
+    "below": 0.13381245722108145,
+    "above": 0.09103353867214237,
+    "width_log": 2.1461519698815086,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 1165,
+      "coverage": 0.7905579399141631,
+      "width": 1.9447254726193555,
+      "median_bias": 0.03655882200130167
+     },
+     "50k to 250k": {
+      "posts": 605,
+      "coverage": 0.7586776859504132,
+      "width": 2.1087420121881126,
+      "median_bias": 0.13692320884449893
+     },
+     "250k to 1M": {
+      "posts": 896,
+      "coverage": 0.7645089285714286,
+      "width": 2.3652214937419296,
+      "median_bias": -0.02827148411803737
+     },
+     "1M or more": {
+      "posts": 256,
+      "coverage": 0.78125,
+      "width": 2.3844668149439157,
+      "median_bias": 0.06703370151754784
+     }
+    }
+   }
+  },
+  "bias corrected": {
+   "tuning_left_out_creators": {
+    "posts": 29907,
+    "creators": 1906,
+    "mean_bias_log": 0.000331436974350517,
+    "mean_bias_log_interval": [
+     -0.03081633050853653,
+     0.04295969774893983
+    ],
+    "median_bias_log": 0.07415282152605385,
+    "mae_log": 0.6526331882974425,
+    "rmse_log": 0.9749969414714305,
+    "median_error_views": 73.79174806200899,
+    "mae_views": 65148.73552460746,
+    "coverage": 0.7999799378072023,
+    "coverage_interval": [
+     0.7907776915425304,
+     0.8084163262991436
+    ],
+    "below": 0.10806834520346408,
+    "above": 0.0919517169893336,
+    "width_log": 2.0305125415672447,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 12636,
+      "coverage": 0.8079297245963912,
+      "width": 1.9400662200250058,
+      "median_bias": 0.07248335692967922
+     },
+     "50k to 250k": {
+      "posts": 10225,
+      "coverage": 0.7907090464547677,
+      "width": 2.0490623554613707,
+      "median_bias": 0.08621084442342675
+     },
+     "250k to 1M": {
+      "posts": 4342,
+      "coverage": 0.8014739751266697,
+      "width": 2.2643251249691505,
+      "median_bias": 0.05001761989766089
+     },
+     "1M or more": {
+      "posts": 2704,
+      "coverage": 0.7954881656804734,
+      "width": 2.007581193493728,
+      "median_bias": 0.07022107752614554
+     }
+    }
+   },
+   "final": {
+    "posts": 36967,
+    "creators": 2093,
+    "mean_bias_log": 0.06912867621580816,
+    "mean_bias_log_interval": [
+     0.045817351567525984,
+     0.09327950325147075
+    ],
+    "median_bias_log": 0.11976686542810744,
+    "mae_log": 0.6433942934676005,
+    "rmse_log": 0.935794482325285,
+    "median_error_views": 137.40813918520894,
+    "mae_views": 64848.429810953035,
+    "coverage": 0.7863770389807125,
+    "coverage_interval": [
+     0.7782497460603316,
+     0.7943763406484835
+    ],
+    "below": 0.13265885790028945,
+    "above": 0.08096410311899803,
+    "width_log": 2.0162449763924744,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 15612,
+      "coverage": 0.7834358186010761,
+      "width": 1.925603901178578,
+      "median_bias": 0.1173567249817673
+     },
+     "50k to 250k": {
+      "posts": 11894,
+      "coverage": 0.7827476038338658,
+      "width": 1.9990196262538225,
+      "median_bias": 0.12889994434437257
+     },
+     "250k to 1M": {
+      "posts": 5942,
+      "coverage": 0.7936721642544597,
+      "width": 2.3082760163038682,
+      "median_bias": 0.10036290845347176
+     },
+     "1M or more": {
+      "posts": 3519,
+      "coverage": 0.7993748223927252,
+      "width": 1.983485198510969,
+      "median_bias": 0.12785595738527195
+     }
+    }
+   },
+   "final_later_posts": {
+    "posts": 34045,
+    "creators": 1883,
+    "mean_bias_log": 0.07093577940947529,
+    "mean_bias_log_interval": [
+     0.046835079756664,
+     0.09696698909867417
+    ],
+    "median_bias_log": 0.12045036760729338,
+    "mae_log": 0.6385884297362383,
+    "rmse_log": 0.9278520038002092,
+    "median_error_views": 134.18733517143127,
+    "mae_views": 62618.65899498157,
+    "coverage": 0.7873402849170216,
+    "coverage_interval": [
+     0.7792514231133888,
+     0.7952190914307364
+    ],
+    "below": 0.1325598472609781,
+    "above": 0.08009986782200029,
+    "width_log": 2.0050953733678023,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 14447,
+      "coverage": 0.7828614937357237,
+      "width": 1.9240619457048806,
+      "median_bias": 0.11781868513641464
+     },
+     "50k to 250k": {
+      "posts": 11289,
+      "coverage": 0.784037558685446,
+      "width": 1.99313938500214,
+      "median_bias": 0.12457202717939198
+     },
+     "250k to 1M": {
+      "posts": 5046,
+      "coverage": 0.7988505747126436,
+      "width": 2.2981644134928287,
+      "median_bias": 0.11241042832871313
+     },
+     "1M or more": {
+      "posts": 3263,
+      "coverage": 0.8007968127490039,
+      "width": 1.9520260217390306,
+      "median_bias": 0.12576754110084065
+     }
+    }
+   },
+   "final_unseen_creators": {
+    "posts": 2922,
+    "creators": 210,
+    "mean_bias_log": 0.04807363575434431,
+    "mean_bias_log_interval": [
+     -0.01169111784662198,
+     0.11327339933161279
+    ],
+    "median_bias_log": 0.11247303226987537,
+    "mae_log": 0.6993886913917022,
+    "rmse_log": 1.0238032195207099,
+    "median_error_views": 186.84138994520765,
+    "mae_views": 90828.08327767067,
+    "coverage": 0.7751540041067762,
+    "coverage_interval": [
+     0.7507629499757117,
+     0.8002610779339532
+    ],
+    "below": 0.13381245722108145,
+    "above": 0.09103353867214237,
+    "width_log": 2.1461519698815086,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 1165,
+      "coverage": 0.7905579399141631,
+      "width": 1.9447254726193555,
+      "median_bias": 0.11094818750343372
+     },
+     "50k to 250k": {
+      "posts": 605,
+      "coverage": 0.7586776859504132,
+      "width": 2.1087420121881126,
+      "median_bias": 0.21131257434663098
+     },
+     "250k to 1M": {
+      "posts": 896,
+      "coverage": 0.7645089285714286,
+      "width": 2.3652214937419296,
+      "median_bias": 0.04611788138409473
+     },
+     "1M or more": {
+      "posts": 256,
+      "coverage": 0.78125,
+      "width": 2.3844668149439157,
+      "median_bias": 0.1414230670196799
+     }
+    }
+   }
+  },
+  "log-scale line": {
+   "tuning_left_out_creators": {
+    "posts": 29907,
+    "creators": 1906,
+    "mean_bias_log": 0.00042206366935117174,
+    "mean_bias_log_interval": [
+     -0.030939061521207057,
+     0.04304133653337332
+    ],
+    "median_bias_log": 0.07393025132472264,
+    "mae_log": 0.6527009087641117,
+    "rmse_log": 0.9750483206070685,
+    "median_error_views": 73.89804935289521,
+    "mae_views": 65293.63198397314,
+    "coverage": 0.7938609690039121,
+    "coverage_interval": [
+     0.7845641421632031,
+     0.8019803201224036
+    ],
+    "below": 0.1293342695689972,
+    "above": 0.07680476142709065,
+    "width_log": 2.073069995089985,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 12636,
+      "coverage": 0.8024691358024691,
+      "width": 1.9810200219872915,
+      "median_bias": 0.07184533704847068
+     },
+     "50k to 250k": {
+      "posts": 10225,
+      "coverage": 0.7849388753056235,
+      "width": 2.090249052764337,
+      "median_bias": 0.08575852608156315
+     },
+     "250k to 1M": {
+      "posts": 4342,
+      "coverage": 0.7920313219714418,
+      "width": 2.3147542149755895,
+      "median_bias": 0.04803468833097441
+     },
+     "1M or more": {
+      "posts": 2704,
+      "coverage": 0.790310650887574,
+      "width": 2.0501760278792185,
+      "median_bias": 0.06840940352018687
+     }
+    }
+   },
+   "final": {
+    "posts": 36967,
+    "creators": 2093,
+    "mean_bias_log": 0.06939338646172367,
+    "mean_bias_log_interval": [
+     0.04604483774169401,
+     0.09371216420826346
+    ],
+    "median_bias_log": 0.11857102650190594,
+    "mae_log": 0.6434844604706009,
+    "rmse_log": 0.9361769808019847,
+    "median_error_views": 136.3077582887904,
+    "mae_views": 64961.23002556178,
+    "coverage": 0.776557470176103,
+    "coverage_interval": [
+     0.768306563345342,
+     0.7848582639178601
+    ],
+    "below": 0.1573295101036059,
+    "above": 0.06611301972029107,
+    "width_log": 2.0601478811348883,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 15612,
+      "coverage": 0.7734435049961568,
+      "width": 1.9675368126630204,
+      "median_bias": 0.11708291919360996
+     },
+     "50k to 250k": {
+      "posts": 11894,
+      "coverage": 0.7727425592735834,
+      "width": 2.0425343994766934,
+      "median_bias": 0.1297888251703695
+     },
+     "250k to 1M": {
+      "posts": 5942,
+      "coverage": 0.78475260854931,
+      "width": 2.358548691631587,
+      "median_bias": 0.10009918775341978
+     },
+     "1M or more": {
+      "posts": 3519,
+      "coverage": 0.7894288150042625,
+      "width": 2.0266841516247944,
+      "median_bias": 0.12710119451487978
+     }
+    }
+   },
+   "final_later_posts": {
+    "posts": 34045,
+    "creators": 1883,
+    "mean_bias_log": 0.07124792668661561,
+    "mean_bias_log_interval": [
+     0.04680447313073738,
+     0.09732584279195262
+    ],
+    "median_bias_log": 0.1192628034883072,
+    "mae_log": 0.6386954819229109,
+    "rmse_log": 0.928243442161897,
+    "median_error_views": 133.0456999838891,
+    "mae_views": 62734.905860300474,
+    "coverage": 0.7768541636069908,
+    "coverage_interval": [
+     0.7683180530823807,
+     0.7855708861242526
+    ],
+    "below": 0.15749742987222792,
+    "above": 0.06564840652078131,
+    "width_log": 2.048754629093417,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 14447,
+      "coverage": 0.772824807918599,
+      "width": 1.9659608368614006,
+      "median_bias": 0.11779006511784887
+     },
+     "50k to 250k": {
+      "posts": 11289,
+      "coverage": 0.7740278146868633,
+      "width": 2.0365248842776085,
+      "median_bias": 0.12532039415758733
+     },
+     "250k to 1M": {
+      "posts": 5046,
+      "coverage": 0.7869599682917162,
+      "width": 2.348216865016474,
+      "median_bias": 0.11208024778180106
+     },
+     "1M or more": {
+      "posts": 3263,
+      "coverage": 0.7888446215139442,
+      "width": 1.9945398154660399,
+      "median_bias": 0.1249065387104105
+     }
+    }
+   },
+   "final_unseen_creators": {
+    "posts": 2922,
+    "creators": 210,
+    "mean_bias_log": 0.047785644519065945,
+    "mean_bias_log_interval": [
+     -0.012684658439416206,
+     0.11383652496366328
+    ],
+    "median_bias_log": 0.10993470140486344,
+    "mae_log": 0.699282124623958,
+    "rmse_log": 1.0240930029726427,
+    "median_error_views": 182.13672961145068,
+    "mae_views": 90900.72564716377,
+    "coverage": 0.7731006160164271,
+    "coverage_interval": [
+     0.7493500634969368,
+     0.7978533277910036
+    ],
+    "below": 0.15537303216974674,
+    "above": 0.07152635181382615,
+    "width_log": 2.1928936941916546,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 1165,
+      "coverage": 0.7811158798283262,
+      "width": 1.9870802653720376,
+      "median_bias": 0.11208389278312647
+     },
+     "50k to 250k": {
+      "posts": 605,
+      "coverage": 0.7487603305785124,
+      "width": 2.154668973166724,
+      "median_bias": 0.20943737381874744
+     },
+     "250k to 1M": {
+      "posts": 896,
+      "coverage": 0.7723214285714286,
+      "width": 2.416734402680536,
+      "median_bias": 0.04347965539520105
+     },
+     "1M or more": {
+      "posts": 256,
+      "coverage": 0.796875,
+      "width": 2.436398873835791,
+      "median_bias": 0.13986987420535563
+     }
+    }
+   }
+  },
+  "log-scale curve": {
+   "tuning_left_out_creators": {
+    "posts": 29907,
+    "creators": 1906,
+    "mean_bias_log": 0.0009685708256831026,
+    "mean_bias_log_interval": [
+     -0.030948521003758542,
+     0.0441642680480665
+    ],
+    "median_bias_log": 0.07622352147229843,
+    "mae_log": 0.6545430167969907,
+    "rmse_log": 0.9767033699445273,
+    "median_error_views": 73.35268430421388,
+    "mae_views": 65446.85437520403,
+    "coverage": 0.7835289397131107,
+    "coverage_interval": [
+     0.7739017203544339,
+     0.7917200591778388
+    ],
+    "below": 0.13645634801217107,
+    "above": 0.08001471227471829,
+    "width_log": 2.030507041690871,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 12636,
+      "coverage": 0.7906774295663185,
+      "width": 1.940058575825369,
+      "median_bias": 0.07442521694983523
+     },
+     "50k to 250k": {
+      "posts": 10225,
+      "coverage": 0.7755501222493888,
+      "width": 2.049055715588893,
+      "median_bias": 0.08476657528092957
+     },
+     "250k to 1M": {
+      "posts": 4342,
+      "coverage": 0.7842008291110087,
+      "width": 2.26432512496915,
+      "median_bias": 0.056372421711543455
+     },
+     "1M or more": {
+      "posts": 2704,
+      "coverage": 0.779215976331361,
+      "width": 2.007581193493728,
+      "median_bias": 0.07787212877527568
+     }
+    }
+   },
+   "final": {
+    "posts": 36967,
+    "creators": 2093,
+    "mean_bias_log": 0.06993170773642603,
+    "mean_bias_log_interval": [
+     0.04641286563270793,
+     0.09390609733401613
+    ],
+    "median_bias_log": 0.1233412112117965,
+    "mae_log": 0.645384728024016,
+    "rmse_log": 0.9375212353134356,
+    "median_error_views": 140.9973857935975,
+    "mae_views": 65038.33974098929,
+    "coverage": 0.7638163767684691,
+    "coverage_interval": [
+     0.7553786768870915,
+     0.7717394853729237
+    ],
+    "below": 0.16644574891119107,
+    "above": 0.06973787432033976,
+    "width_log": 2.0162356456475066,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 15612,
+      "coverage": 0.7605687932359724,
+      "width": 1.925598590344652,
+      "median_bias": 0.12054611467752491
+     },
+     "50k to 250k": {
+      "posts": 11894,
+      "coverage": 0.7602152345720531,
+      "width": 1.998997596918865,
+      "median_bias": 0.13221101990183282
+     },
+     "250k to 1M": {
+      "posts": 5942,
+      "coverage": 0.7694378996970717,
+      "width": 2.3082760163038682,
+      "median_bias": 0.10760462540543378
+     },
+     "1M or more": {
+      "posts": 3519,
+      "coverage": 0.7809036658141517,
+      "width": 1.983485198510969,
+      "median_bias": 0.13503233691857708
+     }
+    }
+   },
+   "final_later_posts": {
+    "posts": 34045,
+    "creators": 1883,
+    "mean_bias_log": 0.07191630206359012,
+    "mean_bias_log_interval": [
+     0.047947115774546877,
+     0.09773275397365942
+    ],
+    "median_bias_log": 0.12391410871119568,
+    "mae_log": 0.6406421429590397,
+    "rmse_log": 0.9294618582861081,
+    "median_error_views": 137.4421859432232,
+    "mae_views": 62795.73162947537,
+    "coverage": 0.7641650756351888,
+    "coverage_interval": [
+     0.7557719822941193,
+     0.7724604104612237
+    ],
+    "below": 0.16674988985166692,
+    "above": 0.06908503451314436,
+    "width_log": 2.0050852417875635,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 14447,
+      "coverage": 0.7596732885720219,
+      "width": 1.9240562066075417,
+      "median_bias": 0.12117552106617549
+     },
+     "50k to 250k": {
+      "posts": 11289,
+      "coverage": 0.7615377801399592,
+      "width": 1.993116175071235,
+      "median_bias": 0.12830265095619278
+     },
+     "250k to 1M": {
+      "posts": 5046,
+      "coverage": 0.7718985334918748,
+      "width": 2.2981644134928287,
+      "median_bias": 0.11828227815399504
+     },
+     "1M or more": {
+      "posts": 3263,
+      "coverage": 0.781182960465829,
+      "width": 1.9520260217390308,
+      "median_bias": 0.13496506643413705
+     }
+    }
+   },
+   "final_unseen_creators": {
+    "posts": 2922,
+    "creators": 210,
+    "mean_bias_log": 0.046808670820511794,
+    "mean_bias_log_interval": [
+     -0.01239296097775736,
+     0.11123388028706864
+    ],
+    "median_bias_log": 0.11175392758404074,
+    "mae_log": 0.7006418493577347,
+    "rmse_log": 1.0267713549248039,
+    "median_error_views": 185.96308843450657,
+    "mae_views": 91167.56395607887,
+    "coverage": 0.7597535934291582,
+    "coverage_interval": [
+     0.7348018814912013,
+     0.7850316601359645
+    ],
+    "below": 0.16290212183436004,
+    "above": 0.07734428473648186,
+    "width_log": 2.1461519698815086,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 1165,
+      "coverage": 0.7716738197424893,
+      "width": 1.9447254726193555,
+      "median_bias": 0.11022393133767727
+     },
+     "50k to 250k": {
+      "posts": 605,
+      "coverage": 0.7355371900826446,
+      "width": 2.1087420121881126,
+      "median_bias": 0.21541045290936345
+     },
+     "250k to 1M": {
+      "posts": 896,
+      "coverage": 0.7555803571428571,
+      "width": 2.3652214937419296,
+      "median_bias": 0.034693628839214216
+     },
+     "1M or more": {
+      "posts": 256,
+      "coverage": 0.77734375,
+      "width": 2.3844668149439157,
+      "median_bias": 0.14181804016074695
+     }
+    }
+   }
+  },
+  "quantile": {
+   "tuning_left_out_creators": {
+    "posts": 29907,
+    "creators": 1906,
+    "mean_bias_log": -0.07438936550213208,
+    "mean_bias_log_interval": [
+     -0.10568331748523438,
+     -0.03165439811899176
+    ],
+    "median_bias_log": 0.0,
+    "mae_log": 0.6484024428858308,
+    "rmse_log": 0.977106339138201,
+    "median_error_views": 0.0,
+    "mae_views": 64683.92921527608,
+    "coverage": 0.7997124419032333,
+    "coverage_interval": [
+     0.7903421418490032,
+     0.808160160586603
+    ],
+    "below": 0.10031096398836392,
+    "above": 0.09997659410840272,
+    "width_log": 2.012933998934559,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 12636,
+      "coverage": 0.8079297245963912,
+      "width": 1.9230671145803535,
+      "median_bias": 0.0001391499586569575
+     },
+     "50k to 250k": {
+      "posts": 10225,
+      "coverage": 0.7911002444987775,
+      "width": 2.030896832069826,
+      "median_bias": 0.010251545646561139
+     },
+     "250k to 1M": {
+      "posts": 4342,
+      "coverage": 0.8007830492860433,
+      "width": 2.2473269628930783,
+      "median_bias": -0.018020722436178097
+     },
+     "1M or more": {
+      "posts": 2704,
+      "coverage": 0.7921597633136095,
+      "width": 1.988582568603102,
+      "median_bias": -0.008865909633221255
+     }
+    }
+   },
+   "final": {
+    "posts": 36967,
+    "creators": 2093,
+    "mean_bias_log": -0.005260689286323926,
+    "mean_bias_log_interval": [
+     -0.028572013934606108,
+     0.018890137749338655
+    ],
+    "median_bias_log": 0.045377499925975395,
+    "mae_log": 0.6349801339343374,
+    "rmse_log": 0.9332524921621507,
+    "median_error_views": 37.39514235233759,
+    "mae_views": 64247.10646738087,
+    "coverage": 0.7872156247463954,
+    "coverage_interval": [
+     0.7792959672537411,
+     0.7953541855820355
+    ],
+    "below": 0.12375902832255796,
+    "above": 0.0890253469310466,
+    "width_log": 1.999416863562759,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 15612,
+      "coverage": 0.7850371509095567,
+      "width": 1.9087791645448255,
+      "median_bias": 0.04296735947963515
+     },
+     "50k to 250k": {
+      "posts": 11894,
+      "coverage": 0.7834202118715319,
+      "width": 1.982182292474498,
+      "median_bias": 0.054510578842240476
+     },
+     "250k to 1M": {
+      "posts": 5942,
+      "coverage": 0.7938404577583306,
+      "width": 2.2914539244870764,
+      "median_bias": 0.025973542951339704
+     },
+     "1M or more": {
+      "posts": 3519,
+      "coverage": 0.7985223074737141,
+      "width": 1.9666631066941773,
+      "median_bias": 0.05346659188313985
+     }
+    }
+   },
+   "final_later_posts": {
+    "posts": 34045,
+    "creators": 1883,
+    "mean_bias_log": -0.0034535860926567944,
+    "mean_bias_log_interval": [
+     -0.0275542857454681,
+     0.022577623596542085
+    ],
+    "median_bias_log": 0.046061002105161314,
+    "mae_log": 0.6300528174210998,
+    "rmse_log": 0.9251428989148288,
+    "median_error_views": 36.605073026083154,
+    "mae_views": 61966.51819587585,
+    "coverage": 0.7882214715817301,
+    "coverage_interval": [
+     0.7800746398896816,
+     0.7960690570281151
+    ],
+    "below": 0.12357174328095168,
+    "above": 0.08820678513731825,
+    "width_log": 1.9882667437691115,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 14447,
+      "coverage": 0.7843843012390116,
+      "width": 1.9072369957942013,
+      "median_bias": 0.04342931963428254
+     },
+     "50k to 250k": {
+      "posts": 11289,
+      "coverage": 0.7845690495172292,
+      "width": 1.9763012343756785,
+      "median_bias": 0.05018266167725982
+     },
+     "250k to 1M": {
+      "posts": 5046,
+      "coverage": 0.8000396353547364,
+      "width": 2.2813423216760373,
+      "median_bias": 0.03802106282658105
+     },
+     "1M or more": {
+      "posts": 3263,
+      "coverage": 0.7995709469813056,
+      "width": 1.9352039299222388,
+      "median_bias": 0.05137817559870861
+     }
+    }
+   },
+   "final_unseen_creators": {
+    "posts": 2922,
+    "creators": 210,
+    "mean_bias_log": -0.02631572974778777,
+    "mean_bias_log_interval": [
+     -0.08608048334875405,
+     0.038884033829480684
+    ],
+    "median_bias_log": 0.0380836667677433,
+    "mae_log": 0.6923896105576013,
+    "rmse_log": 1.0230124512822354,
+    "median_error_views": 52.19612623035698,
+    "mae_views": 90818.8476389716,
+    "coverage": 0.7754962354551677,
+    "coverage_interval": [
+     0.7515262974618855,
+     0.8003420545554969
+    ],
+    "below": 0.12594113620807665,
+    "above": 0.09856262833675565,
+    "width_log": 2.129329878064717,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 1165,
+      "coverage": 0.7931330472103004,
+      "width": 1.9279033808025636,
+      "median_bias": 0.03655882200130167
+     },
+     "50k to 250k": {
+      "posts": 605,
+      "coverage": 0.7619834710743801,
+      "width": 2.0919199203713204,
+      "median_bias": 0.13692320884449893
+     },
+     "250k to 1M": {
+      "posts": 896,
+      "coverage": 0.7589285714285714,
+      "width": 2.348399401925138,
+      "median_bias": -0.02827148411803737
+     },
+     "1M or more": {
+      "posts": 256,
+      "coverage": 0.78515625,
+      "width": 2.367644723127124,
+      "median_bias": 0.06703370151754784
+     }
+    }
+   }
+  },
+  "by creator size": {
+   "tuning_left_out_creators": {
+    "posts": 29907,
+    "creators": 1906,
+    "mean_bias_log": -0.07444749527992112,
+    "mean_bias_log_interval": [
+     -0.10538330782394546,
+     -0.032217735932853625
+    ],
+    "median_bias_log": -0.0011177962802721986,
+    "mae_log": 0.6486596738258018,
+    "rmse_log": 0.9773686274943096,
+    "median_error_views": -0.5907221058005199,
+    "mae_views": 64725.92106833062,
+    "coverage": 0.8000802487711907,
+    "coverage_interval": [
+     0.7906699235314575,
+     0.8086713326524091
+    ],
+    "below": 0.10776741231149899,
+    "above": 0.09215233891731033,
+    "width_log": 2.030450530452744,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 12636,
+      "coverage": 0.8009654954099399,
+      "width": 1.9106485674980385,
+      "median_bias": -0.001340846910003718
+     },
+     "50k to 250k": {
+      "posts": 10225,
+      "coverage": 0.7988264058679707,
+      "width": 2.084259468363222,
+      "median_bias": 0.0017266796596787648
+     },
+     "250k to 1M": {
+      "posts": 4342,
+      "coverage": 0.8000921234454169,
+      "width": 2.255926010852176,
+      "median_bias": -0.0042853601855769585
+     },
+     "1M or more": {
+      "posts": 2704,
+      "coverage": 0.8006656804733728,
+      "width": 2.0247577338058074,
+      "median_bias": -0.0034894416068217762
+     }
+    }
+   },
+   "final": {
+    "posts": 36967,
+    "creators": 2093,
+    "mean_bias_log": -0.004877266892288016,
+    "mean_bias_log_interval": [
+     -0.028211029211736238,
+     0.01925739604572627
+    ],
+    "median_bias_log": 0.04499397336319931,
+    "mae_log": 0.6349824586348327,
+    "rmse_log": 0.9330956297890022,
+    "median_error_views": 38.2932276511325,
+    "mae_views": 64295.80641769853,
+    "coverage": 0.7856466578299565,
+    "coverage_interval": [
+     0.7775866023626865,
+     0.7937543077479062
+    ],
+    "below": 0.13298347174506991,
+    "above": 0.08136987042497362,
+    "width_log": 2.016816311431268,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 15612,
+      "coverage": 0.7738278247501922,
+      "width": 1.8961233411127196,
+      "median_bias": 0.04282820952097821
+     },
+     "50k to 250k": {
+      "posts": 11894,
+      "coverage": 0.7933411804271061,
+      "width": 2.0404628366446547,
+      "median_bias": 0.044259033195679365
+     },
+     "250k to 1M": {
+      "posts": 5942,
+      "coverage": 0.7896331201615617,
+      "width": 2.2955907083569023,
+      "median_bias": 0.04399426538751783
+     },
+     "1M or more": {
+      "posts": 3519,
+      "coverage": 0.8053424268258028,
+      "width": 2.001621487672541,
+      "median_bias": 0.062332501516361105
+     }
+    }
+   },
+   "final_later_posts": {
+    "posts": 34045,
+    "creators": 1883,
+    "mean_bias_log": -0.0033912559328856027,
+    "mean_bias_log_interval": [
+     -0.027202412054863147,
+     0.022534368656099073
+    ],
+    "median_bias_log": 0.04537522542781958,
+    "mae_log": 0.6300946957980198,
+    "rmse_log": 0.9250359772417329,
+    "median_error_views": 37.12542117196076,
+    "mae_views": 62024.6392919492,
+    "coverage": 0.7866940813629021,
+    "coverage_interval": [
+     0.7781545739461004,
+     0.7947186217405349
+    ],
+    "below": 0.1329123219268615,
+    "above": 0.08039359671023645,
+    "width_log": 2.0061850630950735,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 14447,
+      "coverage": 0.7730324634872292,
+      "width": 1.894581137563166,
+      "median_bias": 0.04329016967562557
+     },
+     "50k to 250k": {
+      "posts": 11289,
+      "coverage": 0.7945787935158118,
+      "width": 2.034581414797025,
+      "median_bias": 0.039931116030698766
+     },
+     "250k to 1M": {
+      "posts": 5046,
+      "coverage": 0.7950852160126833,
+      "width": 2.2854791055458636,
+      "median_bias": 0.05604178526275913
+     },
+     "1M or more": {
+      "posts": 3263,
+      "coverage": 0.8069261415874962,
+      "width": 1.9701623109006026,
+      "median_bias": 0.06024408523192981
+     }
+    }
+   },
+   "final_unseen_creators": {
+    "posts": 2922,
+    "creators": 210,
+    "mean_bias_log": -0.022191176239603178,
+    "mean_bias_log_interval": [
+     -0.08208069265717387,
+     0.043079254652244645
+    ],
+    "median_bias_log": 0.040523310244939145,
+    "mae_log": 0.6919310848426675,
+    "rmse_log": 1.0223285166845975,
+    "median_error_views": 61.952315058884025,
+    "mae_views": 90757.77931165336,
+    "coverage": 0.7734428473648186,
+    "coverage_interval": [
+     0.7500798539920697,
+     0.7978595898783014
+    ],
+    "below": 0.13381245722108145,
+    "above": 0.09274469541409994,
+    "width_log": 2.1406838164298176,
+    "coverage_by_size": {
+     "10k to 50k": {
+      "posts": 1165,
+      "coverage": 0.7836909871244635,
+      "width": 1.9152479889070586,
+      "median_bias": 0.036419672042644735
+     },
+     "50k to 250k": {
+      "posts": 605,
+      "coverage": 0.7702479338842976,
+      "width": 2.150207251913902,
+      "median_bias": 0.12667166319793777
+     },
+     "250k to 1M": {
+      "posts": 896,
+      "coverage": 0.7589285714285714,
+      "width": 2.352536185794964,
+      "median_bias": -0.010250761681859344
+     },
+     "1M or more": {
+      "posts": 256,
+      "coverage": 0.78515625,
+      "width": 2.402603104105488,
+      "median_bias": 0.07589961115076907
+     }
+    }
+   }
+  }
+ },
+ "plan_dates": {
+  "existing": {
+   "fitted": {
+    "k": 1.0,
+    "w": 0.0
+   },
+   "tuning_already_calibrated_here": {
+    "forecasts": 16170,
+    "creators": 1543,
+    "dates": 4,
+    "expected_over_earned_all": 0.9232627902898046,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0569661128979708,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.157868498932342,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.0484586367996356,
+    "median_of_expected_minus_earned": 3232.119450194692,
+    "share_where_expected_is_above_earned": 0.7369202226345084,
+    "mae_views": 152167.79186262665,
+    "mae_capped": 126032.74974759882,
+    "rmse_capped": 885565.680805126,
+    "mae_log": 1.233899884033536,
+    "coverage": 0.8,
+    "coverage_interval": [
+     0.7891703624792877,
+     0.8109780465423672
+    ],
+    "median_width_times_usual": 3.154721956581655,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 7368,
+      "coverage": 0.7999457111834962,
+      "expected_over_capped_earned": 1.1046821096949218
+     },
+     "50k to 250k": {
+      "forecasts": 5244,
+      "coverage": 0.7921434019832189,
+      "expected_over_capped_earned": 0.9966411184822965
+     },
+     "250k to 1M": {
+      "forecasts": 2418,
+      "coverage": 0.8196856906534326,
+      "expected_over_capped_earned": 1.0249218898635457
+     },
+     "1M or more": {
+      "forecasts": 1140,
+      "coverage": 0.7947368421052632,
+      "expected_over_capped_earned": 1.085273958148158
+     }
+    }
+   },
+   "final": {
+    "forecasts": 21396,
+    "creators": 1688,
+    "dates": 5,
+    "expected_over_earned_all": 0.8663244624528512,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.084225685149427,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.3661943370577754,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.1840403988538037,
+    "median_of_expected_minus_earned": 3423.074802380815,
+    "share_where_expected_is_above_earned": 0.7542998691344176,
+    "mae_views": 170835.99267372582,
+    "mae_capped": 126354.36092012703,
+    "rmse_capped": 1700300.887940706,
+    "mae_log": 1.1648861576661036,
+    "coverage": 0.8024397083567022,
+    "coverage_interval": [
+     0.792644301017163,
+     0.8130566424502347
+    ],
+    "median_width_times_usual": 3.0261592954313277,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 9321,
+      "coverage": 0.8106426349104173,
+      "expected_over_capped_earned": 1.226062053206537
+     },
+     "50k to 250k": {
+      "forecasts": 6909,
+      "coverage": 0.785786655087567,
+      "expected_over_capped_earned": 1.1272647744546949
+     },
+     "250k to 1M": {
+      "forecasts": 3537,
+      "coverage": 0.806615776081425,
+      "expected_over_capped_earned": 1.1554126467334518
+     },
+     "1M or more": {
+      "forecasts": 1629,
+      "coverage": 0.8170656844689994,
+      "expected_over_capped_earned": 1.03304547285518
+     }
+    }
+   },
+   "final_fitting_creators_first_five_dates": {
+    "forecasts": 4938,
+    "creators": 383,
+    "dates": 5,
+    "expected_over_earned_all": 0.5197979706845794,
+    "expected_over_earned_results_capped_at_12_times_usual": 0.7667336136951227,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.2835700970800688,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.2337798391290236,
+    "median_of_expected_minus_earned": 3511.1230192891016,
+    "share_where_expected_is_above_earned": 0.7573916565411097,
+    "mae_views": 295717.9700664533,
+    "mae_capped": 177356.24993684606,
+    "rmse_capped": 3431567.158512262,
+    "mae_log": 1.0476970013098603,
+    "coverage": 0.8023491292021061,
+    "coverage_interval": [
+     0.7827324144156225,
+     0.8219943355900056
+    ],
+    "median_width_times_usual": 2.707286996644222,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 2094,
+      "coverage": 0.8190066857688634,
+      "expected_over_capped_earned": 1.2982906383296633
+     },
+     "50k to 250k": {
+      "forecasts": 1731,
+      "coverage": 0.7706528018486424,
+      "expected_over_capped_earned": 1.3554257872961133
+     },
+     "250k to 1M": {
+      "forecasts": 804,
+      "coverage": 0.8208955223880597,
+      "expected_over_capped_earned": 1.2797482939377973
+     },
+     "1M or more": {
+      "forecasts": 309,
+      "coverage": 0.8187702265372169,
+      "expected_over_capped_earned": 0.5865352452675384
+     }
+    }
+   }
+  },
+  "bias corrected": {
+   "fitted": {
+    "k": 0.9461041255695681,
+    "w": 0.0
+   },
+   "tuning_left_out_creators": {
+    "forecasts": 16170,
+    "creators": 1543,
+    "dates": 4,
+    "expected_over_earned_all": 0.8826164862331418,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0104335693423547,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.0980475528026303,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 0.9856590851932525,
+    "median_of_expected_minus_earned": 2619.999626537545,
+    "share_where_expected_is_above_earned": 0.716573902288188,
+    "mae_views": 151781.54318747093,
+    "mae_capped": 125646.50107244312,
+    "rmse_capped": 927492.9717437779,
+    "mae_log": 1.2098419244365655,
+    "coverage": 0.8,
+    "coverage_interval": [
+     0.7891703624792877,
+     0.8109780465423672
+    ],
+    "median_width_times_usual": 3.154721956581655,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 7368,
+      "coverage": 0.7999457111834962,
+      "expected_over_capped_earned": 1.0491623856567902
+     },
+     "50k to 250k": {
+      "forecasts": 5244,
+      "coverage": 0.7921434019832189,
+      "expected_over_capped_earned": 0.9351692366520589
+     },
+     "250k to 1M": {
+      "forecasts": 2418,
+      "coverage": 0.8196856906534326,
+      "expected_over_capped_earned": 0.9676365544969312
+     },
+     "1M or more": {
+      "forecasts": 1140,
+      "coverage": 0.7947368421052632,
+      "expected_over_capped_earned": 1.0487894236235404
+     }
+    }
+   },
+   "final": {
+    "forecasts": 21396,
+    "creators": 1688,
+    "dates": 5,
+    "expected_over_earned_all": 0.8196331480084811,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0257903937683646,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.2925620986201423,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.1202255061966206,
+    "median_of_expected_minus_earned": 2773.2681453083956,
+    "share_where_expected_is_above_earned": 0.732192933258553,
+    "mae_views": 165834.00881644996,
+    "mae_capped": 121352.37706285117,
+    "rmse_capped": 1707514.1820465578,
+    "mae_log": 1.137950660980879,
+    "coverage": 0.8024397083567022,
+    "coverage_interval": [
+     0.792644301017163,
+     0.8130566424502347
+    ],
+    "median_width_times_usual": 3.0261592954313277,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 9321,
+      "coverage": 0.8106426349104173,
+      "expected_over_capped_earned": 1.159982366743
+     },
+     "50k to 250k": {
+      "forecasts": 6909,
+      "coverage": 0.785786655087567,
+      "expected_over_capped_earned": 1.0665098537208355
+     },
+     "250k to 1M": {
+      "forecasts": 3537,
+      "coverage": 0.806615776081425,
+      "expected_over_capped_earned": 1.0931406718097725
+     },
+     "1M or more": {
+      "forecasts": 1629,
+      "coverage": 0.8170656844689994,
+      "expected_over_capped_earned": 0.9773685837692511
+     }
+    }
+   },
+   "final_fitting_creators_first_five_dates": {
+    "forecasts": 4938,
+    "creators": 383,
+    "dates": 5,
+    "expected_over_earned_all": 0.49178300452737006,
+    "expected_over_earned_results_capped_at_12_times_usual": 0.725409835129819,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.2143909643051845,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.167284195844527,
+    "median_of_expected_minus_earned": 2750.578141101931,
+    "share_where_expected_is_above_earned": 0.733697853381936,
+    "mae_views": 291574.00490766676,
+    "mae_capped": 173212.28477805966,
+    "rmse_capped": 3453034.7453730097,
+    "mae_log": 1.0205395643651796,
+    "coverage": 0.8023491292021061,
+    "coverage_interval": [
+     0.7827324144156225,
+     0.8219943355900056
+    ],
+    "median_width_times_usual": 2.707286996644222,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 2094,
+      "coverage": 0.8190066857688634,
+      "expected_over_capped_earned": 1.2283181291120422
+     },
+     "50k to 250k": {
+      "forecasts": 1731,
+      "coverage": 0.7706528018486424,
+      "expected_over_capped_earned": 1.2823739292642329
+     },
+     "250k to 1M": {
+      "forecasts": 804,
+      "coverage": 0.8208955223880597,
+      "expected_over_capped_earned": 1.2107751405851663
+     },
+     "1M or more": {
+      "forecasts": 309,
+      "coverage": 0.8187702265372169,
+      "expected_over_capped_earned": 0.5549234153395766
+     }
+    }
+   }
+  },
+  "log-scale line": {
+   "fitted": {
+    "k": 1.0,
+    "w": 0.0,
+    "a": [
+     1.043471725433537,
+     -1.3085052177117786
+    ],
+    "sm": 1.8892268030120023
+   },
+   "tuning_left_out_creators": {
+    "forecasts": 16170,
+    "creators": 1543,
+    "dates": 4,
+    "expected_over_earned_all": 0.8861548322536797,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.014484324857198,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.0632681720267756,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 0.9407473487505176,
+    "median_of_expected_minus_earned": 1068.234070590562,
+    "share_where_expected_is_above_earned": 0.6309833024118738,
+    "mae_views": 154088.10996327054,
+    "mae_capped": 127953.06784824269,
+    "rmse_capped": 1039558.2187809563,
+    "mae_log": 1.1452426645563196,
+    "coverage": 0.8,
+    "coverage_interval": [
+     0.7891703624792877,
+     0.8109780465423672
+    ],
+    "median_width_times_usual": 3.154721956581655,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 7368,
+      "coverage": 0.7999457111834962,
+      "expected_over_capped_earned": 0.9126447126161945
+     },
+     "50k to 250k": {
+      "forecasts": 5244,
+      "coverage": 0.7921434019832189,
+      "expected_over_capped_earned": 0.8573883881988121
+     },
+     "250k to 1M": {
+      "forecasts": 2418,
+      "coverage": 0.8196856906534326,
+      "expected_over_capped_earned": 0.9354240381447477
+     },
+     "1M or more": {
+      "forecasts": 1140,
+      "coverage": 0.7947368421052632,
+      "expected_over_capped_earned": 1.1041609464576407
+     }
+    }
+   },
+   "final": {
+    "forecasts": 21396,
+    "creators": 1688,
+    "dates": 5,
+    "expected_over_earned_all": 0.8160003760229884,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0212438931607162,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.2520510630868784,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.072281491993311,
+    "median_of_expected_minus_earned": 1223.4890656253704,
+    "share_where_expected_is_above_earned": 0.6484856982613573,
+    "mae_views": 165948.06544181265,
+    "mae_capped": 121466.43368821382,
+    "rmse_capped": 1691649.812932025,
+    "mae_log": 1.0680741091297214,
+    "coverage": 0.8024397083567022,
+    "coverage_interval": [
+     0.792644301017163,
+     0.8130566424502347
+    ],
+    "median_width_times_usual": 3.0261592954313277,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 9321,
+      "coverage": 0.8106426349104173,
+      "expected_over_capped_earned": 1.0026329416761135
+     },
+     "50k to 250k": {
+      "forecasts": 6909,
+      "coverage": 0.785786655087567,
+      "expected_over_capped_earned": 0.9835020288150464
+     },
+     "250k to 1M": {
+      "forecasts": 3537,
+      "coverage": 0.806615776081425,
+      "expected_over_capped_earned": 1.0625756990991628
+     },
+     "1M or more": {
+      "forecasts": 1629,
+      "coverage": 0.8170656844689994,
+      "expected_over_capped_earned": 1.0121518832451577
+     }
+    }
+   },
+   "final_fitting_creators_first_five_dates": {
+    "forecasts": 4938,
+    "creators": 383,
+    "dates": 5,
+    "expected_over_earned_all": 0.49736911130312933,
+    "expected_over_earned_results_capped_at_12_times_usual": 0.7336496822939469,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.1541474068082502,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.104321461112851,
+    "median_of_expected_minus_earned": 1067.5804863738108,
+    "share_where_expected_is_above_earned": 0.6362899959497772,
+    "mae_views": 291653.1422397112,
+    "mae_capped": 173291.42211010403,
+    "rmse_capped": 3412151.724759824,
+    "mae_log": 0.9516490840499313,
+    "coverage": 0.8023491292021061,
+    "coverage_interval": [
+     0.7827324144156225,
+     0.8219943355900056
+    ],
+    "median_width_times_usual": 2.707286996644222,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 2094,
+      "coverage": 0.8190066857688634,
+      "expected_over_capped_earned": 1.0853821627082796
+     },
+     "50k to 250k": {
+      "forecasts": 1731,
+      "coverage": 0.7706528018486424,
+      "expected_over_capped_earned": 1.164074331432021
+     },
+     "250k to 1M": {
+      "forecasts": 804,
+      "coverage": 0.8208955223880597,
+      "expected_over_capped_earned": 1.1555092268183467
+     },
+     "1M or more": {
+      "forecasts": 309,
+      "coverage": 0.8187702265372169,
+      "expected_over_capped_earned": 0.5935513530917698
+     }
+    }
+   }
+  },
+  "quantile": {
+   "fitted": {
+    "k": 1.0,
+    "w": 0.0,
+    "q": [
+     0.07196277938978439,
+     -0.08743984319308476
+    ]
+   },
+   "tuning_left_out_creators": {
+    "forecasts": 16170,
+    "creators": 1543,
+    "dates": 4,
+    "expected_over_earned_all": 0.9232627902898046,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0569661128979708,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.157868498932342,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.0484586367996356,
+    "median_of_expected_minus_earned": 3232.119450194692,
+    "share_where_expected_is_above_earned": 0.7369202226345084,
+    "mae_views": 152167.79186262665,
+    "mae_capped": 126032.74974759882,
+    "rmse_capped": 885565.680805126,
+    "mae_log": 1.233899884033536,
+    "coverage": 0.8001855287569574,
+    "coverage_interval": [
+     0.7888210244933482,
+     0.8110930809626755
+    ],
+    "median_width_times_usual": 2.8846930609245276,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 7368,
+      "coverage": 0.8033387622149837,
+      "expected_over_capped_earned": 1.1046821096949218
+     },
+     "50k to 250k": {
+      "forecasts": 5244,
+      "coverage": 0.790045766590389,
+      "expected_over_capped_earned": 0.9966411184822965
+     },
+     "250k to 1M": {
+      "forecasts": 2418,
+      "coverage": 0.8188585607940446,
+      "expected_over_capped_earned": 1.0249218898635457
+     },
+     "1M or more": {
+      "forecasts": 1140,
+      "coverage": 0.7868421052631579,
+      "expected_over_capped_earned": 1.085273958148158
+     }
+    }
+   },
+   "final": {
+    "forecasts": 21396,
+    "creators": 1688,
+    "dates": 5,
+    "expected_over_earned_all": 0.8663244624528512,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.084225685149427,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.3661943370577754,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.1840403988538037,
+    "median_of_expected_minus_earned": 3423.074802380815,
+    "share_where_expected_is_above_earned": 0.7542998691344176,
+    "mae_views": 170835.99267372582,
+    "mae_capped": 126354.36092012703,
+    "rmse_capped": 1700300.887940706,
+    "mae_log": 1.1648861576661036,
+    "coverage": 0.8051504954197046,
+    "coverage_interval": [
+     0.795078931787544,
+     0.8156952528091949
+    ],
+    "median_width_times_usual": 2.767755181260494,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 9321,
+      "coverage": 0.8141830275721489,
+      "expected_over_capped_earned": 1.226062053206537
+     },
+     "50k to 250k": {
+      "forecasts": 6909,
+      "coverage": 0.7869445650600666,
+      "expected_over_capped_earned": 1.1272647744546949
+     },
+     "250k to 1M": {
+      "forecasts": 3537,
+      "coverage": 0.8088775798699462,
+      "expected_over_capped_earned": 1.1554126467334518
+     },
+     "1M or more": {
+      "forecasts": 1629,
+      "coverage": 0.8225905463474524,
+      "expected_over_capped_earned": 1.03304547285518
+     }
+    }
+   },
+   "final_fitting_creators_first_five_dates": {
+    "forecasts": 4938,
+    "creators": 383,
+    "dates": 5,
+    "expected_over_earned_all": 0.5197979706845794,
+    "expected_over_earned_results_capped_at_12_times_usual": 0.7667336136951227,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.2835700970800688,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.2337798391290236,
+    "median_of_expected_minus_earned": 3511.1230192891016,
+    "share_where_expected_is_above_earned": 0.7573916565411097,
+    "mae_views": 295717.9700664533,
+    "mae_capped": 177356.24993684606,
+    "rmse_capped": 3431567.158512262,
+    "mae_log": 1.0476970013098603,
+    "coverage": 0.8047792628594572,
+    "coverage_interval": [
+     0.7857238563975496,
+     0.8236161598198964
+    ],
+    "median_width_times_usual": 2.472136257099517,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 2094,
+      "coverage": 0.8185291308500477,
+      "expected_over_capped_earned": 1.2982906383296633
+     },
+     "50k to 250k": {
+      "forecasts": 1731,
+      "coverage": 0.7781629116117851,
+      "expected_over_capped_earned": 1.3554257872961133
+     },
+     "250k to 1M": {
+      "forecasts": 804,
+      "coverage": 0.8171641791044776,
+      "expected_over_capped_earned": 1.2797482939377973
+     },
+     "1M or more": {
+      "forecasts": 309,
+      "coverage": 0.8284789644012945,
+      "expected_over_capped_earned": 0.5865352452675384
+     }
+    }
+   }
+  },
+  "by creator size": {
+   "fitted": {
+    "k": 1.0,
+    "w": 0.0,
+    "b": {
+     "1": 0.9052377975743342,
+     "2": 1.0033702016256547,
+     "3": 0.9756841081159231,
+     "4": 0.9214263297226222
+    },
+    "wb": {
+     "1": 0.00025899977439918393,
+     "2": 0.020972727815019312,
+     "3": -0.05649661987046873,
+     "4": 0.015598819224026284
+    }
+   },
+   "tuning_left_out_creators": {
+    "forecasts": 16170,
+    "creators": 1543,
+    "dates": 4,
+    "expected_over_earned_all": 0.8972044869393366,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0271341475131046,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.1179569142472292,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 0.9962995004946825,
+    "median_of_expected_minus_earned": 2622.0449071211933,
+    "share_where_expected_is_above_earned": 0.7136672850958565,
+    "mae_views": 156695.83816982253,
+    "mae_capped": 130560.7960547947,
+    "rmse_capped": 987712.2607529528,
+    "mae_log": 1.2109699061006705,
+    "coverage": 0.7989486703772418,
+    "coverage_interval": [
+     0.7883399018896021,
+     0.809741239538418
+    ],
+    "median_width_times_usual": 3.1555747287795404,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 7368,
+      "coverage": 0.8003528773072747,
+      "expected_over_capped_earned": 1.0041681816015267
+     },
+     "50k to 250k": {
+      "forecasts": 5244,
+      "coverage": 0.7990083905415714,
+      "expected_over_capped_earned": 1.0070431460735734
+     },
+     "250k to 1M": {
+      "forecasts": 2418,
+      "coverage": 0.7969396195202647,
+      "expected_over_capped_earned": 0.9971301449630595
+     },
+     "1M or more": {
+      "forecasts": 1140,
+      "coverage": 0.793859649122807,
+      "expected_over_capped_earned": 1.0490908289753864
+     }
+    }
+   },
+   "final": {
+    "forecasts": 21396,
+    "creators": 1688,
+    "dates": 5,
+    "expected_over_earned_all": 0.8205977141611412,
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0269975712671724,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.3010294199780088,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.1346774936027604,
+    "median_of_expected_minus_earned": 2809.570406984327,
+    "share_where_expected_is_above_earned": 0.7313516545148626,
+    "mae_views": 165946.8826926271,
+    "mae_capped": 121465.2509390283,
+    "rmse_capped": 1711653.5016751797,
+    "mae_log": 1.1386299705036418,
+    "coverage": 0.8010843148252009,
+    "coverage_interval": [
+     0.791349996019128,
+     0.8117532128667158
+    ],
+    "median_width_times_usual": 3.0206617638747497,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 9321,
+      "coverage": 0.8108572041626435,
+      "expected_over_capped_earned": 1.1098777127341517
+     },
+     "50k to 250k": {
+      "forecasts": 6909,
+      "coverage": 0.795339412360689,
+      "expected_over_capped_earned": 1.1310638840301053
+     },
+     "250k to 1M": {
+      "forecasts": 3537,
+      "coverage": 0.7766468758835171,
+      "expected_over_capped_earned": 1.127317757733986
+     },
+     "1M or more": {
+      "forecasts": 1629,
+      "coverage": 0.8225905463474524,
+      "expected_over_capped_earned": 0.951875298489519
+     }
+    }
+   },
+   "final_fitting_creators_first_five_dates": {
+    "forecasts": 4938,
+    "creators": 383,
+    "dates": 5,
+    "expected_over_earned_all": 0.4909227730199263,
+    "expected_over_earned_results_capped_at_12_times_usual": 0.7241409413489371,
+    "expected_over_earned_dropping_top_1_percent_of_RESULTS": 1.230228036114116,
+    "expected_over_earned_dropping_top_1_percent_of_FORECASTS": 1.1812601763007209,
+    "median_of_expected_minus_earned": 2889.647672030219,
+    "share_where_expected_is_above_earned": 0.733697853381936,
+    "mae_views": 292162.4755527181,
+    "mae_capped": 173800.75542311097,
+    "rmse_capped": 3463514.9377154335,
+    "mae_log": 1.023748553461821,
+    "coverage": 0.8009315512353179,
+    "coverage_interval": [
+     0.780975697090827,
+     0.8206255339457669
+    ],
+    "median_width_times_usual": 2.6985413971008887,
+    "by_size": {
+     "10k to 50k": {
+      "forecasts": 2094,
+      "coverage": 0.8190066857688634,
+      "expected_over_capped_earned": 1.1752617580529208
+     },
+     "50k to 250k": {
+      "forecasts": 1731,
+      "coverage": 0.7839399191218949,
+      "expected_over_capped_earned": 1.359993845487913
+     },
+     "250k to 1M": {
+      "forecasts": 804,
+      "coverage": 0.7835820895522388,
+      "expected_over_capped_earned": 1.248630072783574
+     },
+     "1M or more": {
+      "forecasts": 309,
+      "coverage": 0.8187702265372169,
+      "expected_over_capped_earned": 0.5404490182998258
+     }
+    }
+   }
+  }
+ },
+ "how_high_do_forecasts_run": {
+  "practice": {
+   "all creators": {
+    "everyone": {
+     "views, results capped at 12 times usual": {
+      "value": 1.0569661128979708,
+      "low": 0.8852421000032409,
+      "high": 1.272734522767685,
+      "forecasts": 16170,
+      "creators": 1543
+     },
+     "in multiples of each creator's usual": {
+      "value": 1.0835914624596383,
+      "low": 1.0394341974751995,
+      "high": 1.1313876898108723,
+      "forecasts": 16170,
+      "creators": 1543
+     },
+     "views, nothing capped": {
+      "value": 0.9232627902898046,
+      "low": 0.7600067615857397,
+      "high": 1.1302844613882799,
+      "forecasts": 16170,
+      "creators": 1543
+     },
+     "share_of_results_the_cap_touches": 0.0313543599257885
+    },
+    "without ST-1499": {
+     "views, results capped at 12 times usual": {
+      "value": 1.054333104693773,
+      "low": 0.8784721140741785,
+      "high": 1.270659419484957,
+      "forecasts": 16164,
+      "creators": 1542
+     },
+     "in multiples of each creator's usual": {
+      "value": 1.083261513307823,
+      "low": 1.0396336800344017,
+      "high": 1.1301514693990489,
+      "forecasts": 16164,
+      "creators": 1542
+     },
+     "views, nothing capped": {
+      "value": 0.9207198110305645,
+      "low": 0.7559675928025015,
+      "high": 1.123344425633865,
+      "forecasts": 16164,
+      "creators": 1542
+     },
+     "share_of_results_the_cap_touches": 0.031365998515219005
+    }
+   },
+   "fit the headset brief, five dates": {
+    "everyone": {
+     "views, results capped at 12 times usual": {
+      "value": 1.1165192622477667,
+      "low": 1.007935771221987,
+      "high": 1.2265305235820976,
+      "forecasts": 3858,
+      "creators": 371
+     },
+     "in multiples of each creator's usual": {
+      "value": 1.1390143092440967,
+      "low": 1.0542385608715612,
+      "high": 1.2343629440746553,
+      "forecasts": 3858,
+      "creators": 371
+     },
+     "views, nothing capped": {
+      "value": 1.076284638099365,
+      "low": 0.9523227000219007,
+      "high": 1.202949435785158,
+      "forecasts": 3858,
+      "creators": 371
+     },
+     "share_of_results_the_cap_touches": 0.0199585277345775
+    },
+    "without ST-1499": {
+     "views, results capped at 12 times usual": {
+      "value": 1.1005761741883757,
+      "low": 0.996597479249262,
+      "high": 1.207481303100811,
+      "forecasts": 3852,
+      "creators": 370
+     },
+     "in multiples of each creator's usual": {
+      "value": 1.137632043942919,
+      "low": 1.0513948793014212,
+      "high": 1.225497344358882,
+      "forecasts": 3852,
+      "creators": 370
+     },
+     "views, nothing capped": {
+      "value": 1.060409322585608,
+      "low": 0.9405331618032674,
+      "high": 1.1793358121588726,
+      "forecasts": 3852,
+      "creators": 370
+     },
+     "share_of_results_the_cap_touches": 0.01998961578400831
+    }
+   }
+  },
+  "final": {
+   "all creators": {
+    "everyone": {
+     "views, results capped at 12 times usual": {
+      "value": 1.084225685149427,
+      "low": 0.8742964853453445,
+      "high": 1.3154147473541,
+      "forecasts": 21396,
+      "creators": 1688
+     },
+     "in multiples of each creator's usual": {
+      "value": 1.151847802275928,
+      "low": 1.1087560604689146,
+      "high": 1.1952564946111777,
+      "forecasts": 21396,
+      "creators": 1688
+     },
+     "views, nothing capped": {
+      "value": 0.8663244624528512,
+      "low": 0.6166677058977881,
+      "high": 1.187325186687631,
+      "forecasts": 21396,
+      "creators": 1688
+     },
+     "share_of_results_the_cap_touches": 0.026406805010282294
+    },
+    "without ST-1499": {
+     "views, results capped at 12 times usual": {
+      "value": 1.2361594454725398,
+      "low": 1.1435660130750593,
+      "high": 1.3436005662510964,
+      "forecasts": 21381,
+      "creators": 1687
+     },
+     "in multiples of each creator's usual": {
+      "value": 1.1537944519217949,
+      "low": 1.1108600909517983,
+      "high": 1.1991902370589382,
+      "forecasts": 21381,
+      "creators": 1687
+     },
+     "views, nothing capped": {
+      "value": 1.0953081649749583,
+      "low": 0.9866544177796367,
+      "high": 1.2186661920355408,
+      "forecasts": 21381,
+      "creators": 1687
+     },
+     "share_of_results_the_cap_touches": 0.026191478415415557
+    }
+   },
+   "fit the headset brief, five dates": {
+    "everyone": {
+     "views, results capped at 12 times usual": {
+      "value": 0.7667336136951227,
+      "low": 0.5613249618752703,
+      "high": 1.3014388031556707,
+      "forecasts": 4938,
+      "creators": 383
+     },
+     "in multiples of each creator's usual": {
+      "value": 1.1604892883771223,
+      "low": 1.0757668858841334,
+      "high": 1.2478956764130185,
+      "forecasts": 4938,
+      "creators": 383
+     },
+     "views, nothing capped": {
+      "value": 0.5197979706845794,
+      "low": 0.338948782039975,
+      "high": 1.2458005785033008,
+      "forecasts": 4938,
+      "creators": 383
+     },
+     "share_of_results_the_cap_touches": 0.020048602673147023
+    },
+    "without ST-1499": {
+     "views, results capped at 12 times usual": {
+      "value": 1.23116269647808,
+      "low": 1.1465418695302922,
+      "high": 1.3268279003505807,
+      "forecasts": 4923,
+      "creators": 382
+     },
+     "in multiples of each creator's usual": {
+      "value": 1.1695667716543154,
+      "low": 1.0862139309333323,
+      "high": 1.257644108830247,
+      "forecasts": 4923,
+      "creators": 382
+     },
+     "views, nothing capped": {
+      "value": 1.166906112208264,
+      "low": 1.0662151571811156,
+      "high": 1.2703366409635874,
+      "forecasts": 4923,
+      "creators": 382
+     },
+     "share_of_results_the_cap_touches": 0.01909404834450538
+    }
+   }
+  }
+ },
+ "without_the_one_237_million_post": {
+  "rows_left_out": 3,
+  "expected_over_earned_in_views_nothing_capped": 1.0064821084116007
+ },
+ "scale": {
+  "fitted_on_practice": 0.9461041255695681,
+  "low": 0.7987287847451731,
+  "high": 1.1371133049854847,
+  "verdict": "the interval includes 1 and the squared error gets worse on left-out creators, so no scale is adopted"
+ },
+ "what_trimming_does_to_a_perfect_forecast": {
+  "final": {
+   "a_perfect_forecast": 1.2873846813047014,
+   "range": [
+    1.133098760632057,
+    1.5509894801605113
+   ],
+   "ours": 1.2964208871765608
+  },
+  "check_on_practice": {
+   "a_perfect_forecast": 1.3230591204473958,
+   "range": [
+    1.1516789695185232,
+    1.4874948083502668
+   ],
+   "ours": 1.229618754995138
+  },
+  "note": "one post, results capped on both sides, residuals drawn within five groups of forecast size"
+ }
+}

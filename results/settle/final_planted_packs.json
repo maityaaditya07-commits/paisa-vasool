@@ -1,0 +1,177 @@
+[
+ {
+  "round": "planted",
+  "date": "2019-08-04",
+  "doubts": [
+   {
+    "creator": "GA-1202",
+    "index": 1202,
+    "price_per_post": 12000,
+    "posts_in_plan": 3,
+    "spend": 36000,
+    "standing": "in the plan now",
+    "influencer_intel": {
+     "usual_result": 242880,
+     "expected": 826996,
+     "low": 197142,
+     "high": 999977,
+     "for_posts": 3,
+     "value_rank": 1,
+     "of": 324
+    },
+    "trend_scout": {
+     "score": -0.085,
+     "topics": [
+      {
+       "topic": "memes",
+       "growth_compared_with_typical_topic": 0.85
+      },
+      {
+       "topic": "trolling",
+       "growth_compared_with_typical_topic": 0.95
+      },
+      {
+       "topic": "drama",
+       "growth_compared_with_typical_topic": 0.98
+      }
+     ]
+    },
+    "campaign_auditor": {
+     "risk": 0.56,
+     "suspects": "deleted posts",
+     "evidence": [
+      "the longest silence lasted 432 days, 37% of the history we can see",
+      "that is 8.4 times this creator's usual longest pause"
+     ]
+    },
+    "plan_total_expected": {
+     "if_backed": 7580984,
+     "if_capped_at_one_post": 7116693,
+     "if_dropped": 6895117,
+     "change_if_capped": -464291,
+     "change_if_dropped": -685867
+    }
+   }
+  ]
+ },
+ {
+  "round": "planted",
+  "date": "2019-08-11",
+  "doubts": [
+   {
+    "creator": "GA-0468",
+    "index": 468,
+    "price_per_post": 120000,
+    "posts_in_plan": 0,
+    "spend": 0,
+    "standing": "enters the plan only if the other doubtful creators are left out",
+    "influencer_intel": {
+     "usual_result": 435280,
+     "expected": 444536,
+     "low": 225053,
+     "high": 785325,
+     "for_posts": 1,
+     "value_rank": 15,
+     "of": 333
+    },
+    "trend_scout": {
+     "score": -0.016,
+     "topics": [
+      {
+       "topic": "mobile",
+       "growth_compared_with_typical_topic": 0.95
+      },
+      {
+       "topic": "pubg mobile",
+       "growth_compared_with_typical_topic": 0.95
+      },
+      {
+       "topic": "phone",
+       "growth_compared_with_typical_topic": 0.98
+      }
+     ]
+    },
+    "campaign_auditor": {
+     "risk": 0.53,
+     "suspects": "a burst of inflated results",
+     "evidence": [
+      "4 posts inside two weeks got about 7.4 times the views of the posts around them",
+      "the like rate on every one of them was at least 70% lower than usual"
+     ]
+    },
+    "plan_total_expected": {
+     "if_backed": 10284326,
+     "if_capped_at_one_post": 10284326,
+     "if_dropped": 10284326,
+     "change_if_capped": 0,
+     "change_if_dropped": 0
+    }
+   }
+  ]
+ },
+ {
+  "round": "planted",
+  "date": "2019-08-18",
+  "doubts": [
+   {
+    "creator": "GA-2318",
+    "index": 2318,
+    "price_per_post": 120000,
+    "posts_in_plan": 2,
+    "spend": 240000,
+    "standing": "in the plan now",
+    "influencer_intel": {
+     "usual_result": 636580,
+     "expected": 1261271,
+     "low": 454578,
+     "high": 2469835,
+     "for_posts": 2,
+     "value_rank": 10,
+     "of": 332
+    },
+    "trend_scout": {
+     "score": -0.004,
+     "topics": [
+      {
+       "topic": "mobile",
+       "growth_compared_with_typical_topic": 0.97
+      },
+      {
+       "topic": "pubg mobile",
+       "growth_compared_with_typical_topic": 1.01
+      },
+      {
+       "topic": "ipad",
+       "growth_compared_with_typical_topic": 1.0
+      }
+     ]
+    },
+    "campaign_auditor": {
+     "risk": 0.72,
+     "suspects": "deleted posts",
+     "evidence": [
+      "the longest silence lasted 213 days, 39% of the history we can see",
+      "that is 7.9 times this creator's usual longest pause"
+     ]
+    },
+    "plan_total_expected": {
+     "if_backed": 7483793,
+     "if_capped_at_one_post": 7466917,
+     "if_dropped": 7441194,
+     "change_if_capped": -16876,
+     "change_if_dropped": -42599
+    }
+   }
+  ]
+ },
+ {
+  "round": "planted",
+  "date": "2019-08-25",
+  "doubts": []
+ },
+ {
+  "round": "planted",
+  "date": "2019-09-01",
+  "doubts": []
+ }
+]

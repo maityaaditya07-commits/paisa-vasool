@@ -1,0 +1,23 @@
+{
+ "hundred_tampered_plans": {
+  "note": "the brief's three kinds only, which is what the locked Auditor was built for",
+  "views_per_plan": {
+   "original": 57420262.6,
+   "wider Auditor": 57365194.93
+  },
+  "rupees_to_tampered_per_plan": {
+   "original": 46920.0,
+   "wider Auditor": 70760.0
+  },
+  "difference_in_views": -55067.67,
+  "standard_error": 28469.311552968946,
+  "wider_better": 17,
+  "wider_worse": 33,
+  "same": 50
+ },
+ "untouched_creator_dates_flagged_among_creators_neither_trained_on": {
+  "creator_dates": 492,
+  "original": 15,
+  "wider Auditor": 16
+ }
+}

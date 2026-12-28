@@ -1,0 +1,241 @@
+{
+ "pool": 764,
+ "draws": [
+  {
+   "seed": 9000,
+   "caught": 8,
+   "baseline": 2,
+   "burst": 1,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 1
+  },
+  {
+   "seed": 9001,
+   "caught": 9,
+   "baseline": 1,
+   "burst": 2,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 0
+  },
+  {
+   "seed": 9002,
+   "caught": 8,
+   "baseline": 2,
+   "burst": 1,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 1
+  },
+  {
+   "seed": 9003,
+   "caught": 9,
+   "baseline": 1,
+   "burst": 2,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 0
+  },
+  {
+   "seed": 9004,
+   "caught": 9,
+   "baseline": 1,
+   "burst": 2,
+   "baseline_burst": 0,
+   "gap": 3,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 0
+  },
+  {
+   "seed": 9005,
+   "caught": 8,
+   "baseline": 2,
+   "burst": 1,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 0
+  },
+  {
+   "seed": 9006,
+   "caught": 9,
+   "baseline": 2,
+   "burst": 3,
+   "baseline_burst": 0,
+   "gap": 2,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 1
+  },
+  {
+   "seed": 9007,
+   "caught": 8,
+   "baseline": 2,
+   "burst": 1,
+   "baseline_burst": 2,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 0
+  },
+  {
+   "seed": 9008,
+   "caught": 7,
+   "baseline": 2,
+   "burst": 1,
+   "baseline_burst": 0,
+   "gap": 2,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 2
+  },
+  {
+   "seed": 9009,
+   "caught": 9,
+   "baseline": 1,
+   "burst": 2,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 0
+  },
+  {
+   "seed": 9010,
+   "caught": 9,
+   "baseline": 2,
+   "burst": 2,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 1
+  },
+  {
+   "seed": 9011,
+   "caught": 9,
+   "baseline": 1,
+   "burst": 2,
+   "baseline_burst": 0,
+   "gap": 3,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 0
+  },
+  {
+   "seed": 9012,
+   "caught": 8,
+   "baseline": 3,
+   "burst": 1,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 2
+  },
+  {
+   "seed": 9013,
+   "caught": 9,
+   "baseline": 2,
+   "burst": 3,
+   "baseline_burst": 0,
+   "gap": 2,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 1
+  },
+  {
+   "seed": 9014,
+   "caught": 8,
+   "baseline": 1,
+   "burst": 1,
+   "baseline_burst": 0,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 4,
+   "baseline_swap": 1
+  },
+  {
+   "seed": 9015,
+   "caught": 9,
+   "baseline": 1,
+   "burst": 3,
+   "baseline_burst": 0,
+   "gap": 3,
+   "baseline_gap": 0,
+   "swap": 3,
+   "baseline_swap": 1
+  },
+  {
+   "seed": 9016,
+   "caught": 9,
+   "baseline": 4,
+   "burst": 2,
+   "baseline_burst": 1,
+   "gap": 3,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 2
+  },
+  {
+   "seed": 9017,
+   "caught": 9,
+   "baseline": 3,
+   "burst": 2,
+   "baseline_burst": 0,
+   "gap": 3,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 2
+  },
+  {
+   "seed": 9018,
+   "caught": 7,
+   "baseline": 3,
+   "burst": 1,
+   "baseline_burst": 1,
+   "gap": 2,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 1
+  },
+  {
+   "seed": 9019,
+   "caught": 9,
+   "baseline": 4,
+   "burst": 2,
+   "baseline_burst": 2,
+   "gap": 3,
+   "baseline_gap": 1,
+   "swap": 4,
+   "baseline_swap": 1
+  }
+ ],
+ "mean": {
+  "caught": 8.5,
+  "baseline": 2.0,
+  "burst": 1.75,
+  "baseline_burst": 0.7,
+  "gap": 2.8,
+  "baseline_gap": 0.45,
+  "swap": 3.95,
+  "baseline_swap": 0.85
+ },
+ "mean_without_likes": {
+  "caught": 7.4,
+  "burst": 0.45,
+  "gap": 2.95,
+  "swap": 4.0
+ }
+}

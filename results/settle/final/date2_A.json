@@ -1,0 +1,53 @@
+{
+ "plan_date": "2019-08-11",
+ "creators": [
+  {
+   "creator": "GA-0468",
+   "price_per_post": 120000,
+   "posts_in_plan": 0,
+   "spend": 0,
+   "standing": "enters the plan only if the other doubtful creators are left out",
+   "influencer_intel": {
+    "usual_result": 435280,
+    "expected": 444536,
+    "low": 225053,
+    "high": 785325,
+    "for_posts": 1,
+    "value_rank": 15,
+    "of": 333
+   },
+   "trend_scout": {
+    "score": -0.016,
+    "topics": [
+     {
+      "topic": "mobile",
+      "growth_compared_with_typical_topic": 0.95
+     },
+     {
+      "topic": "pubg mobile",
+      "growth_compared_with_typical_topic": 0.95
+     },
+     {
+      "topic": "phone",
+      "growth_compared_with_typical_topic": 0.98
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.53,
+    "suspects": "a burst of inflated results",
+    "evidence": [
+     "4 posts inside two weeks got about 7.4 times the views of the posts around them",
+     "the like rate on every one of them was at least 70% lower than usual"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 10284326,
+    "if_capped_at_one_post": 10284326,
+    "if_dropped": 10284326,
+    "change_if_capped": 0,
+    "change_if_dropped": 0
+   }
+  }
+ ]
+}

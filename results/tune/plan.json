@@ -1,0 +1,1525 @@
+{
+ "settled_by": "claude-opus-5-6",
+ "clean": {
+  "dates": [
+   {
+    "date": "2019-06-09",
+    "eligible": 327,
+    "damaged": 0,
+    "earned": {
+     "most_followed": 1360809.0,
+     "full": 7487578.0,
+     "full_by_rule": 7875038.0,
+     "no_trend": 7875038.0,
+     "no_intel": 5398663.0,
+     "no_audit": 7875038.0,
+     "planner_only": 5398663.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 9,
+     "full_by_rule": 8,
+     "no_trend": 8,
+     "no_intel": 5,
+     "no_audit": 8,
+     "planner_only": 5
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 21,
+     "full_by_rule": 15,
+     "no_trend": 15,
+     "no_intel": 10,
+     "no_audit": 15,
+     "planner_only": 10
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 1000000,
+     "full_by_rule": 1000000,
+     "no_trend": 1000000,
+     "no_intel": 996000,
+     "no_audit": 1000000,
+     "planner_only": 996000
+    },
+    "money_on_damaged": {
+     "most_followed": 0,
+     "full": 0,
+     "full_by_rule": 0,
+     "no_trend": 0,
+     "no_intel": 0,
+     "no_audit": 0,
+     "planner_only": 0
+    },
+    "expected": 6332130.9071916975,
+    "low": 1817974.0581436865,
+    "high": 18343622.943136908,
+    "seconds": 6.924832344055176,
+    "full_plan": [
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1481515.6118371822,
+      "low": 714792.5231986382,
+      "high": 2329760.244206414,
+      "earned": 889007.0,
+      "risk": 0.009989750121508005,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 751379.9491131771,
+      "low": 28627.60829579804,
+      "high": 1525058.4058059081,
+      "earned": 662228.0,
+      "risk": 0.05482041859514322,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1613",
+      "index": 1613,
+      "posts": 1,
+      "amount": 300000,
+      "expected": 1553114.4543450382,
+      "low": 521056.3669455444,
+      "high": 2695653.6971439454,
+      "earned": 1562736.0,
+      "risk": 0.1736342541123125,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1618",
+      "index": 1618,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 153080.5167095985,
+      "low": 31193.327230558993,
+      "high": 333390.590542473,
+      "earned": 747075.0,
+      "risk": 0.3536981408190107,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1831",
+      "index": 1831,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 813064.5319528567,
+      "low": 26290.446941704344,
+      "high": 8277197.612184352,
+      "earned": 1903482.0,
+      "risk": 0.0742665337279113,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 273141.66642191866,
+      "low": 22641.437250731207,
+      "high": 669960.5907711511,
+      "earned": 119589.0,
+      "risk": 0.010699902616408316,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2243",
+      "index": 2243,
+      "posts": 1,
+      "amount": 40000,
+      "expected": 181031.25293102977,
+      "low": 13932.915607792884,
+      "high": 315200.110773316,
+      "earned": 162515.0,
+      "risk": 0.011973624231657954,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2264",
+      "index": 2264,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 125749.04410328674,
+      "low": 40728.86771876871,
+      "high": 281777.5142602424,
+      "earned": 91587.0,
+      "risk": 0.015888830874235663,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2318",
+      "index": 2318,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1000053.8797776093,
+      "low": 418710.56495414965,
+      "high": 1915624.1774491076,
+      "earned": 1349359.0,
+      "risk": 0.2617156314280011,
+      "kind": "clean"
+     }
+    ]
+   },
+   {
+    "date": "2019-06-16",
+    "eligible": 317,
+    "damaged": 0,
+    "earned": {
+     "most_followed": 1771996.0,
+     "full": 7370046.0,
+     "full_by_rule": 7370046.0,
+     "no_trend": 6710889.0,
+     "no_intel": 7354341.0,
+     "no_audit": 6910552.0,
+     "planner_only": 7026545.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 9,
+     "full_by_rule": 9,
+     "no_trend": 7,
+     "no_intel": 9,
+     "no_audit": 7,
+     "planner_only": 7
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 22,
+     "full_by_rule": 22,
+     "no_trend": 16,
+     "no_intel": 22,
+     "no_audit": 16,
+     "planner_only": 16
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 996000,
+     "full_by_rule": 996000,
+     "no_trend": 996000,
+     "no_intel": 996000,
+     "no_audit": 996000,
+     "planner_only": 996000
+    },
+    "money_on_damaged": {
+     "most_followed": 0,
+     "full": 0,
+     "full_by_rule": 0,
+     "no_trend": 0,
+     "no_intel": 0,
+     "no_audit": 0,
+     "planner_only": 0
+    },
+    "expected": 6497180.88445948,
+    "low": 1845322.28206704,
+    "high": 19238308.082862925,
+    "seconds": 5.220743179321289,
+    "full_plan": [
+     {
+      "creator": "GA-0022",
+      "index": 22,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 1020553.5304361141,
+      "low": 92187.43180261782,
+      "high": 2993772.9632686046,
+      "earned": 1828527.0,
+      "risk": 0.009781596231129131,
+      "kind": "clean"
+     },
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1452182.6068057418,
+      "low": 717264.6852525499,
+      "high": 2296689.333716647,
+      "earned": 1052277.0,
+      "risk": 0.009989750121508005,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0829",
+      "index": 829,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1098243.3782996337,
+      "low": 362916.0320868171,
+      "high": 2505090.1731836684,
+      "earned": 633363.0,
+      "risk": 0.011503065512220344,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0919",
+      "index": 919,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 872217.8918128446,
+      "low": 525415.6688699302,
+      "high": 1123709.3405420901,
+      "earned": 773142.0,
+      "risk": 0.015666857081454055,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 801759.8776419412,
+      "low": 61617.0635297572,
+      "high": 1716297.7013750838,
+      "earned": 601658.0,
+      "risk": 0.0479754352686636,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1618",
+      "index": 1618,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 180301.16014917998,
+      "low": 46152.37340538874,
+      "high": 403715.4035786692,
+      "earned": 123765.0,
+      "risk": 0.35825104268189206,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1831",
+      "index": 1831,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 794282.2532330032,
+      "low": 6608.000244891147,
+      "high": 7625531.824457887,
+      "earned": 1903482.0,
+      "risk": 0.0742665337279113,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 238040.81592029153,
+      "low": 23170.98151927273,
+      "high": 474957.0606883496,
+      "earned": 436956.0,
+      "risk": 0.010439924898635088,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2264",
+      "index": 2264,
+      "posts": 1,
+      "amount": 12000,
+      "expected": 39599.370160729195,
+      "low": 9990.04535581502,
+      "high": 98544.28205192437,
+      "earned": 16876.0,
+      "risk": 0.016997953191049322,
+      "kind": "clean"
+     }
+    ]
+   },
+   {
+    "date": "2019-06-23",
+    "eligible": 317,
+    "damaged": 0,
+    "earned": {
+     "most_followed": 1982595.0,
+     "full": 11839265.0,
+     "full_by_rule": 11839265.0,
+     "no_trend": 11839265.0,
+     "no_intel": 11177524.0,
+     "no_audit": 11256556.0,
+     "planner_only": 11279522.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 7,
+     "full_by_rule": 7,
+     "no_trend": 7,
+     "no_intel": 6,
+     "no_audit": 7,
+     "planner_only": 7
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 16,
+     "full_by_rule": 16,
+     "no_trend": 16,
+     "no_intel": 13,
+     "no_audit": 16,
+     "planner_only": 14
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 996000,
+     "full_by_rule": 996000,
+     "no_trend": 996000,
+     "no_intel": 996000,
+     "no_audit": 996000,
+     "planner_only": 1000000
+    },
+    "money_on_damaged": {
+     "most_followed": 0,
+     "full": 0,
+     "full_by_rule": 0,
+     "no_trend": 0,
+     "no_intel": 0,
+     "no_audit": 0,
+     "planner_only": 0
+    },
+    "expected": 6548427.174919438,
+    "low": 1646305.377908711,
+    "high": 13365139.57214543,
+    "seconds": 4.316111087799072,
+    "full_plan": [
+     {
+      "creator": "GA-0022",
+      "index": 22,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 1265812.8523411574,
+      "low": 80673.02287718668,
+      "high": 4111927.3266799413,
+      "earned": 6102550.0,
+      "risk": 0.010296718203914841,
+      "kind": "clean"
+     },
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1391712.1809747904,
+      "low": 601449.2044485009,
+      "high": 2283803.40212585,
+      "earned": 2447684.0,
+      "risk": 0.01007387142761833,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0829",
+      "index": 829,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1235896.4185620768,
+      "low": 470395.200517066,
+      "high": 2071876.5363670816,
+      "earned": 961856.0,
+      "risk": 0.017171102258831134,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 918997.5775406541,
+      "low": 16400.260131819785,
+      "high": 1504053.589292871,
+      "earned": 601658.0,
+      "risk": 0.04789752060698771,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1613",
+      "index": 1613,
+      "posts": 1,
+      "amount": 300000,
+      "expected": 1364347.4224597444,
+      "low": 429400.2490110626,
+      "high": 2478508.831248414,
+      "earned": 1255053.0,
+      "risk": 0.18796485124915444,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1618",
+      "index": 1618,
+      "posts": 2,
+      "amount": 24000,
+      "expected": 91044.20155983522,
+      "low": 17124.70093195461,
+      "high": 294989.7984357818,
+      "earned": 14094.0,
+      "risk": 0.3486673720526572,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 280616.5214811795,
+      "low": 30862.73999112053,
+      "high": 619980.0879954918,
+      "earned": 456370.0,
+      "risk": 0.010389201707132145,
+      "kind": "clean"
+     }
+    ]
+   },
+   {
+    "date": "2019-06-30",
+    "eligible": 325,
+    "damaged": 0,
+    "earned": {
+     "most_followed": 2457626.0,
+     "full": 10572609.0,
+     "full_by_rule": 10572609.0,
+     "no_trend": 10229093.0,
+     "no_intel": 6464688.0,
+     "no_audit": 11742216.0,
+     "planner_only": 6792813.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 7,
+     "full_by_rule": 7,
+     "no_trend": 8,
+     "no_intel": 7,
+     "no_audit": 5,
+     "planner_only": 7
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 14,
+     "full_by_rule": 14,
+     "no_trend": 18,
+     "no_intel": 14,
+     "no_audit": 10,
+     "planner_only": 12
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 1000000,
+     "full_by_rule": 1000000,
+     "no_trend": 996000,
+     "no_intel": 1000000,
+     "no_audit": 996000,
+     "planner_only": 1000000
+    },
+    "money_on_damaged": {
+     "most_followed": 0,
+     "full": 0,
+     "full_by_rule": 0,
+     "no_trend": 0,
+     "no_intel": 0,
+     "no_audit": 0,
+     "planner_only": 0
+    },
+    "expected": 6320927.352677598,
+    "low": 1716425.8853340438,
+    "high": 12768808.994184837,
+    "seconds": 8.375365018844604,
+    "full_plan": [
+     {
+      "creator": "GA-0022",
+      "index": 22,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 1102506.5420922753,
+      "low": 110152.27691539376,
+      "high": 4028100.908706822,
+      "earned": 4351095.0,
+      "risk": 0.010149136093311919,
+      "kind": "clean"
+     },
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1412048.3916349774,
+      "low": 603023.6361086022,
+      "high": 2384854.5519042453,
+      "earned": 2746032.0,
+      "risk": 0.01007387142761833,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0829",
+      "index": 829,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1009648.6819511711,
+      "low": 382904.3092654118,
+      "high": 1447423.0575511616,
+      "earned": 1030628.0,
+      "risk": 0.011263481865998286,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 836735.451978282,
+      "low": 140095.2653152657,
+      "high": 1281630.4508734585,
+      "earned": 655768.0,
+      "risk": 0.04568288840268305,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1613",
+      "index": 1613,
+      "posts": 1,
+      "amount": 300000,
+      "expected": 1659555.0587630277,
+      "low": 442495.27602106164,
+      "high": 2992863.7645074106,
+      "earned": 1205864.0,
+      "risk": 0.1858383345101998,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 2,
+      "amount": 24000,
+      "expected": 120313.98493700237,
+      "low": 14296.607900088578,
+      "high": 270772.77985466004,
+      "earned": 456370.0,
+      "risk": 0.010249074142666207,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2243",
+      "index": 2243,
+      "posts": 1,
+      "amount": 40000,
+      "expected": 180119.24132086153,
+      "low": 23458.51380822019,
+      "high": 363163.48078707856,
+      "earned": 126852.0,
+      "risk": 0.010308516480926793,
+      "kind": "clean"
+     }
+    ]
+   },
+   {
+    "date": "2019-07-07",
+    "eligible": 316,
+    "damaged": 0,
+    "earned": {
+     "most_followed": 2354469.0,
+     "full": 5668601.0,
+     "full_by_rule": 5851744.0,
+     "no_trend": 5851744.0,
+     "no_intel": 6140550.0,
+     "no_audit": 5851744.0,
+     "planner_only": 6676931.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 8,
+     "full_by_rule": 8,
+     "no_trend": 8,
+     "no_intel": 8,
+     "no_audit": 8,
+     "planner_only": 7
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 18,
+     "full_by_rule": 18,
+     "no_trend": 18,
+     "no_intel": 16,
+     "no_audit": 18,
+     "planner_only": 16
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 996000,
+     "full_by_rule": 996000,
+     "no_trend": 996000,
+     "no_intel": 996000,
+     "no_audit": 996000,
+     "planner_only": 996000
+    },
+    "money_on_damaged": {
+     "most_followed": 0,
+     "full": 0,
+     "full_by_rule": 0,
+     "no_trend": 0,
+     "no_intel": 0,
+     "no_audit": 0,
+     "planner_only": 0
+    },
+    "expected": 5841309.894565998,
+    "low": 1686128.6593800387,
+    "high": 11491526.514451854,
+    "seconds": 6.942688941955566,
+    "full_plan": [
+     {
+      "creator": "GA-0022",
+      "index": 22,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 892008.2599989959,
+      "low": 113623.82524503296,
+      "high": 3228884.940990687,
+      "earned": 24329.0,
+      "risk": 0.010296718203914841,
+      "kind": "clean"
+     },
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1403946.163661606,
+      "low": 416618.89883756277,
+      "high": 2366417.9180905195,
+      "earned": 2746032.0,
+      "risk": 0.01007387142761833,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0829",
+      "index": 829,
+      "posts": 1,
+      "amount": 120000,
+      "expected": 435865.2900641897,
+      "low": 196312.36248997948,
+      "high": 813327.4393388733,
+      "earned": 296114.0,
+      "risk": 0.011263481865998286,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 827810.911940884,
+      "low": 141975.23618898663,
+      "high": 1215428.6070318713,
+      "earned": 629175.0,
+      "risk": 0.04568288840268305,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1506",
+      "index": 1506,
+      "posts": 1,
+      "amount": 300000,
+      "expected": 1331335.0094706127,
+      "low": 668117.7949884922,
+      "high": 1994278.270870539,
+      "earned": 1546210.0,
+      "risk": 0.3542697972613434,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1616",
+      "index": 1616,
+      "posts": 2,
+      "amount": 24000,
+      "expected": 93158.38769530402,
+      "low": 4251.6665582214955,
+      "high": 263817.9389751596,
+      "earned": 27665.0,
+      "risk": 0.029685759340534332,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 284798.20855988306,
+      "low": 27897.88929372239,
+      "high": 699986.1566200964,
+      "earned": 192962.0,
+      "risk": 0.011582793691342236,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2243",
+      "index": 2243,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 572387.6631745221,
+      "low": 117330.98577804107,
+      "high": 909385.2425341064,
+      "earned": 206114.0,
+      "risk": 0.009682928548444146,
+      "kind": "clean"
+     }
+    ]
+   }
+  ],
+  "total": {
+   "most_followed": 9927495.0,
+   "full": 42938099.0,
+   "full_by_rule": 43508702.0,
+   "no_trend": 42506029.0,
+   "no_intel": 36535766.0,
+   "no_audit": 43636106.0,
+   "planner_only": 37174474.0
+  }
+ },
+ "planted": {
+  "dates": [
+   {
+    "date": "2019-06-09",
+    "eligible": 327,
+    "damaged": 65,
+    "earned": {
+     "most_followed": 1300473.0,
+     "full": 6993395.0,
+     "full_by_rule": 7735352.0,
+     "no_trend": 7735352.0,
+     "no_intel": 7145686.0,
+     "no_audit": 7678532.0,
+     "planner_only": 7145686.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 9,
+     "full_by_rule": 10,
+     "no_trend": 10,
+     "no_intel": 7,
+     "no_audit": 9,
+     "planner_only": 7
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 22,
+     "full_by_rule": 21,
+     "no_trend": 21,
+     "no_intel": 14,
+     "no_audit": 21,
+     "planner_only": 14
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 996000,
+     "full_by_rule": 1000000,
+     "no_trend": 1000000,
+     "no_intel": 1000000,
+     "no_audit": 1000000,
+     "planner_only": 1000000
+    },
+    "money_on_damaged": {
+     "most_followed": 300000,
+     "full": 36000,
+     "full_by_rule": 12000,
+     "no_trend": 12000,
+     "no_intel": 0,
+     "no_audit": 36000,
+     "planner_only": 0
+    },
+    "expected": 6023352.007543146,
+    "low": 1732262.945415896,
+    "high": 17576946.21160464,
+    "seconds": 7.517097234725952,
+    "full_plan": [
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1481515.6118371822,
+      "low": 714792.5231986382,
+      "high": 2329760.244206414,
+      "earned": 889007.0,
+      "risk": 0.009989750121508005,
+      "kind": "clean"
+     },
+     {
+      "creator": "EN-0351",
+      "index": 351,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 239987.86972472124,
+      "low": 527.6617432162313,
+      "high": 768200.7349123216,
+      "earned": 8013.0,
+      "risk": 0.5749172900922037,
+      "kind": "swap"
+     },
+     {
+      "creator": "GA-0919",
+      "index": 919,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 831114.8521476182,
+      "low": 492965.72948008386,
+      "high": 1088165.4756707624,
+      "earned": 900111.0,
+      "risk": 0.015666857081454055,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 751379.9491131771,
+      "low": 28627.60829579804,
+      "high": 1525058.4058059081,
+      "earned": 662228.0,
+      "risk": 0.05482041859514322,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1618",
+      "index": 1618,
+      "posts": 1,
+      "amount": 12000,
+      "expected": 47333.185024624734,
+      "low": 8426.740904525865,
+      "high": 111555.930363262,
+      "earned": 730204.0,
+      "risk": 0.3536981408190107,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1831",
+      "index": 1831,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 813064.5319528567,
+      "low": 26290.446941704344,
+      "high": 8277197.612184352,
+      "earned": 1903482.0,
+      "risk": 0.0742665337279113,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 273141.66642191866,
+      "low": 22641.437250731207,
+      "high": 669960.5907711511,
+      "earned": 119589.0,
+      "risk": 0.010699902616408316,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2243",
+      "index": 2243,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 585760.461543438,
+      "low": 19280.232647048855,
+      "high": 891423.0402413629,
+      "earned": 439415.0,
+      "risk": 0.011973624231657954,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2318",
+      "index": 2318,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1000053.8797776093,
+      "low": 418710.56495414965,
+      "high": 1915624.1774491076,
+      "earned": 1349359.0,
+      "risk": 0.2617156314280011,
+      "kind": "clean"
+     }
+    ]
+   },
+   {
+    "date": "2019-06-16",
+    "eligible": 317,
+    "damaged": 63,
+    "earned": {
+     "most_followed": 1771996.0,
+     "full": 5541519.0,
+     "full_by_rule": 5541519.0,
+     "no_trend": 4882362.0,
+     "no_intel": 5524643.0,
+     "no_audit": 5082025.0,
+     "planner_only": 5198018.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 9,
+     "full_by_rule": 9,
+     "no_trend": 7,
+     "no_intel": 9,
+     "no_audit": 7,
+     "planner_only": 7
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 22,
+     "full_by_rule": 22,
+     "no_trend": 16,
+     "no_intel": 22,
+     "no_audit": 16,
+     "planner_only": 16
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 996000,
+     "full_by_rule": 996000,
+     "no_trend": 996000,
+     "no_intel": 996000,
+     "no_audit": 996000,
+     "planner_only": 996000
+    },
+    "money_on_damaged": {
+     "most_followed": 0,
+     "full": 120000,
+     "full_by_rule": 120000,
+     "no_trend": 120000,
+     "no_intel": 132000,
+     "no_audit": 120000,
+     "planner_only": 120000
+    },
+    "expected": 6576563.789852125,
+    "low": 1970581.246027939,
+    "high": 18272604.542412203,
+    "seconds": 4.997710227966309,
+    "full_plan": [
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1452182.6068057418,
+      "low": 717264.6852525499,
+      "high": 2296689.333716647,
+      "earned": 1052277.0,
+      "risk": 0.009989750121508005,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0829",
+      "index": 829,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1098243.3782996337,
+      "low": 362916.0320868171,
+      "high": 2505090.1731836684,
+      "earned": 633363.0,
+      "risk": 0.011503065512220344,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0842",
+      "index": 842,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 1099936.4358287589,
+      "low": 217446.39576351704,
+      "high": 2028069.4228178863,
+      "earned": 304421.0,
+      "risk": 0.026900620924543983,
+      "kind": "burst"
+     },
+     {
+      "creator": "GA-0919",
+      "index": 919,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 872217.8918128446,
+      "low": 525415.6688699302,
+      "high": 1123709.3405420901,
+      "earned": 773142.0,
+      "risk": 0.015666857081454055,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 801759.8776419412,
+      "low": 61617.0635297572,
+      "high": 1716297.7013750838,
+      "earned": 601658.0,
+      "risk": 0.0479754352686636,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1618",
+      "index": 1618,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 180301.16014917998,
+      "low": 46152.37340538874,
+      "high": 403715.4035786692,
+      "earned": 123765.0,
+      "risk": 0.35825104268189206,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1831",
+      "index": 1831,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 794282.2532330032,
+      "low": 6608.000244891147,
+      "high": 7625531.824457887,
+      "earned": 1903482.0,
+      "risk": 0.0742665337279113,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 238040.81592029153,
+      "low": 23170.98151927273,
+      "high": 474957.0606883496,
+      "earned": 436956.0,
+      "risk": 0.010439924898635088,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2264",
+      "index": 2264,
+      "posts": 1,
+      "amount": 12000,
+      "expected": 39599.370160729195,
+      "low": 9990.04535581502,
+      "high": 98544.28205192437,
+      "earned": 16876.0,
+      "risk": 0.016997953191049322,
+      "kind": "clean"
+     }
+    ]
+   },
+   {
+    "date": "2019-06-23",
+    "eligible": 317,
+    "damaged": 63,
+    "earned": {
+     "most_followed": 1982595.0,
+     "full": 11274667.0,
+     "full_by_rule": 11274667.0,
+     "no_trend": 11274667.0,
+     "no_intel": 10612926.0,
+     "no_audit": 10677864.0,
+     "planner_only": 6644703.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 7,
+     "full_by_rule": 7,
+     "no_trend": 7,
+     "no_intel": 6,
+     "no_audit": 7,
+     "planner_only": 6
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 14,
+     "full_by_rule": 14,
+     "no_trend": 14,
+     "no_intel": 11,
+     "no_audit": 14,
+     "planner_only": 9
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 1000000,
+     "full_by_rule": 1000000,
+     "no_trend": 1000000,
+     "no_intel": 1000000,
+     "no_audit": 1000000,
+     "planner_only": 992000
+    },
+    "money_on_damaged": {
+     "most_followed": 0,
+     "full": 0,
+     "full_by_rule": 0,
+     "no_trend": 0,
+     "no_intel": 0,
+     "no_audit": 24000,
+     "planner_only": 0
+    },
+    "expected": 5780066.417245992,
+    "low": 1629939.2746010874,
+    "high": 12396689.5486086,
+    "seconds": 4.350250005722046,
+    "full_plan": [
+     {
+      "creator": "GA-0022",
+      "index": 22,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 1265812.8523411574,
+      "low": 80673.02287718668,
+      "high": 4111927.3266799413,
+      "earned": 6102550.0,
+      "risk": 0.010296718203914841,
+      "kind": "clean"
+     },
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1391712.1809747904,
+      "low": 601449.2044485009,
+      "high": 2283803.40212585,
+      "earned": 2447684.0,
+      "risk": 0.01007387142761833,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0829",
+      "index": 829,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1235896.4185620768,
+      "low": 470395.200517066,
+      "high": 2071876.5363670816,
+      "earned": 961856.0,
+      "risk": 0.017171102258831134,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1500",
+      "index": 1500,
+      "posts": 1,
+      "amount": 40000,
+      "expected": 150636.81986720907,
+      "low": 34.15682419632266,
+      "high": 535603.5657560398,
+      "earned": 37060.0,
+      "risk": 0.14747905669192218,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1613",
+      "index": 1613,
+      "posts": 1,
+      "amount": 300000,
+      "expected": 1364347.4224597444,
+      "low": 429400.2490110626,
+      "high": 2478508.831248414,
+      "earned": 1255053.0,
+      "risk": 0.18796485124915444,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1618",
+      "index": 1618,
+      "posts": 2,
+      "amount": 24000,
+      "expected": 91044.20155983522,
+      "low": 17124.70093195461,
+      "high": 294989.7984357818,
+      "earned": 14094.0,
+      "risk": 0.3486673720526572,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 280616.5214811795,
+      "low": 30862.73999112053,
+      "high": 619980.0879954918,
+      "earned": 456370.0,
+      "risk": 0.010389201707132145,
+      "kind": "clean"
+     }
+    ]
+   },
+   {
+    "date": "2019-06-30",
+    "eligible": 325,
+    "damaged": 65,
+    "earned": {
+     "most_followed": 2457626.0,
+     "full": 5886230.0,
+     "full_by_rule": 5872859.0,
+     "no_trend": 5886230.0,
+     "no_intel": 5853806.0,
+     "no_audit": 5198505.0,
+     "planner_only": 5771860.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 8,
+     "full_by_rule": 8,
+     "no_trend": 8,
+     "no_intel": 8,
+     "no_audit": 8,
+     "planner_only": 7
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 16,
+     "full_by_rule": 16,
+     "no_trend": 16,
+     "no_intel": 14,
+     "no_audit": 18,
+     "planner_only": 14
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 996000,
+     "full_by_rule": 996000,
+     "no_trend": 996000,
+     "no_intel": 1000000,
+     "no_audit": 996000,
+     "planner_only": 1000000
+    },
+    "money_on_damaged": {
+     "most_followed": 0,
+     "full": 12000,
+     "full_by_rule": 24000,
+     "no_trend": 12000,
+     "no_intel": 52000,
+     "no_audit": 180000,
+     "planner_only": 76000
+    },
+    "expected": 5407809.231794444,
+    "low": 1584614.982244128,
+    "high": 9586149.09948486,
+    "seconds": 9.588124752044678,
+    "full_plan": [
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1412048.3916349774,
+      "low": 603023.6361086022,
+      "high": 2384854.5519042453,
+      "earned": 2746032.0,
+      "risk": 0.01007387142761833,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-0829",
+      "index": 829,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1009648.6819511711,
+      "low": 382904.3092654118,
+      "high": 1447423.0575511616,
+      "earned": 1030628.0,
+      "risk": 0.011263481865998286,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 1,
+      "amount": 12000,
+      "expected": 347760.2187380828,
+      "low": 37948.284226334574,
+      "high": 816982.6552797473,
+      "earned": 226345.0,
+      "risk": 0.6489427780033689,
+      "kind": "burst"
+     },
+     {
+      "creator": "GA-1613",
+      "index": 1613,
+      "posts": 1,
+      "amount": 300000,
+      "expected": 1659555.0587630277,
+      "low": 442495.27602106164,
+      "high": 2992863.7645074106,
+      "earned": 1205864.0,
+      "risk": 0.1858383345101998,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1618",
+      "index": 1618,
+      "posts": 1,
+      "amount": 12000,
+      "expected": 49319.57984442133,
+      "low": 5980.934926603545,
+      "high": 124898.95552890607,
+      "earned": 13371.0,
+      "risk": 0.4031081085499976,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1706",
+      "index": 1706,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 160282.58059864305,
+      "low": 25667.843306804803,
+      "high": 405861.0378695536,
+      "earned": 32652.0,
+      "risk": 0.01140621174081761,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1913",
+      "index": 1913,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 188756.5826348378,
+      "low": 20950.9323193563,
+      "high": 393133.2671587019,
+      "earned": 524717.0,
+      "risk": 0.010249074142666207,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-2243",
+      "index": 2243,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 580438.1376292823,
+      "low": 65643.76606995305,
+      "high": 1020131.8096851348,
+      "earned": 332966.0,
+      "risk": 0.010308516480926793,
+      "kind": "clean"
+     }
+    ]
+   },
+   {
+    "date": "2019-07-07",
+    "eligible": 316,
+    "damaged": 63,
+    "earned": {
+     "most_followed": 2288052.0,
+     "full": 5569985.0,
+     "full_by_rule": 5569985.0,
+     "no_trend": 5569985.0,
+     "no_intel": 6024913.0,
+     "no_audit": 6281672.0,
+     "planner_only": 6277855.0
+    },
+    "creators": {
+     "most_followed": 6,
+     "full": 5,
+     "full_by_rule": 5,
+     "no_trend": 5,
+     "no_intel": 5,
+     "no_audit": 7,
+     "planner_only": 7
+    },
+    "posts": {
+     "most_followed": 6,
+     "full": 10,
+     "full_by_rule": 10,
+     "no_trend": 10,
+     "no_intel": 8,
+     "no_audit": 16,
+     "planner_only": 16
+    },
+    "spend": {
+     "most_followed": 1000000,
+     "full": 996000,
+     "full_by_rule": 996000,
+     "no_trend": 996000,
+     "no_intel": 996000,
+     "no_audit": 996000,
+     "planner_only": 996000
+    },
+    "money_on_damaged": {
+     "most_followed": 40000,
+     "full": 0,
+     "full_by_rule": 0,
+     "no_trend": 0,
+     "no_intel": 0,
+     "no_audit": 60000,
+     "planner_only": 156000
+    },
+    "expected": 5716308.853920102,
+    "low": 1874968.1838510376,
+    "high": 11285288.210764514,
+    "seconds": 5.395893096923828,
+    "full_plan": [
+     {
+      "creator": "GA-0022",
+      "index": 22,
+      "posts": 3,
+      "amount": 120000,
+      "expected": 892008.2599989959,
+      "low": 113623.82524503296,
+      "high": 3228884.940990687,
+      "earned": 24329.0,
+      "risk": 0.010296718203914841,
+      "kind": "clean"
+     },
+     {
+      "creator": "ST-0084",
+      "index": 84,
+      "posts": 2,
+      "amount": 240000,
+      "expected": 1403946.163661606,
+      "low": 416618.89883756277,
+      "high": 2366417.9180905195,
+      "earned": 2746032.0,
+      "risk": 0.01007387142761833,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1202",
+      "index": 1202,
+      "posts": 3,
+      "amount": 36000,
+      "expected": 827810.911940884,
+      "low": 141975.23618898663,
+      "high": 1215428.6070318713,
+      "earned": 629175.0,
+      "risk": 0.04568288840268305,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1506",
+      "index": 1506,
+      "posts": 1,
+      "amount": 300000,
+      "expected": 1331335.0094706127,
+      "low": 668117.7949884922,
+      "high": 1994278.270870539,
+      "earned": 1546210.0,
+      "risk": 0.3542697972613434,
+      "kind": "clean"
+     },
+     {
+      "creator": "GA-1613",
+      "index": 1613,
+      "posts": 1,
+      "amount": 300000,
+      "expected": 1261208.5088480045,
+      "low": 534632.428590963,
+      "high": 2480278.473780897,
+      "earned": 624239.0,
+      "risk": 0.184139903841576,
+      "kind": "clean"
+     }
+    ]
+   }
+  ],
+  "total": {
+   "most_followed": 9800742.0,
+   "full": 35265796.0,
+   "full_by_rule": 35994382.0,
+   "no_trend": 35348596.0,
+   "no_intel": 35161974.0,
+   "no_audit": 34918598.0,
+   "planner_only": 31038122.0
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "draws": 100,
+ "earned": {
+  "full_by_rule": 57420262.6,
+  "no_audit": 57029287.65,
+  "planner_only": 57016282.28
+ },
+ "money_on_damaged": {
+  "full_by_rule": 46920.0,
+  "no_audit": 181600.0,
+  "planner_only": 172280.0
+ },
+ "auditor_gain": 390974.95,
+ "auditor_gain_se": 47064.46299041386,
+ "auditor_better_in": 0.81
+}

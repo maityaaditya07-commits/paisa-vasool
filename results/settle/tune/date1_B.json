@@ -1,0 +1,101 @@
+{
+ "plan_date": "2019-06-09",
+ "creators": [
+  {
+   "creator": "EN-0351",
+   "price_per_post": 12000,
+   "posts_in_plan": 3,
+   "spend": 36000,
+   "standing": "in the plan now",
+   "influencer_intel": {
+    "usual_result": 24925,
+    "expected": 239988,
+    "low": 528,
+    "high": 768201,
+    "for_posts": 3,
+    "value_rank": 5,
+    "of": 327
+   },
+   "trend_scout": {
+    "score": -0.023,
+    "topics": [
+     {
+      "topic": "mobile",
+      "growth_compared_with_typical_topic": 0.95
+     },
+     {
+      "topic": "design",
+      "growth_compared_with_typical_topic": 0.96
+     },
+     {
+      "topic": "pubg mobile",
+      "growth_compared_with_typical_topic": 0.98
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.57,
+    "suspects": "posts that are not like this creator's own",
+    "evidence": [
+     "the last five posts overlap 0% with earlier tags and 10% with earlier caption words",
+     "measured against this creator's own habits that is 0.0 (tags) and 1.9 (words) standard steps above normal"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 6207914,
+    "if_capped_at_one_post": 6120605,
+    "if_dropped": 6093675,
+    "change_if_capped": -87309,
+    "change_if_dropped": -114239
+   }
+  },
+  {
+   "creator": "GA-1506",
+   "price_per_post": 300000,
+   "posts_in_plan": 1,
+   "spend": 300000,
+   "standing": "in the plan now",
+   "influencer_intel": {
+    "usual_result": 1230780,
+    "expected": 1314659,
+    "low": 716507,
+    "high": 2022540,
+    "for_posts": 1,
+    "value_rank": 7,
+    "of": 327
+   },
+   "trend_scout": {
+    "score": -0.041,
+    "topics": [
+     {
+      "topic": "fortnite",
+      "growth_compared_with_typical_topic": 0.95
+     },
+     {
+      "topic": "royale",
+      "growth_compared_with_typical_topic": 0.97
+     },
+     {
+      "topic": "memes",
+      "growth_compared_with_typical_topic": 0.9
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.75,
+    "suspects": "deleted posts",
+    "evidence": [
+     "the longest silence lasted 139 days, 36% of the history we can see",
+     "that is 70.0 times this creator's usual longest pause"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 6207914,
+    "if_capped_at_one_post": 6207914,
+    "if_dropped": 6023352,
+    "change_if_capped": 0,
+    "change_if_dropped": -184562
+   }
+  }
+ ]
+}

@@ -1,0 +1,1318 @@
+{
+ "1_original_results_unchanged": {
+  "source": "results/final/*.json, locked before this audit",
+  "automatic_points": [
+   40,
+   40
+  ],
+  "error_later_posts": [
+   0.6300528174210998,
+   0.787746787071228
+  ],
+  "error_unseen_creators": [
+   0.6923896105576013,
+   0.8363457918167114
+  ],
+  "inside_80_percent_range": 0.7863499878269808,
+  "trend_scout_of_10": [
+   5.8,
+   1.6,
+   2.0
+  ],
+  "auditor_caught_of_10": [
+   8.5,
+   2.0
+  ],
+  "plan_views": {
+   "most_followed": 297833058.0,
+   "full": 307669564.0,
+   "full_by_rule": 307669564.0,
+   "no_trend": 307523211.0,
+   "no_intel": 307512586.0,
+   "no_audit": 307631481.0,
+   "planner_only": 307171962.0
+  }
+ },
+ "2_robust_plan_results": {
+  "source": "final_audit/results/robustness.json",
+  "added_after_the_final_test": true,
+  "as scored": {
+   "ours": 307669564.0,
+   "most_followed": 297833058.0,
+   "planner_without_agents": 307171962.0,
+   "against_most_followed": {
+    "gain": 9836506.0,
+    "relative": 0.03302691133769308,
+    "low": 3247429.375,
+    "high": 16998422.65,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.999
+   },
+   "against_planner_without_agents": {
+    "gain": 497602.0,
+    "relative": 0.001619946028798032,
+    "low": -8613371.525,
+    "high": 7715140.224999999,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.5845
+   }
+  },
+  "without the largest post": {
+   "ours": 70665819.0,
+   "most_followed": 60829313.0,
+   "planner_without_agents": 70168217.0,
+   "against_most_followed": {
+    "gain": 9836506.0,
+    "relative": 0.1617066758587262,
+    "low": 3247429.375,
+    "high": 16998422.65,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.999
+   },
+   "against_planner_without_agents": {
+    "gain": 497602.0,
+    "relative": 0.007091558276306208,
+    "low": -8613371.525,
+    "high": 7715140.224999999,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.5845
+   }
+  },
+  "largest post counted as that creator's usual": {
+   "ours": 76519618.5,
+   "most_followed": 66683112.5,
+   "planner_without_agents": 76022016.5,
+   "against_most_followed": {
+    "gain": 9836506.0,
+    "relative": 0.1475112008306451,
+    "low": 3247429.375,
+    "high": 16998422.65,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.999
+   },
+   "against_planner_without_agents": {
+    "gain": 497602.0,
+    "relative": 0.006545498566194965,
+    "low": -8613371.525,
+    "high": 7715140.224999999,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.5845
+   }
+  },
+  "without the three largest posts": {
+   "ours": 26611652.0,
+   "most_followed": 16775146.0,
+   "planner_without_agents": 26114050.0,
+   "against_most_followed": {
+    "gain": 9836506.0,
+    "relative": 0.586373793706475,
+    "low": 3247429.375,
+    "high": 16998422.65,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.999
+   },
+   "against_planner_without_agents": {
+    "gain": 497602.0,
+    "relative": 0.019054953176546725,
+    "low": -8613371.525,
+    "high": 7715140.224999999,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.5845
+   }
+  },
+  "each real post counted once": {
+   "ours": 303734232.0,
+   "most_followed": 297612879.0,
+   "planner_without_agents": 302617210.0,
+   "against_most_followed": {
+    "gain": 6121353.0,
+    "relative": 0.020568172387459078,
+    "low": 1503512.0,
+    "high": 11136280.149999999,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.997
+   },
+   "against_planner_without_agents": {
+    "gain": 1117022.0,
+    "relative": 0.0036912044757798144,
+    "low": -5100147.0,
+    "high": 6511955.875,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.6715
+   }
+  },
+  "every post capped at 10 times its creator's usual": {
+   "ours": 125655915.0,
+   "most_followed": 115819409.0,
+   "planner_without_agents": 125158313.0,
+   "against_most_followed": {
+    "gain": 9836506.0,
+    "relative": 0.08492968566261636,
+    "low": 3247429.375,
+    "high": 16998422.65,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.999
+   },
+   "against_planner_without_agents": {
+    "gain": 497602.0,
+    "relative": 0.003975780657893655,
+    "low": -8613371.525,
+    "high": 7715140.224999999,
+    "creators": 21,
+    "share_of_draws_above_zero": 0.5845
+   }
+  },
+  "without the creator of the largest post": {
+   "ours": 13497229.0,
+   "most_followed": 3660723.0,
+   "planner_without_agents": 12999627.0,
+   "against_most_followed": {
+    "gain": 9836506.0,
+    "relative": 2.6870391449994986,
+    "low": 3183280.975,
+    "high": 17388502.825,
+    "creators": 20,
+    "share_of_draws_above_zero": 0.9985
+   },
+   "against_planner_without_agents": {
+    "gain": 497602.0,
+    "relative": 0.038278175212258014,
+    "low": -9273528.175,
+    "high": 7631912.524999999,
+    "creators": 20,
+    "share_of_draws_above_zero": 0.5955
+   }
+  },
+  "dates_won": {
+   "as scored": {
+    "most_followed": 5,
+    "planner_only": 3
+   },
+   "without the largest post": {
+    "most_followed": 5,
+    "planner_only": 3
+   },
+   "largest post counted as that creator's usual": {
+    "most_followed": 5,
+    "planner_only": 3
+   },
+   "without the three largest posts": {
+    "most_followed": 5,
+    "planner_only": 3
+   },
+   "each real post counted once": {
+    "most_followed": 5,
+    "planner_only": 2
+   },
+   "every post capped at 10 times its creator's usual": {
+    "most_followed": 5,
+    "planner_only": 3
+   },
+   "without the creator of the largest post": {
+    "most_followed": 5,
+    "planner_only": 3
+   }
+  },
+  "three_campaigns_30_plan_dates": {
+   "as scored": {
+    "most_followed": {
+     "plan_dates": 30,
+     "won": 30,
+     "tied": 0,
+     "median_relative_gain": 1.8687244640764678
+    },
+    "planner_only": {
+     "plan_dates": 30,
+     "won": 16,
+     "tied": 5,
+     "median_relative_gain": 0.0038884697532479695
+    }
+   },
+   "every post capped at 10 times its creator's usual": {
+    "most_followed": {
+     "plan_dates": 30,
+     "won": 30,
+     "tied": 0,
+     "median_relative_gain": 1.5101697814424442
+    },
+    "planner_only": {
+     "plan_dates": 30,
+     "won": 14,
+     "tied": 5,
+     "median_relative_gain": 0.0
+    }
+   }
+  }
+ },
+ "3_calibration": {
+  "source": "final_audit/results/calibration.json",
+  "posts_existing_final": {
+   "mean_bias_log": -0.005260689286323926,
+   "median_bias_log": 0.045377499925975395,
+   "mae_log": 0.6349801339343374,
+   "rmse_log": 0.9332524921621507,
+   "coverage": 0.7863499878269808,
+   "width_log": 2.0162356456475066
+  },
+  "plan_dates_final": {
+   "existing": {
+    "expected_over_earned_results_capped_at_12_times_usual": 1.084225685149427,
+    "mae_capped": 126354.36092012703,
+    "coverage": 0.8024397083567022,
+    "median_width_times_usual": 3.0261592954313277
+   },
+   "bias corrected": {
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0257903937683646,
+    "mae_capped": 121352.37706285117,
+    "coverage": 0.8024397083567022,
+    "median_width_times_usual": 3.0261592954313277
+   },
+   "log-scale line": {
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0212438931607162,
+    "mae_capped": 121466.43368821382,
+    "coverage": 0.8024397083567022,
+    "median_width_times_usual": 3.0261592954313277
+   },
+   "quantile": {
+    "expected_over_earned_results_capped_at_12_times_usual": 1.084225685149427,
+    "mae_capped": 126354.36092012703,
+    "coverage": 0.8051504954197046,
+    "median_width_times_usual": 2.767755181260494
+   },
+   "by creator size": {
+    "expected_over_earned_results_capped_at_12_times_usual": 1.0269975712671724,
+    "mae_capped": 121465.2509390283,
+    "coverage": 0.8010843148252009,
+    "median_width_times_usual": 3.0206617638747497
+   }
+  },
+  "how_high_do_forecasts_run": {
+   "practice": {
+    "all creators": {
+     "everyone": {
+      "views, results capped at 12 times usual": {
+       "value": 1.0569661128979708,
+       "low": 0.8852421000032409,
+       "high": 1.272734522767685,
+       "forecasts": 16170,
+       "creators": 1543
+      },
+      "in multiples of each creator's usual": {
+       "value": 1.0835914624596383,
+       "low": 1.0394341974751995,
+       "high": 1.1313876898108723,
+       "forecasts": 16170,
+       "creators": 1543
+      },
+      "views, nothing capped": {
+       "value": 0.9232627902898046,
+       "low": 0.7600067615857397,
+       "high": 1.1302844613882799,
+       "forecasts": 16170,
+       "creators": 1543
+      },
+      "share_of_results_the_cap_touches": 0.0313543599257885
+     },
+     "without ST-1499": {
+      "views, results capped at 12 times usual": {
+       "value": 1.054333104693773,
+       "low": 0.8784721140741785,
+       "high": 1.270659419484957,
+       "forecasts": 16164,
+       "creators": 1542
+      },
+      "in multiples of each creator's usual": {
+       "value": 1.083261513307823,
+       "low": 1.0396336800344017,
+       "high": 1.1301514693990489,
+       "forecasts": 16164,
+       "creators": 1542
+      },
+      "views, nothing capped": {
+       "value": 0.9207198110305645,
+       "low": 0.7559675928025015,
+       "high": 1.123344425633865,
+       "forecasts": 16164,
+       "creators": 1542
+      },
+      "share_of_results_the_cap_touches": 0.031365998515219005
+     }
+    },
+    "fit the headset brief, five dates": {
+     "everyone": {
+      "views, results capped at 12 times usual": {
+       "value": 1.1165192622477667,
+       "low": 1.007935771221987,
+       "high": 1.2265305235820976,
+       "forecasts": 3858,
+       "creators": 371
+      },
+      "in multiples of each creator's usual": {
+       "value": 1.1390143092440967,
+       "low": 1.0542385608715612,
+       "high": 1.2343629440746553,
+       "forecasts": 3858,
+       "creators": 371
+      },
+      "views, nothing capped": {
+       "value": 1.076284638099365,
+       "low": 0.9523227000219007,
+       "high": 1.202949435785158,
+       "forecasts": 3858,
+       "creators": 371
+      },
+      "share_of_results_the_cap_touches": 0.0199585277345775
+     },
+     "without ST-1499": {
+      "views, results capped at 12 times usual": {
+       "value": 1.1005761741883757,
+       "low": 0.996597479249262,
+       "high": 1.207481303100811,
+       "forecasts": 3852,
+       "creators": 370
+      },
+      "in multiples of each creator's usual": {
+       "value": 1.137632043942919,
+       "low": 1.0513948793014212,
+       "high": 1.225497344358882,
+       "forecasts": 3852,
+       "creators": 370
+      },
+      "views, nothing capped": {
+       "value": 1.060409322585608,
+       "low": 0.9405331618032674,
+       "high": 1.1793358121588726,
+       "forecasts": 3852,
+       "creators": 370
+      },
+      "share_of_results_the_cap_touches": 0.01998961578400831
+     }
+    }
+   },
+   "final": {
+    "all creators": {
+     "everyone": {
+      "views, results capped at 12 times usual": {
+       "value": 1.084225685149427,
+       "low": 0.8742964853453445,
+       "high": 1.3154147473541,
+       "forecasts": 21396,
+       "creators": 1688
+      },
+      "in multiples of each creator's usual": {
+       "value": 1.151847802275928,
+       "low": 1.1087560604689146,
+       "high": 1.1952564946111777,
+       "forecasts": 21396,
+       "creators": 1688
+      },
+      "views, nothing capped": {
+       "value": 0.8663244624528512,
+       "low": 0.6166677058977881,
+       "high": 1.187325186687631,
+       "forecasts": 21396,
+       "creators": 1688
+      },
+      "share_of_results_the_cap_touches": 0.026406805010282294
+     },
+     "without ST-1499": {
+      "views, results capped at 12 times usual": {
+       "value": 1.2361594454725398,
+       "low": 1.1435660130750593,
+       "high": 1.3436005662510964,
+       "forecasts": 21381,
+       "creators": 1687
+      },
+      "in multiples of each creator's usual": {
+       "value": 1.1537944519217949,
+       "low": 1.1108600909517983,
+       "high": 1.1991902370589382,
+       "forecasts": 21381,
+       "creators": 1687
+      },
+      "views, nothing capped": {
+       "value": 1.0953081649749583,
+       "low": 0.9866544177796367,
+       "high": 1.2186661920355408,
+       "forecasts": 21381,
+       "creators": 1687
+      },
+      "share_of_results_the_cap_touches": 0.026191478415415557
+     }
+    },
+    "fit the headset brief, five dates": {
+     "everyone": {
+      "views, results capped at 12 times usual": {
+       "value": 0.7667336136951227,
+       "low": 0.5613249618752703,
+       "high": 1.3014388031556707,
+       "forecasts": 4938,
+       "creators": 383
+      },
+      "in multiples of each creator's usual": {
+       "value": 1.1604892883771223,
+       "low": 1.0757668858841334,
+       "high": 1.2478956764130185,
+       "forecasts": 4938,
+       "creators": 383
+      },
+      "views, nothing capped": {
+       "value": 0.5197979706845794,
+       "low": 0.338948782039975,
+       "high": 1.2458005785033008,
+       "forecasts": 4938,
+       "creators": 383
+      },
+      "share_of_results_the_cap_touches": 0.020048602673147023
+     },
+     "without ST-1499": {
+      "views, results capped at 12 times usual": {
+       "value": 1.23116269647808,
+       "low": 1.1465418695302922,
+       "high": 1.3268279003505807,
+       "forecasts": 4923,
+       "creators": 382
+      },
+      "in multiples of each creator's usual": {
+       "value": 1.1695667716543154,
+       "low": 1.0862139309333323,
+       "high": 1.257644108830247,
+       "forecasts": 4923,
+       "creators": 382
+      },
+      "views, nothing capped": {
+       "value": 1.166906112208264,
+       "low": 1.0662151571811156,
+       "high": 1.2703366409635874,
+       "forecasts": 4923,
+       "creators": 382
+      },
+      "share_of_results_the_cap_touches": 0.01909404834450538
+     }
+    }
+   }
+  },
+  "scale": {
+   "fitted_on_practice": 0.9461041255695681,
+   "low": 0.7987287847451731,
+   "high": 1.1371133049854847,
+   "verdict": "the interval includes 1 and the squared error gets worse on left-out creators, so no scale is adopted"
+  },
+  "perfect_forecast_after_the_same_trim": {
+   "final": {
+    "a_perfect_forecast": 1.2873846813047014,
+    "range": [
+     1.133098760632057,
+     1.5509894801605113
+    ],
+    "ours": 1.2964208871765608
+   },
+   "check_on_practice": {
+    "a_perfect_forecast": 1.3230591204473958,
+    "range": [
+     1.1516789695185232,
+     1.4874948083502668
+    ],
+    "ours": 1.229618754995138
+   },
+   "note": "one post, results capped on both sides, residuals drawn within five groups of forecast size"
+  }
+ },
+ "4_agents": {
+  "source": "final_audit/results/agents.json",
+  "ablation": {
+   "final": {
+    "honest records": {
+     "no agents": {
+      "views": 307171962.0,
+      "rupees_to_tampered": 0
+     },
+     "Influencer Intel only": {
+      "views": 307576282.0,
+      "rupees_to_tampered": 0
+     },
+     "Trend Scout only": {
+      "views": 307276099.0,
+      "rupees_to_tampered": 0
+     },
+     "Campaign Auditor only": {
+      "views": 307333185.0,
+      "rupees_to_tampered": 0
+     },
+     "without Influencer Intel": {
+      "views": 307512586.0,
+      "rupees_to_tampered": 0
+     },
+     "without Trend Scout": {
+      "views": 307523211.0,
+      "rupees_to_tampered": 0
+     },
+     "without Campaign Auditor": {
+      "views": 307631481.0,
+      "rupees_to_tampered": 0
+     },
+     "all three": {
+      "views": 307669564.0,
+      "rupees_to_tampered": 0
+     }
+    },
+    "one creator in five tampered": {
+     "no agents": {
+      "views": 65646907.0,
+      "rupees_to_tampered": 1272000
+     },
+     "Influencer Intel only": {
+      "views": 66969698.0,
+      "rupees_to_tampered": 1152000
+     },
+     "Trend Scout only": {
+      "views": 65751044.0,
+      "rupees_to_tampered": 1272000
+     },
+     "Campaign Auditor only": {
+      "views": 68849569.0,
+      "rupees_to_tampered": 252000
+     },
+     "without Influencer Intel": {
+      "views": 68974982.0,
+      "rupees_to_tampered": 252000
+     },
+     "without Trend Scout": {
+      "views": 69234255.0,
+      "rupees_to_tampered": 156000
+     },
+     "without Campaign Auditor": {
+      "views": 67024897.0,
+      "rupees_to_tampered": 1152000
+     },
+     "all three": {
+      "views": 69022197.0,
+      "rupees_to_tampered": 156000
+     }
+    }
+   },
+   "practice": {
+    "honest records": {
+     "no agents": {
+      "views": 37174474.0,
+      "rupees_to_tampered": 0
+     },
+     "Influencer Intel only": {
+      "views": 42117187.0,
+      "rupees_to_tampered": 0
+     },
+     "Trend Scout only": {
+      "views": 38447728.0,
+      "rupees_to_tampered": 0
+     },
+     "Campaign Auditor only": {
+      "views": 36336432.0,
+      "rupees_to_tampered": 0
+     },
+     "without Influencer Intel": {
+      "views": 36535766.0,
+      "rupees_to_tampered": 0
+     },
+     "without Trend Scout": {
+      "views": 42506029.0,
+      "rupees_to_tampered": 0
+     },
+     "without Campaign Auditor": {
+      "views": 43636106.0,
+      "rupees_to_tampered": 0
+     },
+     "all three": {
+      "views": 43508702.0,
+      "rupees_to_tampered": 0
+     }
+    },
+    "one creator in five tampered": {
+     "no agents": {
+      "views": 31038122.0,
+      "rupees_to_tampered": 352000
+     },
+     "Influencer Intel only": {
+      "views": 34549922.0,
+      "rupees_to_tampered": 508000
+     },
+     "Trend Scout only": {
+      "views": 32915103.0,
+      "rupees_to_tampered": 260000
+     },
+     "Campaign Auditor only": {
+      "views": 34097370.0,
+      "rupees_to_tampered": 212000
+     },
+     "without Influencer Intel": {
+      "views": 35161974.0,
+      "rupees_to_tampered": 184000
+     },
+     "without Trend Scout": {
+      "views": 35348596.0,
+      "rupees_to_tampered": 144000
+     },
+     "without Campaign Auditor": {
+      "views": 34918598.0,
+      "rupees_to_tampered": 420000
+     },
+     "all three": {
+      "views": 35994382.0,
+      "rupees_to_tampered": 156000
+     }
+    }
+   }
+  },
+  "trend_scout": {
+   "final": {
+    "mean": {
+     "scout": 5.8,
+     "last_month": 1.6,
+     "same_weeks_last_year": 3.6,
+     "random": 2.006269592476489
+    },
+    "dates_better_than_last_month": 5,
+    "dates_better_than_random": 5
+   },
+   "practice": {
+    "mean": {
+     "scout": 5.0,
+     "last_month": 1.2,
+     "same_weeks_last_year": 2.8,
+     "random": 2.006269592476489
+    },
+    "dates_better_than_last_month": 5,
+    "dates_better_than_random": 5
+   }
+  }
+ },
+ "5_auditor_synthetic_only": {
+  "source": "final_audit/results/auditor.json",
+  "brief_draws": {
+   "creators": 1000,
+   "tampered": 200,
+   "ten least trusted": {
+    "caught": 170,
+    "missed": 30,
+    "false_alarms": 30,
+    "correctly_passed": 770,
+    "accuracy": 0.94,
+    "precision": 0.85,
+    "recall": 0.85,
+    "f1": 0.85,
+    "false_positive_rate": 0.0375,
+    "false_negative_rate": 0.15
+   },
+   "risk of 40% or more": {
+    "caught": 174,
+    "missed": 26,
+    "false_alarms": 30,
+    "correctly_passed": 770,
+    "accuracy": 0.944,
+    "precision": 0.8529411764705882,
+    "recall": 0.87,
+    "f1": 0.8613861386138614,
+    "false_positive_rate": 0.0375,
+    "false_negative_rate": 0.13
+   },
+   "risk of 80% or more": {
+    "caught": 137,
+    "missed": 63,
+    "false_alarms": 11,
+    "correctly_passed": 789,
+    "accuracy": 0.926,
+    "precision": 0.9256756756756757,
+    "recall": 0.685,
+    "f1": 0.7873563218390804,
+    "false_positive_rate": 0.01375,
+    "false_negative_rate": 0.315
+   }
+  },
+  "at_doubt_line": {
+   "locked": {
+    "the brief's three kinds": {
+     "threshold": 0.4,
+     "accuracy": 0.9401377862254946,
+     "precision": 0.848825729755581,
+     "recall": 0.8525213918604572,
+     "f1": 0.8506695469538738,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.14747860813954283,
+     "untouched_records": 764,
+     "untouched_flagged": 29
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.4,
+     "accuracy": 0.7868477165967915,
+     "precision": 0.3617897261158602,
+     "recall": 0.08607104371694224,
+     "f1": 0.13905937483421,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.9139289562830577,
+     "untouched_records": 764,
+     "untouched_flagged": 29
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.4,
+     "accuracy": 0.8295054626688592,
+     "precision": 0.6634860952409054,
+     "recall": 0.2993597740772799,
+     "f1": 0.4125708047444447,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.70064022592272,
+     "untouched_records": 764,
+     "untouched_flagged": 29
+    },
+    "all kinds": {
+     "threshold": 0.4,
+     "accuracy": 0.8262540411701903,
+     "precision": 0.650907799354753,
+     "recall": 0.2831026665839357,
+     "f1": 0.39458601464902265,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.7168973334160643,
+     "untouched_records": 764,
+     "untouched_flagged": 29
+    }
+   },
+   "same, refit": {
+    "the brief's three kinds": {
+     "threshold": 0.43,
+     "accuracy": 0.930190714068422,
+     "precision": 0.8042402845742477,
+     "recall": 0.8603776541117432,
+     "f1": 0.8313623844884921,
+     "false_positive_rate": 0.05235602094240838,
+     "false_negative_rate": 0.13962234588825684,
+     "untouched_records": 764,
+     "untouched_flagged": 40
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.43,
+     "accuracy": 0.7786530880632814,
+     "precision": 0.32901328715384026,
+     "recall": 0.1026895240860397,
+     "f1": 0.15652535492541755,
+     "false_positive_rate": 0.05235602094240838,
+     "false_negative_rate": 0.8973104759139603,
+     "untouched_records": 764,
+     "untouched_flagged": 40
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.43,
+     "accuracy": 0.8220833341802364,
+     "precision": 0.6043113606663717,
+     "recall": 0.31984075467081463,
+     "f1": 0.4182934788417549,
+     "false_positive_rate": 0.05235602094240838,
+     "false_negative_rate": 0.6801592453291854,
+     "untouched_records": 764,
+     "untouched_flagged": 40
+    },
+    "all kinds": {
+     "threshold": 0.43,
+     "accuracy": 0.817923954468484,
+     "precision": 0.5881272596687931,
+     "recall": 0.29904385611205286,
+     "f1": 0.396486856903976,
+     "false_positive_rate": 0.05235602094240838,
+     "false_negative_rate": 0.7009561438879471,
+     "untouched_records": 764,
+     "untouched_flagged": 40
+    }
+   },
+   "wider": {
+    "the brief's three kinds": {
+     "threshold": 0.43,
+     "accuracy": 0.9120215279540895,
+     "precision": 0.812844219539086,
+     "recall": 0.7276469067861546,
+     "f1": 0.767889632000058,
+     "false_positive_rate": 0.041884816753926704,
+     "false_negative_rate": 0.2723530932138454,
+     "untouched_records": 764,
+     "untouched_flagged": 32
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 0.43,
+     "accuracy": 0.8585526156238884,
+     "precision": 0.7331504255639382,
+     "recall": 0.46030234513514906,
+     "f1": 0.5655370174828677,
+     "false_positive_rate": 0.041884816753926704,
+     "false_negative_rate": 0.5396976548648509,
+     "untouched_records": 764,
+     "untouched_flagged": 32
+    },
+    "kinds neither was trained on": {
+     "threshold": 0.43,
+     "accuracy": 0.809081954841589,
+     "precision": 0.559673021778344,
+     "recall": 0.21294904122365177,
+     "f1": 0.30851263274404955,
+     "false_positive_rate": 0.041884816753926704,
+     "false_negative_rate": 0.7870509587763482,
+     "untouched_records": 764,
+     "untouched_flagged": 32
+    },
+    "all kinds": {
+     "threshold": 0.43,
+     "accuracy": 0.8562103714902263,
+     "precision": 0.7280782293297196,
+     "recall": 0.4485911244668383,
+     "f1": 0.5551422420258141,
+     "false_positive_rate": 0.041884816753926704,
+     "false_negative_rate": 0.5514088755331616,
+     "untouched_records": 764,
+     "untouched_flagged": 32
+    }
+   },
+   "jump rule at the same false alarm rate": {
+    "the brief's three kinds": {
+     "threshold": 313.6728736207952,
+     "accuracy": 0.7784494017598393,
+     "precision": 0.22499635153673275,
+     "recall": 0.044079469532181004,
+     "f1": 0.0737169157973153,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.955920530467819,
+     "untouched_records": 764,
+     "untouched_flagged": 29
+    },
+    "kinds only the wider version was trained on": {
+     "threshold": 313.6728736207952,
+     "accuracy": 0.7772721421682189,
+     "precision": 0.2009895776184693,
+     "recall": 0.03819317157407926,
+     "f1": 0.06418882171476495,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.9618068284259207,
+     "untouched_records": 764,
+     "untouched_flagged": 29
+    },
+    "kinds neither was trained on": {
+     "threshold": 313.6728736207952,
+     "accuracy": 0.7779604243244836,
+     "precision": 0.21520245355888037,
+     "recall": 0.04163458235540246,
+     "f1": 0.06977081201616231,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.9583654176445975,
+     "untouched_records": 764,
+     "untouched_flagged": 29
+    },
+    "all kinds": {
+     "threshold": 313.6728736207952,
+     "accuracy": 0.7776649488807139,
+     "precision": 0.20916336801086946,
+     "recall": 0.04015720513655413,
+     "f1": 0.06737844510968986,
+     "false_positive_rate": 0.03795811518324607,
+     "false_negative_rate": 0.9598427948634458,
+     "untouched_records": 764,
+     "untouched_flagged": 29
+    }
+   }
+  },
+  "share_deleted_and_caught": {
+   "10% deleted": {
+    "locked": 0.03914590747330961,
+    "wider": 0.03558718861209965
+   },
+   "15% deleted": {
+    "locked": 0.051194539249146756,
+    "wider": 0.09215017064846416
+   },
+   "20% deleted": {
+    "locked": 0.06734006734006734,
+    "wider": 0.5858585858585859
+   },
+   "25% deleted": {
+    "locked": 0.07744107744107744,
+    "wider": 0.5959595959595959
+   },
+   "30% deleted": {
+    "locked": 0.2550335570469799,
+    "wider": 0.6845637583892618
+   },
+   "33% deleted": {
+    "locked": 0.959731543624161,
+    "wider": 0.7885906040268457
+   },
+   "36% deleted": {
+    "locked": 0.959731543624161,
+    "wider": 0.7046979865771812
+   },
+   "40% deleted": {
+    "locked": 0.9264214046822743,
+    "wider": 0.7190635451505016
+   },
+   "50% deleted": {
+    "locked": 0.8181818181818182,
+    "wider": 0.7171717171717171
+   }
+  },
+  "caught_by_kind_locked_auditor": {
+   "views x5 for two weeks (the brief's burst)": 0.5916230366492147,
+   "views x2 for two weeks": 0.05759162303664921,
+   "views x3 for two weeks": 0.32591623036649214,
+   "views x10 for two weeks": 0.643979057591623,
+   "views x5 for one day or two": 0.11232876712328767,
+   "views x5 for four weeks": 0.39659685863874344,
+   "views and likes x5 for two weeks": 0.03534031413612566,
+   "views x3 for the whole last third": 0.041884816753926704,
+   "likes fall 85% for 20 posts": 0.042105263157894736,
+   "a third of the history deleted (the brief's gap)": 0.9790301441677588,
+   "a fifth of the history deleted": 0.051451187335092345,
+   "a tenth of the history deleted": 0.044534412955465584,
+   "a quarter of the posts in one week": 0.13350785340314136,
+   "20 posts with nearly the same count": 0.05,
+   "ten counts copied from ten other posts": 0.03684210526315789,
+   "last five posts from someone else (the brief's swap)": 0.9869109947643979
+  },
+  "untouched_creators_on_plan_dates": {
+   "final": {
+    "flagged_among_creators_the_auditor_never_trained_on": 0.03048780487804878,
+    "flagged_among_creators_it_trained_on": 0.021663778162911613,
+    "creator_dates_of_creators_it_never_trained_on": 492,
+    "creator_dates": 1646,
+    "creators": 383,
+    "doubted_40_to_80": 0.020656136087484813,
+    "blocked_80_or_more": 0.0036452004860267314,
+    "creators_ever_doubted_or_blocked": 13,
+    "creators_ever_blocked": 3
+   },
+   "practice": {
+    "flagged_among_creators_the_auditor_never_trained_on": 0.023622047244094488,
+    "flagged_among_creators_it_trained_on": 0.009828009828009828,
+    "creator_dates_of_creators_it_never_trained_on": 381,
+    "creator_dates": 1602,
+    "creators": 376,
+    "doubted_40_to_80": 0.011235955056179775,
+    "blocked_80_or_more": 0.0018726591760299626,
+    "creators_ever_doubted_or_blocked": 8,
+    "creators_ever_blocked": 1
+   }
+  },
+  "money": {
+   "plans": 100,
+   "rupees_per_plan": 1000000,
+   "to_tampered_creators": {
+    "full_by_rule": 46920.0,
+    "no_audit": 181600.0,
+    "planner_only": 172280.0
+   },
+   "views_per_plan": {
+    "full_by_rule": 57420262.6,
+    "no_audit": 57029287.65,
+    "planner_only": 57016282.28
+   },
+   "auditor_gain_views": 390974.95,
+   "standard_error": 47064.46299041386,
+   "note": "a tampered creator's posts are counted as earning nothing, as the brief asks"
+  }
+ },
+ "6_planner": {
+  "source": "final_audit/results/planner.json and planner_browser.json",
+  "random_cases": {
+   "cases": 1200,
+   "with_a_legal_plan": 792,
+   "no_legal_plan_made_only_of_creators_worth_something": 408,
+   "limits_broken": 0,
+   "disagreements_about_whether_a_plan_exists": 0,
+   "largest_shortfall_from_the_best_plan": 3.3306690738754696e-16
+  },
+  "real_plans": {
+   "plans": 20,
+   "limits_broken": 0,
+   "all_eligible": true,
+   "highest_spend": 1000000,
+   "largest_share": 0.3,
+   "largest_shortfall": 2.220446049250313e-16
+  },
+  "weight_on_low_practice_weeks": {
+   "0": 42409684.0,
+   "0.1": 43165186.0,
+   "0.25": 43508702.0,
+   "0.4": 43122802.0,
+   "0.6": 42342287.0,
+   "0.8": 40461368.0,
+   "1": 25744345.0
+  }
+ },
+ "7_before_and_after": {
+  "source": "final_audit/results/before_after.json and hundred_plans.json",
+  "range_correction_log": {
+   "low": 0.07196277938978439,
+   "high": -0.08743984319308476
+  },
+  "wider_auditor_cut_offs": {
+   "doubt": 0.43,
+   "block": 0.6
+  },
+  "plans": {
+   "practice": {
+    "honest records": {
+     "original": {
+      "views": 43508702.0,
+      "rupees_to_tampered": 0,
+      "untouched_creator_dates_doubted_or_blocked": 21,
+      "same_plan_as_original": 5
+     },
+     "corrected ranges": {
+      "views": 43508702.0,
+      "rupees_to_tampered": 0,
+      "untouched_creator_dates_doubted_or_blocked": 21,
+      "same_plan_as_original": 5
+     },
+     "corrected ranges and wider Auditor": {
+      "views": 43643090.0,
+      "rupees_to_tampered": 0,
+      "untouched_creator_dates_doubted_or_blocked": 50,
+      "same_plan_as_original": 2
+     }
+    },
+    "one creator in five tampered": {
+     "original": {
+      "views": 35994382.0,
+      "rupees_to_tampered": 156000,
+      "untouched_creator_dates_doubted_or_blocked": 18,
+      "same_plan_as_original": 5
+     },
+     "corrected ranges": {
+      "views": 35994382.0,
+      "rupees_to_tampered": 156000,
+      "untouched_creator_dates_doubted_or_blocked": 18,
+      "same_plan_as_original": 5
+     },
+     "corrected ranges and wider Auditor": {
+      "views": 36362155.0,
+      "rupees_to_tampered": 244000,
+      "untouched_creator_dates_doubted_or_blocked": 38,
+      "same_plan_as_original": 1
+     }
+    }
+   },
+   "final": {
+    "honest records": {
+     "original": {
+      "views": 307669564.0,
+      "rupees_to_tampered": 0,
+      "untouched_creator_dates_doubted_or_blocked": 40,
+      "same_plan_as_original": 5
+     },
+     "corrected ranges": {
+      "views": 307523211.0,
+      "rupees_to_tampered": 0,
+      "untouched_creator_dates_doubted_or_blocked": 40,
+      "same_plan_as_original": 4
+     },
+     "corrected ranges and wider Auditor": {
+      "views": 307631481.0,
+      "rupees_to_tampered": 0,
+      "untouched_creator_dates_doubted_or_blocked": 57,
+      "same_plan_as_original": 4
+     }
+    },
+    "one creator in five tampered": {
+     "original": {
+      "views": 69022197.0,
+      "rupees_to_tampered": 156000,
+      "untouched_creator_dates_doubted_or_blocked": 33,
+      "same_plan_as_original": 5
+     },
+     "corrected ranges": {
+      "views": 69022197.0,
+      "rupees_to_tampered": 156000,
+      "untouched_creator_dates_doubted_or_blocked": 33,
+      "same_plan_as_original": 5
+     },
+     "corrected ranges and wider Auditor": {
+      "views": 68691069.0,
+      "rupees_to_tampered": 316000,
+      "untouched_creator_dates_doubted_or_blocked": 44,
+      "same_plan_as_original": 2
+     }
+    }
+   }
+  },
+  "hundred_tampered_plans": {
+   "note": "the brief's three kinds only, which is what the locked Auditor was built for",
+   "views_per_plan": {
+    "original": 57420262.6,
+    "wider Auditor": 57365194.93
+   },
+   "rupees_to_tampered_per_plan": {
+    "original": 46920.0,
+    "wider Auditor": 70760.0
+   },
+   "difference_in_views": -55067.67,
+   "standard_error": 28469.311552968946,
+   "wider_better": 17,
+   "wider_worse": 33,
+   "same": 50
+  },
+  "untouched_creator_dates_flagged_among_creators_neither_trained_on": {
+   "creator_dates": 492,
+   "original": 15,
+   "wider Auditor": 16
+  }
+ },
+ "8_picks_against_forecasts": {
+  "source": "final_audit/results/selection.json",
+  "practice": {
+   "bought, three campaigns": {
+    "purchases": 95,
+    "creators": 29,
+    "expected_over_capped_earned": 0.6834980991358289,
+    "median_earned_over_expected": 0.946626996992503,
+    "inside_range": 0.7052631578947368,
+    "below_range": 0.10526315789473684
+   },
+   "bought, without ST-1499": {
+    "purchases": 95,
+    "creators": 29,
+    "expected_over_capped_earned": 0.6834980991358289,
+    "median_earned_over_expected": 0.946626996992503,
+    "inside_range": 0.7052631578947368,
+    "below_range": 0.10526315789473684
+   },
+   "bought, headset campaign only": {
+    "purchases": 39,
+    "creators": 14,
+    "expected_over_capped_earned": 0.7661114729142515,
+    "median_earned_over_expected": 0.8864092416094307,
+    "inside_range": 0.7692307692307693,
+    "below_range": 0.05128205128205128
+   },
+   "bought, headset campaign, without ST-1499": {
+    "purchases": 39,
+    "creators": 14,
+    "expected_over_capped_earned": 0.7661114729142515,
+    "median_earned_over_expected": 0.8864092416094307,
+    "inside_range": 0.7692307692307693,
+    "below_range": 0.05128205128205128
+   },
+   "everyone who fits the headset brief, one post": {
+    "purchases": 1286,
+    "expected_over_capped_earned": 1.0689227507503842,
+    "median_earned_over_expected": 0.5739421331464372,
+    "inside_range": 0.786158631415241
+   },
+   "expected over earned, without ST-1499, with intervals": {
+    "headset picks": {
+     "value": 0.7661114729142515,
+     "low": 0.5743782352613362,
+     "high": 1.1111014839077424,
+     "purchases": 39,
+     "creators": 14
+    },
+    "picks of the two other campaigns": {
+     "value": 0.6597794656046306,
+     "low": 0.5294064486546369,
+     "high": 0.8990364008212899,
+     "purchases": 56,
+     "creators": 15
+    },
+    "ranked 1 to 10 for value on each date": {
+     "value": 0.8883649124276709,
+     "low": 0.6549076017150439,
+     "high": 1.0971843380043302,
+     "purchases": 40,
+     "creators": 14
+    },
+    "ranked 11 to 40": {
+     "value": 1.2966541133330916,
+     "low": 1.1206731166631758,
+     "high": 1.5145781142303842,
+     "purchases": 120,
+     "creators": 48
+    },
+    "ranked below 40": {
+     "value": 1.0062451408201665,
+     "low": 0.8849905256357294,
+     "high": 1.1736221747817603,
+     "purchases": 1124,
+     "creators": 338
+    }
+   }
+  },
+  "final": {
+   "bought, three campaigns": {
+    "purchases": 100,
+    "creators": 25,
+    "expected_over_capped_earned": 0.8076336458254377,
+    "median_earned_over_expected": 0.6332825186942027,
+    "inside_range": 0.89,
+    "below_range": 0.09
+   },
+   "bought, without ST-1499": {
+    "purchases": 95,
+    "creators": 24,
+    "expected_over_capped_earned": 1.2490109721822686,
+    "median_earned_over_expected": 0.6186753839288744,
+    "inside_range": 0.9052631578947369,
+    "below_range": 0.09473684210526316
+   },
+   "bought, headset campaign only": {
+    "purchases": 40,
+    "creators": 13,
+    "expected_over_capped_earned": 0.5161172780398784,
+    "median_earned_over_expected": 0.602580326844923,
+    "inside_range": 0.825,
+    "below_range": 0.125
+   },
+   "bought, headset campaign, without ST-1499": {
+    "purchases": 35,
+    "creators": 12,
+    "expected_over_capped_earned": 2.015970376776772,
+    "median_earned_over_expected": 0.5689007703333251,
+    "inside_range": 0.8571428571428571,
+    "below_range": 0.14285714285714285
+   },
+   "everyone who fits the headset brief, one post": {
+    "purchases": 1646,
+    "expected_over_capped_earned": 0.6948575243106162,
+    "median_earned_over_expected": 0.5978173751506213,
+    "inside_range": 0.8055893074119077
+   },
+   "expected over earned, without ST-1499, with intervals": {
+    "headset picks": {
+     "value": 2.015970376776772,
+     "low": 1.6457891252808168,
+     "high": 2.8654813456662143,
+     "purchases": 35,
+     "creators": 12
+    },
+    "picks of the two other campaigns": {
+     "value": 1.160170253397024,
+     "low": 1.0104302162715797,
+     "high": 1.623930239920161,
+     "purchases": 60,
+     "creators": 12
+    },
+    "ranked 1 to 10 for value on each date": {
+     "value": 1.4899934536344848,
+     "low": 1.200096325746993,
+     "high": 1.8169395770433603,
+     "purchases": 50,
+     "creators": 17
+    },
+    "ranked 11 to 40": {
+     "value": 1.2703364900087486,
+     "low": 1.1654459345206607,
+     "high": 1.3787747681002422,
+     "purchases": 150,
+     "creators": 52
+    },
+    "ranked below 40": {
+     "value": 1.0295342025789016,
+     "low": 0.8454263271265243,
+     "high": 1.2329221291027308,
+     "purchases": 1441,
+     "creators": 348
+    }
+   }
+  },
+  "verdict": "the periods disagree. On practice weeks picks earned more than forecast, though for the headset the interval includes no difference. On the final weeks, without ST-1499, headset picks earned about half of forecast and the other campaigns' picks about 86%. On the final weeks forecasts run higher for the best-ranked creators, as picking the luckiest would do. It is a possible cause, not a proven one."
+ }
+}

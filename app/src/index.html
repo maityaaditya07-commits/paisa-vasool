@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paisa vasool</title>
+<meta name="claude:search" content="An interactive 3D website and planning tool for creator campaigns. Seven pages, each coloured like an Indian banknote, share one table of 1,000 coins. Visitors spend a budget on real YouTube creators, play three short games against trained agents, see how the agents were tested, then type a brief and get a plan they can question, change and approve by holding a thumbprint. Also known as an influencer budget planner or a scrollytelling demo.">
+<style>/*STYLE*/</style>
+</head>
+<body data-ground="pink">
+<div id="world" aria-hidden="true"><div id="coins"></div></div>
+<div id="labels"></div>
+<header id="bar">
+  <a id="home" href="#/">Paisa vasool</a>
+  <nav id="links" aria-label="Pages"></nav>
+  <button id="menu" aria-expanded="false" aria-controls="sheet">Menu</button>
+</header>
+<nav id="sheet" aria-label="All pages" hidden></nav>
+<main id="top">
+
+<section class="page" id="p-home" data-page="home"></section>
+
+<section class="page" id="p-play" data-page="play">
+  <div class="screen">
+    <div class="head">
+      <h1 class="big">Your turn</h1>
+      <p id="trybrief">Sell a gaming headset to students. Back at least four creators, up to three posts each.</p>
+    </div>
+    <div id="verdict" hidden></div>
+    <div id="cards" role="group" aria-label="Creators you can back"></div>
+    <div id="till"><p id="purse" role="status"></p><button id="clear" class="ghost">Clear</button><button id="spend" class="main" disabled>See what happened</button></div>
+  </div>
+</section>
+
+<section class="page" id="p-agents" data-page="agents">
+  <div class="scene" data-scene="intel"><div class="hold"><div class="panel">
+    <h1 class="big">Guess the views</h1>
+    <p>Agent one does this for every creator. Each coin is a test video: gold ones landed inside its range.</p>
+    <div id="guess"></div>
+  </div></div></div>
+  <div class="scene" data-scene="trend"><div class="hold"><div class="panel">
+    <h2 class="big">Call the craze</h2>
+    <p>Agent two hunts topics about to grow. Press the <b>three stacks</b> you would bet on.</p>
+    <div id="topics"></div>
+  </div></div></div>
+  <div class="scene" data-scene="fake"><div class="hold"><div class="panel">
+    <h2 class="big">Catch the fake</h2>
+    <p id="fakeask"></p>
+    <div id="suspects"></div>
+  </div></div></div>
+</section>
+
+<section class="page" id="p-results" data-page="results"></section>
+<section class="page" id="p-method" data-page="method"></section>
+
+<section class="page" id="p-planner" data-page="planner">
+<div id="tool">
+<aside id="side">
+  <h1 id="hb">Planner</h1>
+  <details id="briefbox">
+    <summary><span id="briefname">Your brief</span><b>Change</b></summary>
+    <div id="samples" role="group" aria-label="Sample briefs"></div>
+    <textarea id="brief" rows="5" aria-label="Campaign brief in your own words"></textarea>
+    <button id="make" class="main">Make a plan</button>
+    <details id="read"><summary>How we read it</summary><dl></dl></details>
+  </details>
+  <p id="status" role="status"></p>
+  <div id="talk">
+    <div id="log" role="log" aria-live="polite" aria-label="Conversation about the plan"></div>
+    <div id="hints" role="group" aria-label="Things to ask"></div>
+    <p id="locknote" hidden>This plan is approved, so nothing here can change. Reopen it to make changes.</p>
+    <form id="ask"><input id="msg" autocomplete="off" placeholder="Ask, or change the plan" aria-label="Ask a question or change the plan"><button class="main">Send</button></form>
+  </div>
+</aside>
+<div id="book">
+  <div id="desk"><p id="legend"></p></div>
+  <div id="page">
+    <div id="top3"><h2 id="line"></h2><div class="go"><button id="undo2" class="ghost" hidden>Reopen it</button><a id="toapprove" class="main" href="#/approve">Approve this plan</a></div></div>
+    <p id="sub"></p>
+    <div id="rows" role="list"></div>
+    <details id="adjust"><summary>Adjust the limits</summary>
+      <div id="knobs">
+        <label for="bud">Budget <output id="budv"></output><input id="bud" type="range" min="200000" max="2000000" step="20000"></label>
+        <label for="cau">Caution <output id="cauv"></output><input id="cau" type="range" min="0" max="100" step="5"></label>
+        <label class="tick" for="strict"><input id="strict" type="checkbox" checked><span>Topic check: recent posts must match the brief’s topics<small id="strictwhy"></small></span></label>
+      </div>
+    </details>
+    <details id="closer"><summary>Look closer</summary>
+      <div id="notes3">
+        <div><h3>Look before you approve</h3><div id="checks"></div></div>
+        <div><h3>Strongest we left out</h3><div id="missed"></div></div>
+        <div><h3>What would change this plan</h3><div id="tips"></div></div>
+      </div>
+    </details>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="page" id="p-approve" data-page="approve">
+  <div class="screen"><div id="sign">
+    <h1 id="signh" class="big">Only you can approve this</h1>
+    <p id="signsum"></p>
+    <p id="signp">Nothing is paid from this page. Approving fixes the plan so your team can act on it.</p>
+    <p id="signcheck"></p>
+    <div id="press"><button id="thumb" aria-label="Press and hold to approve the plan"><svg viewBox="-50 -62 100 124" aria-hidden="true"><g id="tp"></g><g id="tf" clip-path="url(#tc)"></g><clipPath id="tc"><rect id="tr" x="-50" y="62" width="100" height="0"/></clipPath></svg></button><b id="hold">Hold to approve</b></div>
+    <p class="acts"><button id="copy" class="main" hidden>Copy the approved plan</button><button id="undo" class="ghost" hidden>Reopen the plan</button><button id="show" class="plain">See what happened next</button></p>
+    <div id="real"></div>
+    <details id="about"><summary>About this plan</summary><p id="foot"></p></details>
+  </div></div>
+</section>
+</main>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

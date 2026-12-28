@@ -1,0 +1,68 @@
+{
+  "seed": 20270115,
+  "result_measure": "view count at collection",
+  "source": {
+    "source": "YouNiverse, Zenodo record 4650046",
+    "licence": "CC BY 4.0",
+    "file": "yt_metadata_en.jsonl.gz",
+    "byte_range": [
+      0,
+      469762047
+    ],
+    "sha256": "a3acccaa972a70a7e8a6e37c42e7d7e69f16a05ddf793505475fa707b7a7a4ab"
+  },
+  "split": {
+    "training_before": "2019-06-09",
+    "tuning_from": "2019-06-09",
+    "final_test_from": "2019-08-04",
+    "final_test_ends_before": "2019-09-29"
+  },
+  "collected": [
+    "2019-10-29",
+    "2019-11-23"
+  ],
+  "posts_cover": [
+    "2016-01-01",
+    "2019-09-28"
+  ],
+  "creators": 2351,
+  "unseen_creators": 235,
+  "posts": 939254,
+  "posts_by_window": {
+    "training": 865292,
+    "tuning": 36995,
+    "final_test": 36967
+  },
+  "min_posts_per_creator": 41,
+  "median_posts_per_creator": 209.0,
+  "bands": {
+    "10k to 50k": 1144,
+    "50k to 250k": 734,
+    "250k to 1M": 332,
+    "1M or more": 141
+  },
+  "categories": {
+    "Entertainment": 467,
+    "Gaming": 447,
+    "People & Blogs": 333,
+    "Howto & Style": 328,
+    "Education": 176,
+    "Science & Technology": 131,
+    "Sports": 123,
+    "Film and Animation": 119,
+    "Autos & Vehicles": 80,
+    "Comedy": 67,
+    "Travel & Events": 54,
+    "Pets & Animals": 26
+  },
+  "filter_counts": {
+    "videos_seen": 2578396,
+    "channels_seen": 4822,
+    "drop_history_or_feed": 1457,
+    "drop_category": 1014,
+    "last_channel_dropped_incomplete": 1,
+    "duplicate_posts_removed": 0
+  },
+  "unseen_sha256": "d12b12ed949dd964f4465a23efcc8358e3bc94c37a6361e32767c78522e1154c",
+  "seconds": 14.1
+}

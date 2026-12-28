@@ -1,0 +1,77 @@
+{
+ "cases": 400,
+ "limits_broken": 0,
+ "wrong_about_whether_a_plan_exists": 0,
+ "largest_shortfall_from_the_best_plan": 0,
+ "unusual_briefs": [
+  {
+   "brief": "",
+   "outcome": "asks for topics"
+  },
+  {
+   "brief": "   ",
+   "outcome": "asks for topics"
+  },
+  {
+   "brief": "asdf qwer zxcv",
+   "outcome": "asks for topics"
+  },
+  {
+   "brief": "₹₹₹ 💰💰",
+   "outcome": "asks for topics"
+  },
+  {
+   "brief": "Gaming. Budget ₹0",
+   "outcome": "legal plan"
+  },
+  {
+   "brief": "Gaming. Budget -5 lakh",
+   "outcome": "legal plan"
+  },
+  {
+   "brief": "Gaming. Budget ₹1",
+   "outcome": "legal plan"
+  },
+  {
+   "brief": "Gaming. Budget 999999999999 crore",
+   "outcome": "legal plan"
+  },
+  {
+   "brief": "Gaming. At least 40 creators. Budget ₹60,000",
+   "outcome": "says no plan fits"
+  },
+  {
+   "brief": "Gaming, no gaming. Budget 5 lakh",
+   "outcome": "legal plan"
+  },
+  {
+   "brief": "<script>alert(1)</script> gaming headset, budget 5 lakh",
+   "outcome": "legal plan"
+  },
+  {
+   "brief": "Gaming Gaming Gaming Gaming Gaming Gaming Gaming Gaming Gami",
+   "outcome": "legal plan"
+  },
+  {
+   "brief": "Submarine periscopes for navies. Budget 10 lakh",
+   "outcome": "asks for topics"
+  },
+  {
+   "brief": "गेमिंग हेडसेट, बजट 5 लाख",
+   "outcome": "asks for topics"
+  },
+  {
+   "brief": "Gaming. At most 1% of the budget on one creator. Budget 1 la",
+   "outcome": "says no plan fits"
+  },
+  {
+   "brief": "Gaming\n\n\n\nBudget:\n5 lakh",
+   "outcome": "legal plan"
+  }
+ ],
+ "conversations": 300,
+ "steps": 3600,
+ "plans_that_broke_a_limit": 0,
+ "crashes": 0,
+ "no_plan_left_on_screen": 0
+}

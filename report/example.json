@@ -1,0 +1,364 @@
+{
+ "date": "2019-09-01",
+ "brief": "We are launching a budget gaming headset for students. We want awareness at launch, through gaming and technology review creators. Avoid violent or adult content. Our budget is ₹10,00,000.",
+ "read": {
+  "categories": [
+   "Gaming",
+   "Science & Technology"
+  ],
+  "avoid": [
+   "violent or adult content"
+  ],
+  "topics": 79
+ },
+ "eligible": 326,
+ "total": {
+  "spend": 996000,
+  "expected": 17614000,
+  "low": 2119750,
+  "high": 41493000,
+  "creators": 8,
+  "posts": 20
+ },
+ "earned": 22971497,
+ "plan": [
+  {
+   "i": 906,
+   "id": "ST-1499",
+   "posts": 1,
+   "amount": 300000,
+   "expected": 12700000,
+   "low": 668000,
+   "high": 29500000,
+   "followers": 5900000,
+   "usual": 9170000,
+   "risk": 0.01,
+   "why": [
+    "Ranks 1 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+    "We expect about 1.4 times their usual 9.17 million views a post.",
+    "Recent posts are about car, candy, experiment.",
+    "The Auditor sees nothing unusual in their record."
+   ],
+   "short": "Value rank 1. Expects 1.4 times its usual views. Posts about car, candy, experiment",
+   "earned": 21002463
+  },
+  {
+   "i": 50,
+   "id": "ST-0084",
+   "posts": 2,
+   "amount": 240000,
+   "expected": 1380000,
+   "low": 763000,
+   "high": 2450000,
+   "followers": 960000,
+   "usual": 526000,
+   "risk": 0.01,
+   "why": [
+    "Ranks 5 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+    "We expect about 1.3 times their usual 526k views a post.",
+    "Recent posts are about history, evolution, earth. We expect “history” to grow faster than most topics.",
+    "None of their recent posts mention the brief’s topics.",
+    "The Auditor sees nothing unusual in their record."
+   ],
+   "short": "Value rank 5. Expects 1.3 times its usual views. Posts about history, evolution, earth",
+   "earned": 709882
+  },
+  {
+   "i": 350,
+   "id": "GA-0604",
+   "posts": 3,
+   "amount": 120000,
+   "expected": 934000,
+   "low": 46900,
+   "high": 2220000,
+   "followers": 110000,
+   "usual": 305000,
+   "risk": 0.02,
+   "why": [
+    "Ranks 4 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+    "Usually gets 305k views a post, and we expect about the same.",
+    "Recent posts are about gta, graphics, auto. We expect “graphics” to grow faster than most topics.",
+    "The Auditor sees nothing unusual in their record."
+   ],
+   "short": "Value rank 4. Expects 1.0 times its usual views. Posts about gta, graphics, auto",
+   "earned": 59097
+  },
+  {
+   "i": 509,
+   "id": "GA-0858",
+   "posts": 3,
+   "amount": 120000,
+   "expected": 754000,
+   "low": 309000,
+   "high": 1320000,
+   "followers": 240000,
+   "usual": 200000,
+   "risk": 0.01,
+   "why": [
+    "Ranks 6 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+    "We expect about 1.3 times their usual 200k views a post.",
+    "Recent posts are about montage, league, legends. We expect “montage” to grow faster than most topics.",
+    "The Auditor sees nothing unusual in their record."
+   ],
+   "short": "Value rank 6. Expects 1.3 times its usual views. Posts about montage, league, legends",
+   "earned": 165008
+  },
+  {
+   "i": 1348,
+   "id": "GA-2226",
+   "posts": 3,
+   "amount": 120000,
+   "expected": 620000,
+   "low": 128000,
+   "high": 1110000,
+   "followers": 71000,
+   "usual": 165000,
+   "risk": 0.02,
+   "why": [
+    "Ranks 7 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+    "We expect about 1.3 times their usual 165k views a post.",
+    "Recent posts are about roblox, glitch, pvp.",
+    "The Auditor sees nothing unusual in their record."
+   ],
+   "short": "Value rank 7. Expects 1.3 times its usual views. Posts about roblox, glitch, pvp",
+   "earned": 395306
+  },
+  {
+   "i": 728,
+   "id": "GA-1202",
+   "posts": 3,
+   "amount": 36000,
+   "expected": 663000,
+   "low": 193000,
+   "high": 982000,
+   "followers": 34000,
+   "usual": 204000,
+   "risk": 0.02,
+   "why": [
+    "Ranks 2 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+    "Usually gets 204k views a post, and we expect about the same.",
+    "Recent posts are about trolling, memes, minecraft.",
+    "The Auditor sees nothing unusual in their record."
+   ],
+   "short": "Value rank 2. Expects 1.1 times its usual views. Posts about trolling, memes, minecraft",
+   "earned": 494636
+  },
+  {
+   "i": 1107,
+   "id": "GA-1831",
+   "posts": 3,
+   "amount": 36000,
+   "expected": 453000,
+   "low": 5310,
+   "high": 3680000,
+   "followers": 13000,
+   "usual": 31200,
+   "risk": 0.07,
+   "why": [
+    "Ranks 3 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+    "We expect about 4.8 times their usual 31.2k views a post.",
+    "Recent posts are about mobile, royale, fortnite.",
+    "The Auditor sees nothing unusual in their record."
+   ],
+   "short": "Value rank 3. Expects 4.8 times its usual views. Posts about mobile, royale, fortnite",
+   "earned": 14711
+  },
+  {
+   "i": 1156,
+   "id": "GA-1913",
+   "posts": 2,
+   "amount": 24000,
+   "expected": 110000,
+   "low": 6540,
+   "high": 231000,
+   "followers": 34000,
+   "usual": 44000,
+   "risk": 0.01,
+   "why": [
+    "Ranks 9 of 326 creators who fit for value: expected views for the money, with a weak low estimate counted against them.",
+    "We expect about 1.3 times their usual 44.0k views a post.",
+    "Recent posts are about sniper, montage, ipad. We expect “montage” to grow faster than most topics.",
+    "The Auditor sees nothing unusual in their record."
+   ],
+   "short": "Value rank 9. Expects 1.3 times its usual views. Posts about sniper, montage, ipad",
+   "earned": 130394
+  }
+ ],
+ "rejected": [
+  {
+   "id": "GA-2318",
+   "i": 1391,
+   "cost": 83000,
+   "weaker": false,
+   "place": 8,
+   "price": 120000,
+   "risk": 0.05,
+   "why": [
+    "Ranks 8 of 326 for value. One post costs ₹1,20,000 and should bring 537k views, but could bring only 231k.",
+    "Adding them would lower the plan’s expected total by 83.0k views and take money from GA-2226."
+   ]
+  },
+  {
+   "id": "GA-0627",
+   "i": 364,
+   "cost": 4000,
+   "weaker": false,
+   "place": 10,
+   "price": 12000,
+   "risk": 0.23,
+   "why": [
+    "Ranks 10 of 326 for value. One post costs ₹12,000 and should bring 50.1k views, but could bring only 4,420.",
+    "Everyone in the plan brings more for the money.",
+    "Adding them would lower the plan’s expected total by 4,000 views and take money from GA-1913."
+   ]
+  },
+  {
+   "id": "GA-1506",
+   "i": 911,
+   "cost": 599000,
+   "weaker": true,
+   "place": 11,
+   "price": 300000,
+   "risk": 0.04,
+   "why": [
+    "Ranks 11 of 326 for value. One post costs ₹3,00,000 and should bring 1.08 million views, but could bring only 538k.",
+    "Everyone in the plan brings more for the money.",
+    "Adding them would lower the plan’s expected total by 599k views and take money from ST-0084 and GA-0858."
+   ]
+  },
+  {
+   "id": "GA-1613",
+   "i": 981,
+   "cost": 569000,
+   "weaker": true,
+   "place": 12,
+   "price": 300000,
+   "risk": 0.22,
+   "why": [
+    "Ranks 12 of 326 for value. One post costs ₹3,00,000 and should bring 1.11 million views, but could bring only 364k.",
+    "Everyone in the plan brings more for the money.",
+    "Adding them would lower the plan’s expected total by 569k views and take money from ST-0084 and GA-0858."
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "id": "GA-1913",
+   "drop": 0.04453124999999991,
+   "next": "GA-0627"
+  },
+  {
+   "id": "GA-2226",
+   "drop": 0.08906250000000004,
+   "next": "GA-2318"
+  },
+  {
+   "id": "ST-0084",
+   "drop": 0.28203124999999996,
+   "next": "GA-2318"
+  }
+ ],
+ "strict": {
+  "expected": 17314000,
+  "creators": [
+   "ST-1499",
+   "GA-2318",
+   "GA-0604",
+   "GA-0858",
+   "GA-2226",
+   "GA-1202",
+   "GA-1831",
+   "GA-1913"
+  ]
+ },
+ "checks": [
+  {
+   "id": "ST-1499",
+   "text": "ST-1499 passes our fit rule, but its most common topics are car, candy, experiment. Does it belong in this campaign?"
+  },
+  {
+   "id": "ST-1499",
+   "text": "ST-1499 brings 72% of the expected views. If it disappoints, so does the plan."
+  },
+  {
+   "id": "ST-0084",
+   "text": "ST-0084 is in the right category, but none of its recent posts mention your topics. It posts about history, evolution, earth. Turn on the topic check to rule out creators like this."
+  }
+ ],
+ "pair": [
+  {
+   "id": "GA-0279",
+   "price": 120000,
+   "expected": 233000,
+   "low": 115000,
+   "high": 343000,
+   "risk": 0.01,
+   "rank": 28
+  },
+  {
+   "id": "GA-0917",
+   "price": 120000,
+   "expected": 233000,
+   "low": 36000,
+   "high": 498000,
+   "risk": 0.1,
+   "rank": 43
+  }
+ ],
+ "changes": [
+  {
+   "name": "Leave out ST-1499",
+   "same": false,
+   "creators": 10,
+   "posts": 26,
+   "spend": 996000,
+   "expected": 6259200,
+   "low": 2030180
+  },
+  {
+   "name": "Cut the budget to ₹6,00,000",
+   "same": false,
+   "creators": 8,
+   "posts": 20,
+   "spend": 600000,
+   "expected": 4342100,
+   "low": 1053900
+  },
+  {
+   "name": "At least 12 creators",
+   "same": false,
+   "creators": 12,
+   "posts": 25,
+   "spend": 1000000,
+   "expected": 17535700,
+   "low": 2064580
+  },
+  {
+   "name": "At most 20% on one creator",
+   "same": false,
+   "creators": 12,
+   "posts": 30,
+   "spend": 996000,
+   "expected": 5942200,
+   "low": 1580580
+  },
+  {
+   "name": "Ignore risk",
+   "same": true,
+   "creators": 8,
+   "posts": 20,
+   "spend": 996000,
+   "expected": 17614000,
+   "low": 2119750
+  },
+  {
+   "name": "Judge by the low estimate only",
+   "same": false,
+   "creators": 7,
+   "posts": 14,
+   "spend": 1000000,
+   "expected": 16790300,
+   "low": 2561500
+  }
+ ]
+}

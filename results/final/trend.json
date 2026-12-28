@@ -1,0 +1,402 @@
+{
+ "dates": [
+  {
+   "date": "2019-08-04",
+   "topics": 319,
+   "scout": 8.0,
+   "last_month": 1.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "apple",
+     "chance": 0.8634122896385446,
+     "forecast": 1.574943065783751,
+     "actual": 1.794871794871795,
+     "hit": true
+    },
+    {
+     "topic": "tournament",
+     "chance": 0.7985069747783919,
+     "forecast": 1.5406206752544898,
+     "actual": 1.3870967741935485,
+     "hit": true
+    },
+    {
+     "topic": "steam",
+     "chance": 0.7707098281654895,
+     "forecast": 1.4103130548164715,
+     "actual": 1.3,
+     "hit": true
+    },
+    {
+     "topic": "diaries",
+     "chance": 0.765893605958439,
+     "forecast": 1.375319226130363,
+     "actual": 1.275,
+     "hit": true
+    },
+    {
+     "topic": "trailers",
+     "chance": 0.7478094545193846,
+     "forecast": 1.507506092775836,
+     "actual": 2.4482758620689653,
+     "hit": true
+    },
+    {
+     "topic": "hyderabad",
+     "chance": 0.7461357174332406,
+     "forecast": 1.4529813727680152,
+     "actual": 0.6153846153846154,
+     "hit": false
+    },
+    {
+     "topic": "driving",
+     "chance": 0.7144502417146281,
+     "forecast": 1.333872096343989,
+     "actual": 1.4666666666666666,
+     "hit": true
+    },
+    {
+     "topic": "console",
+     "chance": 0.7067821633104754,
+     "forecast": 1.3367894801936269,
+     "actual": 1.1162790697674418,
+     "hit": false
+    },
+    {
+     "topic": "walkthrough part 1",
+     "chance": 0.6925827390425998,
+     "forecast": 1.287511431249658,
+     "actual": 1.40625,
+     "hit": true
+    },
+    {
+     "topic": "course",
+     "chance": 0.6906654121935275,
+     "forecast": 1.3067157963589422,
+     "actual": 1.4565217391304348,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "date": "2019-08-11",
+   "topics": 319,
+   "scout": 4.0,
+   "last_month": 2.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "apple",
+     "chance": 0.833317766998519,
+     "forecast": 1.4641698118317577,
+     "actual": 1.511111111111111,
+     "hit": true
+    },
+    {
+     "topic": "tournament",
+     "chance": 0.7926466617030532,
+     "forecast": 1.5284529055568234,
+     "actual": 1.2121212121212122,
+     "hit": true
+    },
+    {
+     "topic": "diaries",
+     "chance": 0.733126260190561,
+     "forecast": 1.3456972332031887,
+     "actual": 0.9791666666666666,
+     "hit": false
+    },
+    {
+     "topic": "steam",
+     "chance": 0.7306071529907637,
+     "forecast": 1.3896150324836545,
+     "actual": 1.1627906976744187,
+     "hit": false
+    },
+    {
+     "topic": "console",
+     "chance": 0.7259613081183235,
+     "forecast": 1.3423450098721994,
+     "actual": 1.1428571428571428,
+     "hit": false
+    },
+    {
+     "topic": "editing",
+     "chance": 0.7215400486701578,
+     "forecast": 1.3300012064441096,
+     "actual": 1.0952380952380953,
+     "hit": false
+    },
+    {
+     "topic": "retro",
+     "chance": 0.7081015135131191,
+     "forecast": 1.2187579205753083,
+     "actual": 1.140625,
+     "hit": false
+    },
+    {
+     "topic": "hyderabad",
+     "chance": 0.7054007367689189,
+     "forecast": 1.3950891165258528,
+     "actual": 0.7272727272727273,
+     "hit": false
+    },
+    {
+     "topic": "driving",
+     "chance": 0.7050112913116949,
+     "forecast": 1.3241446011522722,
+     "actual": 1.4782608695652173,
+     "hit": true
+    },
+    {
+     "topic": "walkthrough part 1",
+     "chance": 0.7029584917765463,
+     "forecast": 1.3631267278750991,
+     "actual": 1.9310344827586208,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "date": "2019-08-18",
+   "topics": 319,
+   "scout": 7.0,
+   "last_month": 2.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "hangoutsonair",
+     "chance": 0.7988520094227228,
+     "forecast": 1.2798509316758793,
+     "actual": 0.16666666666666666,
+     "hit": false
+    },
+    {
+     "topic": "ps4live",
+     "chance": 0.7873736209076956,
+     "forecast": 1.4065163947648245,
+     "actual": 1.5,
+     "hit": true
+    },
+    {
+     "topic": "console",
+     "chance": 0.774823536044853,
+     "forecast": 1.3659007999966588,
+     "actual": 1.2926829268292683,
+     "hit": true
+    },
+    {
+     "topic": "editing",
+     "chance": 0.7737024546427457,
+     "forecast": 1.358360172439712,
+     "actual": 1.2,
+     "hit": true
+    },
+    {
+     "topic": "hyderabad",
+     "chance": 0.7215667654965091,
+     "forecast": 1.4647413355061252,
+     "actual": 1.3333333333333333,
+     "hit": true
+    },
+    {
+     "topic": "apple",
+     "chance": 0.7070121779893846,
+     "forecast": 1.3541741092086248,
+     "actual": 1.4,
+     "hit": true
+    },
+    {
+     "topic": "sport",
+     "chance": 0.6971317137858929,
+     "forecast": 1.3052130855308839,
+     "actual": 1.3725490196078431,
+     "hit": true
+    },
+    {
+     "topic": "stay",
+     "chance": 0.693088197057817,
+     "forecast": 1.3468417021328185,
+     "actual": 1.186046511627907,
+     "hit": false
+    },
+    {
+     "topic": "indie",
+     "chance": 0.673103931288528,
+     "forecast": 1.30955625167937,
+     "actual": 1.127659574468085,
+     "hit": false
+    },
+    {
+     "topic": "walkthrough part 1",
+     "chance": 0.6690922585838717,
+     "forecast": 1.3179949485296987,
+     "actual": 1.6571428571428573,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "date": "2019-08-25",
+   "topics": 319,
+   "scout": 4.0,
+   "last_month": 1.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "ps4live",
+     "chance": 0.8568578981341431,
+     "forecast": 1.5761839901708123,
+     "actual": 2.066666666666667,
+     "hit": true
+    },
+    {
+     "topic": "editing",
+     "chance": 0.819668295784073,
+     "forecast": 1.4030391379943499,
+     "actual": 1.175,
+     "hit": false
+    },
+    {
+     "topic": "hangoutsonair",
+     "chance": 0.8144319887850674,
+     "forecast": 1.4559485186355487,
+     "actual": 0.3333333333333333,
+     "hit": false
+    },
+    {
+     "topic": "doctor",
+     "chance": 0.7670804244921675,
+     "forecast": 1.3385230131763055,
+     "actual": 0.9459459459459459,
+     "hit": false
+    },
+    {
+     "topic": "cinema",
+     "chance": 0.7467384343645304,
+     "forecast": 1.3645316886191206,
+     "actual": 1.0,
+     "hit": false
+    },
+    {
+     "topic": "console",
+     "chance": 0.7432042820291084,
+     "forecast": 1.3893340453183955,
+     "actual": 1.3333333333333333,
+     "hit": true
+    },
+    {
+     "topic": "comic book",
+     "chance": 0.7230926130557572,
+     "forecast": 1.260852178725584,
+     "actual": 1.02,
+     "hit": false
+    },
+    {
+     "topic": "hyderabad",
+     "chance": 0.7178361559627205,
+     "forecast": 1.4575950206724555,
+     "actual": 1.1818181818181819,
+     "hit": false
+    },
+    {
+     "topic": "tools",
+     "chance": 0.695482376046422,
+     "forecast": 1.3130293127125252,
+     "actual": 1.394736842105263,
+     "hit": true
+    },
+    {
+     "topic": "walkthrough part 1",
+     "chance": 0.6919011537764893,
+     "forecast": 1.2838189351342053,
+     "actual": 1.6153846153846154,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "date": "2019-09-01",
+   "topics": 319,
+   "scout": 6.0,
+   "last_month": 2.0,
+   "random": 2.0,
+   "picks": [
+    {
+     "topic": "ps4live",
+     "chance": 0.8542416225738071,
+     "forecast": 1.5430393060985828,
+     "actual": 2.3333333333333335,
+     "hit": true
+    },
+    {
+     "topic": "hangoutsonair",
+     "chance": 0.8366194198635677,
+     "forecast": 1.6099613053579485,
+     "actual": 0.8333333333333334,
+     "hit": false
+    },
+    {
+     "topic": "doctor",
+     "chance": 0.8105938578931097,
+     "forecast": 1.5087265749343826,
+     "actual": 1.1818181818181819,
+     "hit": false
+    },
+    {
+     "topic": "trophy",
+     "chance": 0.7922812519096577,
+     "forecast": 1.4800582323452227,
+     "actual": 1.6808510638297873,
+     "hit": true
+    },
+    {
+     "topic": "tools",
+     "chance": 0.784226020426968,
+     "forecast": 1.4306483384058282,
+     "actual": 1.3157894736842106,
+     "hit": true
+    },
+    {
+     "topic": "editing",
+     "chance": 0.7667572234887604,
+     "forecast": 1.3315899843366445,
+     "actual": 1.1666666666666667,
+     "hit": false
+    },
+    {
+     "topic": "computer",
+     "chance": 0.7476879166447605,
+     "forecast": 1.3020453774731822,
+     "actual": 1.125,
+     "hit": false
+    },
+    {
+     "topic": "hyderabad",
+     "chance": 0.7388688615152742,
+     "forecast": 1.4539638008044067,
+     "actual": 2.125,
+     "hit": true
+    },
+    {
+     "topic": "cutscenes",
+     "chance": 0.723963529946413,
+     "forecast": 1.4031329942656514,
+     "actual": 2.95,
+     "hit": true
+    },
+    {
+     "topic": "dollar",
+     "chance": 0.7199694069729112,
+     "forecast": 1.3049063252210056,
+     "actual": 1.2592592592592593,
+     "hit": true
+    }
+   ]
+  }
+ ],
+ "scout": 5.8,
+ "last_month": 1.6,
+ "random": 2.0
+}

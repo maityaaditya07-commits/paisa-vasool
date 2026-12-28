@@ -1,0 +1,13 @@
+{
+ "posts": 9000,
+ "error": 0.655663084974432,
+ "features": 67,
+ "rise_in_error_when_shuffled": {
+  "How this creator's similar posts did": 0.27052673118509835,
+  "Recent results": 0.025783979266720436,
+  "How often they post": 0.008013208536448435,
+  "Length of the video": 0.00795605094311247,
+  "Wording of the caption": 0.00516271229354115,
+  "Category, weekday and month": 0.00023011343834533626
+ }
+}

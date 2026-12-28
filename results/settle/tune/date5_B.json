@@ -1,0 +1,53 @@
+{
+ "plan_date": "2019-07-07",
+ "creators": [
+  {
+   "creator": "GA-2318",
+   "price_per_post": 120000,
+   "posts_in_plan": 0,
+   "spend": 0,
+   "standing": "enters the plan only if the other doubtful creators are left out",
+   "influencer_intel": {
+    "usual_result": 536368,
+    "expected": 537679,
+    "low": 149471,
+    "high": 933126,
+    "for_posts": 1,
+    "value_rank": 5,
+    "of": 316
+   },
+   "trend_scout": {
+    "score": -0.006,
+    "topics": [
+     {
+      "topic": "mobile",
+      "growth_compared_with_typical_topic": 0.98
+     },
+     {
+      "topic": "pubg mobile",
+      "growth_compared_with_typical_topic": 0.92
+     },
+     {
+      "topic": "ipad",
+      "growth_compared_with_typical_topic": 1.05
+     }
+    ]
+   },
+   "campaign_auditor": {
+    "risk": 0.61,
+    "suspects": "deleted posts",
+    "evidence": [
+     "the longest silence lasted 182 days, 36% of the history we can see",
+     "that is 8.3 times this creator's usual longest pause"
+    ]
+   },
+   "plan_total_expected": {
+    "if_backed": 5716309,
+    "if_capped_at_one_post": 5716309,
+    "if_dropped": 5716309,
+    "change_if_capped": 0,
+    "change_if_dropped": 0
+   }
+  }
+ ]
+}

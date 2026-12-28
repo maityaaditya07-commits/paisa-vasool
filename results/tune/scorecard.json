@@ -1,0 +1,28 @@
+{
+ "parts": {
+  "Error on later posts": {
+   "points": 6.0,
+   "of": 12,
+   "beat_usual": true,
+   "beat_language_model": false
+  },
+  "Ranges": {
+   "points": 4,
+   "of": 4
+  },
+  "Trend Scout": {
+   "points": 4,
+   "of": 4
+  },
+  "Campaign Auditor": {
+   "points": 4,
+   "of": 4
+  },
+  "Spending plan result": {
+   "points": 10,
+   "of": 10
+  }
+ },
+ "total": 28.0,
+ "of": 34
+}

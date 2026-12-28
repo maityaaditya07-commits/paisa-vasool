@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paisa vasool planner</title>
+<meta name="claude:search" content="A planning tool for creator campaigns. Type a brief in plain words and it returns which YouTube creators to back, how many posts to buy and what views to expect, with reasons. Ask it questions, change the budget or limits, and approve the plan with a press-and-hold thumbprint. The budget is shown as 3D coins. Also known as an influencer budget planner.">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<aside id="side">
+  <h1>Paisa vasool</h1>
+  <section aria-labelledby="hb">
+    <h2 id="hb">Your brief</h2>
+    <div id="samples" role="group" aria-label="Sample briefs"></div>
+    <textarea id="brief" rows="5" aria-label="Campaign brief in your own words"></textarea>
+    <button id="make" class="main">Make a plan</button>
+    <p id="status" role="status"></p>
+    <details id="read"><summary>How we read it</summary><dl></dl></details>
+  </section>
+  <section aria-labelledby="ht" id="talk">
+    <h2 id="ht">Question it, or change it</h2>
+    <div id="log" role="log" aria-live="polite"></div>
+    <div id="hints" role="group" aria-label="Things to ask"></div>
+    <form id="ask"><input id="msg" autocomplete="off" placeholder="Cut the budget to ₹6,00,000" aria-label="Ask a question or change the plan"><button class="main">Send</button></form>
+  </section>
+</aside>
+<main>
+  <div id="desk"><div id="coins" aria-hidden="true"></div><p id="legend"></p></div>
+  <div id="book">
+    <h2 id="line"></h2>
+    <p id="sub"></p>
+    <div id="knobs">
+      <label for="bud">Budget <output id="budv"></output><input id="bud" type="range" min="200000" max="2000000" step="20000"></label>
+      <label for="cau">Caution <output id="cauv"></output><input id="cau" type="range" min="0" max="100" step="5"></label>
+      <label class="tick" for="strict"><input id="strict" type="checkbox" checked><span>Topic check: recent posts must match the brief’s topics<small id="strictwhy"></small></span></label>
+    </div>
+    <div id="rows" role="list"></div>
+    <div id="notes3">
+      <section><h3>Look before you approve</h3><div id="checks"></div></section>
+      <section><h3>Strongest we left out</h3><div id="missed"></div></section>
+      <section><h3>What would change this plan</h3><div id="tips"></div></section>
+    </div>
+    <section id="sign">
+      <div><h3 id="signh">Only you can approve this</h3><p id="signp">Press and hold the thumbprint. Nothing is paid from this page: approving fixes the plan so your team can act on it.</p><button id="copy" hidden>Copy the approved plan</button><button id="undo" hidden>Reopen the plan</button></div>
+      <button id="thumb" aria-label="Press and hold to approve the plan"><svg viewBox="-50 -62 100 124" aria-hidden="true"><g id="tp"></g><g id="tf" clip-path="url(#tc)"></g><clipPath id="tc"><rect id="tr" x="-50" y="62" width="100" height="0"/></clipPath></svg></button>
+    </section>
+    <section id="after"><button id="show">See what happened next</button><div id="real"></div></section>
+    <p id="foot"></p>
+  </div>
+</main>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+ "classifier": {
+  "categories": 12,
+  "seen_creators": 0.85741718674988,
+  "unseen_creators": 0.5346534653465347,
+  "posts": [
+   33328,
+   3333
+  ]
+ },
+ "before_tuning": {
+  "dates": 8,
+  "creators": 2715,
+  "who_posted_again": 2640,
+  "trend_rank_correlation": 0.01797114648941109,
+  "p_value": 0.3560012329620891,
+  "order_right_ours": 0.8266797884739209,
+  "order_right_usual": 0.8099394212103286,
+  "inside_80": 0.8099447513812155,
+  "expected_over_earned_without_top_1_percent": 1.2288959923490586,
+  "usual_over_earned_without_top_1_percent": 0.89114291554722,
+  "expected_over_earned": 0.8883874351183677,
+  "usual_over_earned": 0.6515136780986277
+ },
+ "tuning": {
+  "dates": 5,
+  "creators": 1602,
+  "who_posted_again": 1538,
+  "trend_rank_correlation": -0.018906819471577796,
+  "p_value": 0.4587306714543473,
+  "order_right_ours": 0.8521920677121664,
+  "order_right_usual": 0.85125226139241,
+  "inside_80": 0.7802746566791511,
+  "expected_over_earned_without_top_1_percent": 1.1468190776910336,
+  "usual_over_earned_without_top_1_percent": 0.8440760819009433,
+  "expected_over_earned": 0.9700030455617998,
+  "usual_over_earned": 0.7219053297876105
+ },
+ "final": {
+  "dates": 5,
+  "creators": 1646,
+  "who_posted_again": 1600,
+  "trend_rank_correlation": -0.033322240016682,
+  "p_value": 0.18278860947696354,
+  "order_right_ours": 0.8562456198516465,
+  "order_right_usual": 0.8508111685388988,
+  "inside_80": 0.8055893074119077,
+  "expected_over_earned_without_top_1_percent": 1.277441142349115,
+  "usual_over_earned_without_top_1_percent": 0.9489979815832427,
+  "expected_over_earned": 0.38852115321692815,
+  "usual_over_earned": 0.2738798592847957
+ }
+}

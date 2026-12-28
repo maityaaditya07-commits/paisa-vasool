@@ -1,0 +1,806 @@
+{
+ "model": "claude-opus-5-6",
+ "prompt": "results/llm_baseline/prompt.txt",
+ "answers": [
+  {
+   "id": "P000",
+   "predicted_views": 7000
+  },
+  {
+   "id": "P001",
+   "predicted_views": 1050
+  },
+  {
+   "id": "P002",
+   "predicted_views": 24000
+  },
+  {
+   "id": "P003",
+   "predicted_views": 70000
+  },
+  {
+   "id": "P004",
+   "predicted_views": 70000
+  },
+  {
+   "id": "P005",
+   "predicted_views": 1700
+  },
+  {
+   "id": "P006",
+   "predicted_views": 2200
+  },
+  {
+   "id": "P007",
+   "predicted_views": 520000
+  },
+  {
+   "id": "P008",
+   "predicted_views": 42000
+  },
+  {
+   "id": "P009",
+   "predicted_views": 4000
+  },
+  {
+   "id": "P010",
+   "predicted_views": 2500
+  },
+  {
+   "id": "P011",
+   "predicted_views": 6000
+  },
+  {
+   "id": "P012",
+   "predicted_views": 800
+  },
+  {
+   "id": "P013",
+   "predicted_views": 2500
+  },
+  {
+   "id": "P014",
+   "predicted_views": 9500
+  },
+  {
+   "id": "P015",
+   "predicted_views": 40000
+  },
+  {
+   "id": "P016",
+   "predicted_views": 7600
+  },
+  {
+   "id": "P017",
+   "predicted_views": 500
+  },
+  {
+   "id": "P018",
+   "predicted_views": 2700
+  },
+  {
+   "id": "P019",
+   "predicted_views": 9000
+  },
+  {
+   "id": "P020",
+   "predicted_views": 240000
+  },
+  {
+   "id": "P021",
+   "predicted_views": 27000
+  },
+  {
+   "id": "P022",
+   "predicted_views": 120000
+  },
+  {
+   "id": "P023",
+   "predicted_views": 8500
+  },
+  {
+   "id": "P024",
+   "predicted_views": 1800
+  },
+  {
+   "id": "P025",
+   "predicted_views": 16000
+  },
+  {
+   "id": "P026",
+   "predicted_views": 88000
+  },
+  {
+   "id": "P027",
+   "predicted_views": 450
+  },
+  {
+   "id": "P028",
+   "predicted_views": 190000
+  },
+  {
+   "id": "P029",
+   "predicted_views": 14000
+  },
+  {
+   "id": "P030",
+   "predicted_views": 290
+  },
+  {
+   "id": "P031",
+   "predicted_views": 3000
+  },
+  {
+   "id": "P032",
+   "predicted_views": 500
+  },
+  {
+   "id": "P033",
+   "predicted_views": 850
+  },
+  {
+   "id": "P034",
+   "predicted_views": 35000
+  },
+  {
+   "id": "P035",
+   "predicted_views": 2300
+  },
+  {
+   "id": "P036",
+   "predicted_views": 7000
+  },
+  {
+   "id": "P037",
+   "predicted_views": 1300
+  },
+  {
+   "id": "P038",
+   "predicted_views": 6200
+  },
+  {
+   "id": "P039",
+   "predicted_views": 750000
+  },
+  {
+   "id": "P040",
+   "predicted_views": 1300
+  },
+  {
+   "id": "P041",
+   "predicted_views": 110000
+  },
+  {
+   "id": "P042",
+   "predicted_views": 2500
+  },
+  {
+   "id": "P043",
+   "predicted_views": 290
+  },
+  {
+   "id": "P044",
+   "predicted_views": 6200
+  },
+  {
+   "id": "P045",
+   "predicted_views": 1500
+  },
+  {
+   "id": "P046",
+   "predicted_views": 1060000
+  },
+  {
+   "id": "P047",
+   "predicted_views": 3500
+  },
+  {
+   "id": "P048",
+   "predicted_views": 95000
+  },
+  {
+   "id": "P049",
+   "predicted_views": 100000
+  },
+  {
+   "id": "P050",
+   "predicted_views": 13500
+  },
+  {
+   "id": "P051",
+   "predicted_views": 2500
+  },
+  {
+   "id": "P052",
+   "predicted_views": 750
+  },
+  {
+   "id": "P053",
+   "predicted_views": 8800
+  },
+  {
+   "id": "P054",
+   "predicted_views": 160000
+  },
+  {
+   "id": "P055",
+   "predicted_views": 4000
+  },
+  {
+   "id": "P056",
+   "predicted_views": 9500
+  },
+  {
+   "id": "P057",
+   "predicted_views": 4200
+  },
+  {
+   "id": "P058",
+   "predicted_views": 62000
+  },
+  {
+   "id": "P059",
+   "predicted_views": 95000
+  },
+  {
+   "id": "P060",
+   "predicted_views": 290000
+  },
+  {
+   "id": "P061",
+   "predicted_views": 13500
+  },
+  {
+   "id": "P062",
+   "predicted_views": 1400
+  },
+  {
+   "id": "P063",
+   "predicted_views": 28000
+  },
+  {
+   "id": "P064",
+   "predicted_views": 270000
+  },
+  {
+   "id": "P065",
+   "predicted_views": 6500
+  },
+  {
+   "id": "P066",
+   "predicted_views": 4500
+  },
+  {
+   "id": "P067",
+   "predicted_views": 2600
+  },
+  {
+   "id": "P068",
+   "predicted_views": 220
+  },
+  {
+   "id": "P069",
+   "predicted_views": 50
+  },
+  {
+   "id": "P070",
+   "predicted_views": 3800
+  },
+  {
+   "id": "P071",
+   "predicted_views": 2400
+  },
+  {
+   "id": "P072",
+   "predicted_views": 32000
+  },
+  {
+   "id": "P073",
+   "predicted_views": 350
+  },
+  {
+   "id": "P074",
+   "predicted_views": 125000
+  },
+  {
+   "id": "P075",
+   "predicted_views": 5500
+  },
+  {
+   "id": "P076",
+   "predicted_views": 300
+  },
+  {
+   "id": "P077",
+   "predicted_views": 9500
+  },
+  {
+   "id": "P078",
+   "predicted_views": 3700
+  },
+  {
+   "id": "P079",
+   "predicted_views": 145000
+  },
+  {
+   "id": "P080",
+   "predicted_views": 400000
+  },
+  {
+   "id": "P081",
+   "predicted_views": 23000
+  },
+  {
+   "id": "P082",
+   "predicted_views": 14000
+  },
+  {
+   "id": "P083",
+   "predicted_views": 500
+  },
+  {
+   "id": "P084",
+   "predicted_views": 1500
+  },
+  {
+   "id": "P085",
+   "predicted_views": 42000
+  },
+  {
+   "id": "P086",
+   "predicted_views": 12500
+  },
+  {
+   "id": "P087",
+   "predicted_views": 135000
+  },
+  {
+   "id": "P088",
+   "predicted_views": 2000
+  },
+  {
+   "id": "P089",
+   "predicted_views": 750
+  },
+  {
+   "id": "P090",
+   "predicted_views": 850
+  },
+  {
+   "id": "P091",
+   "predicted_views": 13000
+  },
+  {
+   "id": "P092",
+   "predicted_views": 165000
+  },
+  {
+   "id": "P093",
+   "predicted_views": 95000
+  },
+  {
+   "id": "P094",
+   "predicted_views": 600
+  },
+  {
+   "id": "P095",
+   "predicted_views": 4000
+  },
+  {
+   "id": "P096",
+   "predicted_views": 8500
+  },
+  {
+   "id": "P097",
+   "predicted_views": 1400
+  },
+  {
+   "id": "P098",
+   "predicted_views": 680000
+  },
+  {
+   "id": "P099",
+   "predicted_views": 2200
+  },
+  {
+   "id": "P100",
+   "predicted_views": 650
+  },
+  {
+   "id": "P101",
+   "predicted_views": 85000
+  },
+  {
+   "id": "P102",
+   "predicted_views": 125000
+  },
+  {
+   "id": "P103",
+   "predicted_views": 7000
+  },
+  {
+   "id": "P104",
+   "predicted_views": 18000
+  },
+  {
+   "id": "P105",
+   "predicted_views": 115000
+  },
+  {
+   "id": "P106",
+   "predicted_views": 24000
+  },
+  {
+   "id": "P107",
+   "predicted_views": 500
+  },
+  {
+   "id": "P108",
+   "predicted_views": 20000
+  },
+  {
+   "id": "P109",
+   "predicted_views": 2700
+  },
+  {
+   "id": "P110",
+   "predicted_views": 8800
+  },
+  {
+   "id": "P111",
+   "predicted_views": 2700
+  },
+  {
+   "id": "P112",
+   "predicted_views": 1500000
+  },
+  {
+   "id": "P113",
+   "predicted_views": 5000
+  },
+  {
+   "id": "P114",
+   "predicted_views": 55000
+  },
+  {
+   "id": "P115",
+   "predicted_views": 2600
+  },
+  {
+   "id": "P116",
+   "predicted_views": 27000
+  },
+  {
+   "id": "P117",
+   "predicted_views": 46000
+  },
+  {
+   "id": "P118",
+   "predicted_views": 10500
+  },
+  {
+   "id": "P119",
+   "predicted_views": 200
+  },
+  {
+   "id": "P120",
+   "predicted_views": 7600
+  },
+  {
+   "id": "P121",
+   "predicted_views": 100
+  },
+  {
+   "id": "P122",
+   "predicted_views": 600
+  },
+  {
+   "id": "P123",
+   "predicted_views": 58000
+  },
+  {
+   "id": "P124",
+   "predicted_views": 8000
+  },
+  {
+   "id": "P125",
+   "predicted_views": 23000
+  },
+  {
+   "id": "P126",
+   "predicted_views": 330
+  },
+  {
+   "id": "P127",
+   "predicted_views": 200000
+  },
+  {
+   "id": "P128",
+   "predicted_views": 5500
+  },
+  {
+   "id": "P129",
+   "predicted_views": 27000
+  },
+  {
+   "id": "P130",
+   "predicted_views": 12000
+  },
+  {
+   "id": "P131",
+   "predicted_views": 4200
+  },
+  {
+   "id": "P132",
+   "predicted_views": 2800
+  },
+  {
+   "id": "P133",
+   "predicted_views": 62000
+  },
+  {
+   "id": "P134",
+   "predicted_views": 260000
+  },
+  {
+   "id": "P135",
+   "predicted_views": 250
+  },
+  {
+   "id": "P136",
+   "predicted_views": 8500
+  },
+  {
+   "id": "P137",
+   "predicted_views": 32000
+  },
+  {
+   "id": "P138",
+   "predicted_views": 2800
+  },
+  {
+   "id": "P139",
+   "predicted_views": 3500
+  },
+  {
+   "id": "P140",
+   "predicted_views": 4500
+  },
+  {
+   "id": "P141",
+   "predicted_views": 42000
+  },
+  {
+   "id": "P142",
+   "predicted_views": 6500
+  },
+  {
+   "id": "P143",
+   "predicted_views": 18000
+  },
+  {
+   "id": "P144",
+   "predicted_views": 500
+  },
+  {
+   "id": "P145",
+   "predicted_views": 260
+  },
+  {
+   "id": "P146",
+   "predicted_views": 3500
+  },
+  {
+   "id": "P147",
+   "predicted_views": 3200
+  },
+  {
+   "id": "P148",
+   "predicted_views": 370
+  },
+  {
+   "id": "P149",
+   "predicted_views": 500
+  },
+  {
+   "id": "P150",
+   "predicted_views": 1500
+  },
+  {
+   "id": "P151",
+   "predicted_views": 2600
+  },
+  {
+   "id": "P152",
+   "predicted_views": 42000
+  },
+  {
+   "id": "P153",
+   "predicted_views": 22000
+  },
+  {
+   "id": "P154",
+   "predicted_views": 25
+  },
+  {
+   "id": "P155",
+   "predicted_views": 2600
+  },
+  {
+   "id": "P156",
+   "predicted_views": 1800
+  },
+  {
+   "id": "P157",
+   "predicted_views": 6500
+  },
+  {
+   "id": "P158",
+   "predicted_views": 8000
+  },
+  {
+   "id": "P159",
+   "predicted_views": 170000
+  },
+  {
+   "id": "P160",
+   "predicted_views": 40000
+  },
+  {
+   "id": "P161",
+   "predicted_views": 600
+  },
+  {
+   "id": "P162",
+   "predicted_views": 14000
+  },
+  {
+   "id": "P163",
+   "predicted_views": 8000
+  },
+  {
+   "id": "P164",
+   "predicted_views": 2500
+  },
+  {
+   "id": "P165",
+   "predicted_views": 800
+  },
+  {
+   "id": "P166",
+   "predicted_views": 55000
+  },
+  {
+   "id": "P167",
+   "predicted_views": 60000
+  },
+  {
+   "id": "P168",
+   "predicted_views": 800
+  },
+  {
+   "id": "P169",
+   "predicted_views": 6000
+  },
+  {
+   "id": "P170",
+   "predicted_views": 110000
+  },
+  {
+   "id": "P171",
+   "predicted_views": 2100
+  },
+  {
+   "id": "P172",
+   "predicted_views": 6000
+  },
+  {
+   "id": "P173",
+   "predicted_views": 14000
+  },
+  {
+   "id": "P174",
+   "predicted_views": 175000
+  },
+  {
+   "id": "P175",
+   "predicted_views": 3500
+  },
+  {
+   "id": "P176",
+   "predicted_views": 50000
+  },
+  {
+   "id": "P177",
+   "predicted_views": 950
+  },
+  {
+   "id": "P178",
+   "predicted_views": 330
+  },
+  {
+   "id": "P179",
+   "predicted_views": 9000
+  },
+  {
+   "id": "P180",
+   "predicted_views": 8500
+  },
+  {
+   "id": "P181",
+   "predicted_views": 640000
+  },
+  {
+   "id": "P182",
+   "predicted_views": 13000
+  },
+  {
+   "id": "P183",
+   "predicted_views": 5000
+  },
+  {
+   "id": "P184",
+   "predicted_views": 190
+  },
+  {
+   "id": "P185",
+   "predicted_views": 210000
+  },
+  {
+   "id": "P186",
+   "predicted_views": 29000
+  },
+  {
+   "id": "P187",
+   "predicted_views": 4500
+  },
+  {
+   "id": "P188",
+   "predicted_views": 26000
+  },
+  {
+   "id": "P189",
+   "predicted_views": 400000
+  },
+  {
+   "id": "P190",
+   "predicted_views": 38000
+  },
+  {
+   "id": "P191",
+   "predicted_views": 2500
+  },
+  {
+   "id": "P192",
+   "predicted_views": 65000
+  },
+  {
+   "id": "P193",
+   "predicted_views": 3000
+  },
+  {
+   "id": "P194",
+   "predicted_views": 3800
+  },
+  {
+   "id": "P195",
+   "predicted_views": 520
+  },
+  {
+   "id": "P196",
+   "predicted_views": 62000
+  },
+  {
+   "id": "P197",
+   "predicted_views": 4000
+  },
+  {
+   "id": "P198",
+   "predicted_views": 2800
+  },
+  {
+   "id": "P199",
+   "predicted_views": 600
+  }
+ ]
+}

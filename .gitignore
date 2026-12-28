@@ -1,0 +1,14 @@
+# downloaded and prepared by: python reproduce.py
+data/
+# tables the audit rebuilds
+final_audit/work/
+# installed, not written
+.venv/
+node_modules/
+# left behind by tools
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/
+# the team's own notes
+team-only/
